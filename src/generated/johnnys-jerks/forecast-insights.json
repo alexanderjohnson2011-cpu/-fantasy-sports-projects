@@ -2,7 +2,7 @@
   "simulationsCount": 10000,
   "randomSeed": 20260909,
   "modelVersion": "johnnys-forecast-v4",
-  "generatedAt": "2026-12-02T12:10:45.799187+00:00",
+  "generatedAt": "2026-12-03T16:21:50.251377+00:00",
   "methodology": "Seeded weekly-score Monte Carlo using the current-season lineup mean, team-specific volatility, all 14 official Sleeper regular-season pairing weeks, active live game scores, and a six-team playoff bracket.",
   "scheduleBasis": "Official Sleeper schedule active for all 14 regular-season weeks (84 scheduled matchups). Synchronized directly from Sleeper League #1401673232670539776.",
   "scheduleSource": {
@@ -68,12 +68,12 @@
         "color": "#1b5e20",
         "powerRank": 1,
         "preSeasonWins": 9.3,
-        "currentWins": 9.0,
-        "delta": -0.3,
+        "currentWins": 8.9,
+        "delta": -0.4,
         "points": [
           9.3,
           9.3,
-          9.0
+          8.9
         ]
       },
       {
@@ -81,14 +81,14 @@
         "teamName": "Texas Tunas",
         "managerName": "mdwelch11",
         "color": "#0f766e",
-        "powerRank": 8,
+        "powerRank": 9,
         "preSeasonWins": 7.2,
-        "currentWins": 8.4,
-        "delta": 1.2,
+        "currentWins": 8.2,
+        "delta": 1.0,
         "points": [
           7.2,
           7.3,
-          8.4
+          8.2
         ]
       },
       {
@@ -113,12 +113,27 @@
         "color": "#9f1239",
         "powerRank": 7,
         "preSeasonWins": 5.3,
-        "currentWins": 6.9,
-        "delta": 1.6,
+        "currentWins": 7.1,
+        "delta": 1.8,
         "points": [
           5.3,
           5.4,
-          6.9
+          7.1
+        ]
+      },
+      {
+        "rosterId": 12,
+        "teamName": "rLee3D",
+        "managerName": "rLee3D",
+        "color": "#3f6212",
+        "powerRank": 10,
+        "preSeasonWins": 6.0,
+        "currentWins": 6.5,
+        "delta": 0.5,
+        "points": [
+          6.0,
+          6.0,
+          6.5
         ]
       },
       {
@@ -128,12 +143,12 @@
         "color": "#c2410c",
         "powerRank": 4,
         "preSeasonWins": 7.7,
-        "currentWins": 6.4,
-        "delta": -1.3,
+        "currentWins": 6.3,
+        "delta": -1.4,
         "points": [
           7.7,
           7.6,
-          6.4
+          6.3
         ]
       },
       {
@@ -152,26 +167,11 @@
         ]
       },
       {
-        "rosterId": 12,
-        "teamName": "rLee3D",
-        "managerName": "rLee3D",
-        "color": "#3f6212",
-        "powerRank": 11,
-        "preSeasonWins": 6.0,
-        "currentWins": 6.3,
-        "delta": 0.3,
-        "points": [
-          6.0,
-          6.0,
-          6.3
-        ]
-      },
-      {
         "rosterId": 1,
         "teamName": "Team jccbraves99",
         "managerName": "jccbraves99",
         "color": "#0e7490",
-        "powerRank": 9,
+        "powerRank": 8,
         "preSeasonWins": 6.6,
         "currentWins": 6.1,
         "delta": -0.5,
@@ -186,14 +186,14 @@
         "teamName": "Team DRockefeller",
         "managerName": "DRockefeller",
         "color": "#b91c1c",
-        "powerRank": 10,
+        "powerRank": 11,
         "preSeasonWins": 6.9,
-        "currentWins": 5.5,
-        "delta": -1.4,
+        "currentWins": 5.4,
+        "delta": -1.5,
         "points": [
           6.9,
           6.8,
-          5.5
+          5.4
         ]
       },
       {
@@ -203,12 +203,12 @@
         "color": "#475569",
         "powerRank": 12,
         "preSeasonWins": 2.1,
-        "currentWins": 1.4,
-        "delta": -0.7,
+        "currentWins": 1.5,
+        "delta": -0.6,
         "points": [
           2.1,
           2.1,
-          1.4
+          1.5
         ]
       }
     ],
@@ -228,18 +228,18 @@
       ]
     },
     "biggestFaller": {
-      "rosterId": 6,
-      "teamName": "Team Gnomeington",
-      "managerName": "Gnomeington",
-      "color": "#7e22ce",
-      "powerRank": 2,
-      "preSeasonWins": 9.0,
-      "currentWins": 7.5,
+      "rosterId": 3,
+      "teamName": "Team DRockefeller",
+      "managerName": "DRockefeller",
+      "color": "#b91c1c",
+      "powerRank": 11,
+      "preSeasonWins": 6.9,
+      "currentWins": 5.4,
       "delta": -1.5,
       "points": [
-        9.0,
-        8.9,
-        7.5
+        6.9,
+        6.8,
+        5.4
       ]
     }
   },
@@ -249,7 +249,7 @@
       "teamName": "Team bubberdubber",
       "managerName": "bubberdubber",
       "powerRank": 6,
-      "powerScore": 77.0,
+      "powerScore": 77.1,
       "actualWins": 10,
       "actualLosses": 2,
       "actualPoints": 1535.6,
@@ -275,7 +275,7 @@
       "winDelta": 2.4,
       "expectedLosses": 3.1,
       "playoffProbability": 100.0,
-      "championshipProbability": 18.2,
+      "championshipProbability": 17.9,
       "lastPlaceProbability": 0.0,
       "medianSeed": 1,
       "outlook": "Front-line bye contender with a championship path.",
@@ -367,8 +367,8 @@
           "scoreDiff": -15.3,
           "winProbability": 0.0,
           "projectedScore": 106.5,
-          "opponentProjectedScore": 83.1,
-          "spread": 23.4,
+          "opponentProjectedScore": 98.1,
+          "spread": 8.4,
           "spreadLabel": "FINAL"
         },
         {
@@ -383,8 +383,8 @@
           "scoreDiff": 24.22,
           "winProbability": 100.0,
           "projectedScore": 106.5,
-          "opponentProjectedScore": 99.6,
-          "spread": 6.9,
+          "opponentProjectedScore": 95.7,
+          "spread": 10.8,
           "spreadLabel": "FINAL"
         },
         {
@@ -415,8 +415,8 @@
           "scoreDiff": 47.04,
           "winProbability": 100.0,
           "projectedScore": 106.5,
-          "opponentProjectedScore": 119.5,
-          "spread": -13.0,
+          "opponentProjectedScore": 124.5,
+          "spread": -18.0,
           "spreadLabel": "FINAL"
         },
         {
@@ -431,8 +431,8 @@
           "scoreDiff": 55.84,
           "winProbability": 100.0,
           "projectedScore": 106.5,
-          "opponentProjectedScore": 84.9,
-          "spread": 21.6,
+          "opponentProjectedScore": 79.6,
+          "spread": 26.9,
           "spreadLabel": "FINAL"
         },
         {
@@ -447,8 +447,8 @@
           "scoreDiff": 25.86,
           "winProbability": 100.0,
           "projectedScore": 106.5,
-          "opponentProjectedScore": 113.8,
-          "spread": -7.3,
+          "opponentProjectedScore": 102.8,
+          "spread": 3.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -463,8 +463,8 @@
           "scoreDiff": 16.62,
           "winProbability": 100.0,
           "projectedScore": 106.5,
-          "opponentProjectedScore": 102.2,
-          "spread": 4.3,
+          "opponentProjectedScore": 103.3,
+          "spread": 3.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -538,7 +538,7 @@
       "teamName": "Team mannyrsox24",
       "managerName": "mannyrsox24",
       "powerRank": 3,
-      "powerScore": 84.2,
+      "powerScore": 82.8,
       "actualWins": 8,
       "actualLosses": 4,
       "actualPoints": 1457.6,
@@ -564,7 +564,7 @@
       "winDelta": -0.5,
       "expectedLosses": 4.8,
       "playoffProbability": 100.0,
-      "championshipProbability": 7.4,
+      "championshipProbability": 9.1,
       "lastPlaceProbability": 0.0,
       "medianSeed": 3,
       "outlook": "Front-line bye contender with a championship path.",
@@ -607,9 +607,9 @@
           "opponentActualScore": 109.52,
           "scoreDiff": -8.16,
           "winProbability": 0.0,
-          "projectedScore": 102.2,
-          "opponentProjectedScore": 84.9,
-          "spread": 17.3,
+          "projectedScore": 103.3,
+          "opponentProjectedScore": 79.6,
+          "spread": 23.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -623,9 +623,9 @@
           "opponentActualScore": 96.4,
           "scoreDiff": 4.94,
           "winProbability": 100.0,
-          "projectedScore": 102.2,
+          "projectedScore": 103.3,
           "opponentProjectedScore": 104.0,
-          "spread": -1.8,
+          "spread": -0.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -639,9 +639,9 @@
           "opponentActualScore": 80.54,
           "scoreDiff": 44.6,
           "winProbability": 100.0,
-          "projectedScore": 102.2,
+          "projectedScore": 103.3,
           "opponentProjectedScore": 86.6,
-          "spread": 15.6,
+          "spread": 16.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -655,9 +655,9 @@
           "opponentActualScore": 135.68,
           "scoreDiff": -1.78,
           "winProbability": 0.0,
-          "projectedScore": 102.2,
+          "projectedScore": 103.3,
           "opponentProjectedScore": 106.3,
-          "spread": -4.1,
+          "spread": -3.0,
           "spreadLabel": "FINAL"
         },
         {
@@ -671,9 +671,9 @@
           "opponentActualScore": 87.3,
           "scoreDiff": 19.54,
           "winProbability": 100.0,
-          "projectedScore": 102.2,
+          "projectedScore": 103.3,
           "opponentProjectedScore": 113.4,
-          "spread": -11.2,
+          "spread": -10.1,
           "spreadLabel": "FINAL"
         },
         {
@@ -687,9 +687,9 @@
           "opponentActualScore": 88.98,
           "scoreDiff": 47.12,
           "winProbability": 100.0,
-          "projectedScore": 102.2,
-          "opponentProjectedScore": 83.1,
-          "spread": 19.1,
+          "projectedScore": 103.3,
+          "opponentProjectedScore": 98.1,
+          "spread": 5.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -703,9 +703,9 @@
           "opponentActualScore": 98.58,
           "scoreDiff": 24.5,
           "winProbability": 100.0,
-          "projectedScore": 102.2,
-          "opponentProjectedScore": 99.6,
-          "spread": 2.6,
+          "projectedScore": 103.3,
+          "opponentProjectedScore": 95.7,
+          "spread": 7.6,
           "spreadLabel": "FINAL"
         },
         {
@@ -719,9 +719,9 @@
           "opponentActualScore": 122.34,
           "scoreDiff": -7.66,
           "winProbability": 0.0,
-          "projectedScore": 102.2,
+          "projectedScore": 103.3,
           "opponentProjectedScore": 106.6,
-          "spread": -4.4,
+          "spread": -3.3,
           "spreadLabel": "FINAL"
         },
         {
@@ -735,9 +735,9 @@
           "opponentActualScore": 64.36,
           "scoreDiff": 35.1,
           "winProbability": 100.0,
-          "projectedScore": 102.2,
-          "opponentProjectedScore": 119.5,
-          "spread": -17.3,
+          "projectedScore": 103.3,
+          "opponentProjectedScore": 124.5,
+          "spread": -21.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -751,9 +751,9 @@
           "opponentActualScore": 137.68,
           "scoreDiff": -16.62,
           "winProbability": 0.0,
-          "projectedScore": 102.2,
+          "projectedScore": 103.3,
           "opponentProjectedScore": 106.5,
-          "spread": -4.3,
+          "spread": -3.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -767,9 +767,9 @@
           "opponentActualScore": 105.8,
           "scoreDiff": 42.7,
           "winProbability": 100.0,
-          "projectedScore": 102.2,
-          "opponentProjectedScore": 113.8,
-          "spread": -11.6,
+          "projectedScore": 103.3,
+          "opponentProjectedScore": 102.8,
+          "spread": 0.5,
           "spreadLabel": "FINAL"
         },
         {
@@ -783,9 +783,9 @@
           "opponentActualScore": 124.46,
           "scoreDiff": 21.68,
           "winProbability": 100.0,
-          "projectedScore": 102.2,
-          "opponentProjectedScore": 84.9,
-          "spread": 17.3,
+          "projectedScore": 103.3,
+          "opponentProjectedScore": 79.6,
+          "spread": 23.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -798,11 +798,11 @@
           "actualScore": null,
           "opponentActualScore": null,
           "scoreDiff": null,
-          "winProbability": 46.3,
-          "projectedScore": 102.2,
+          "winProbability": 48.5,
+          "projectedScore": 103.3,
           "opponentProjectedScore": 104.0,
-          "spread": -1.8,
-          "spreadLabel": "-1.8 pts"
+          "spread": -0.7,
+          "spreadLabel": "-0.7 pts"
         },
         {
           "week": 14,
@@ -814,11 +814,11 @@
           "actualScore": null,
           "opponentActualScore": null,
           "scoreDiff": null,
-          "winProbability": 78.6,
-          "projectedScore": 102.2,
+          "winProbability": 80.1,
+          "projectedScore": 103.3,
           "opponentProjectedScore": 86.6,
-          "spread": 15.6,
-          "spreadLabel": "+15.6 pts"
+          "spread": 16.7,
+          "spreadLabel": "+16.7 pts"
         }
       ]
     },
@@ -827,12 +827,12 @@
       "teamName": "Team arkinsjt",
       "managerName": "arkinsjt",
       "powerRank": 1,
-      "powerScore": 88.9,
+      "powerScore": 87.7,
       "actualWins": 8,
       "actualLosses": 4,
       "actualPoints": 1460.18,
-      "rosExpectedWins": 1.0,
-      "rosExpectedLosses": 1.0,
+      "rosExpectedWins": 0.9,
+      "rosExpectedLosses": 1.1,
       "completedWeeks": [
         1,
         2,
@@ -848,12 +848,12 @@
         12
       ],
       "remainingWeeks": 2,
-      "expectedWins": 9.0,
+      "expectedWins": 8.9,
       "preSeasonExpectedWins": 9.3,
-      "winDelta": -0.3,
-      "expectedLosses": 5.0,
+      "winDelta": -0.4,
+      "expectedLosses": 5.1,
       "playoffProbability": 100.0,
-      "championshipProbability": 25.9,
+      "championshipProbability": 25.2,
       "lastPlaceProbability": 0.0,
       "medianSeed": 3,
       "outlook": "Front-line bye contender with a championship path.",
@@ -878,7 +878,7 @@
         {
           "milestone": "Week 1 Final Audit",
           "date": "2026-09-16",
-          "expectedWins": 9.0,
+          "expectedWins": 8.9,
           "playoffOdds": 100.0,
           "rank": 1,
           "event": "Week 1 Final Audit & Efficiency"
@@ -913,8 +913,8 @@
           "scoreDiff": -2.36,
           "winProbability": 0.0,
           "projectedScore": 113.4,
-          "opponentProjectedScore": 119.5,
-          "spread": -6.1,
+          "opponentProjectedScore": 124.5,
+          "spread": -11.1,
           "spreadLabel": "FINAL"
         },
         {
@@ -945,8 +945,8 @@
           "scoreDiff": 36.0,
           "winProbability": 100.0,
           "projectedScore": 113.4,
-          "opponentProjectedScore": 113.8,
-          "spread": -0.4,
+          "opponentProjectedScore": 102.8,
+          "spread": 10.6,
           "spreadLabel": "FINAL"
         },
         {
@@ -961,8 +961,8 @@
           "scoreDiff": -19.54,
           "winProbability": 0.0,
           "projectedScore": 113.4,
-          "opponentProjectedScore": 102.2,
-          "spread": 11.2,
+          "opponentProjectedScore": 103.3,
+          "spread": 10.1,
           "spreadLabel": "FINAL"
         },
         {
@@ -1025,8 +1025,8 @@
           "scoreDiff": 44.34,
           "winProbability": 100.0,
           "projectedScore": 113.4,
-          "opponentProjectedScore": 84.9,
-          "spread": 28.5,
+          "opponentProjectedScore": 79.6,
+          "spread": 33.8,
           "spreadLabel": "FINAL"
         },
         {
@@ -1041,8 +1041,8 @@
           "scoreDiff": 30.1,
           "winProbability": 100.0,
           "projectedScore": 113.4,
-          "opponentProjectedScore": 83.1,
-          "spread": 30.3,
+          "opponentProjectedScore": 98.1,
+          "spread": 15.3,
           "spreadLabel": "FINAL"
         },
         {
@@ -1057,8 +1057,8 @@
           "scoreDiff": 9.16,
           "winProbability": 100.0,
           "projectedScore": 113.4,
-          "opponentProjectedScore": 99.6,
-          "spread": 13.8,
+          "opponentProjectedScore": 95.7,
+          "spread": 17.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -1087,11 +1087,11 @@
           "actualScore": null,
           "opponentActualScore": null,
           "scoreDiff": null,
-          "winProbability": 37.6,
+          "winProbability": 28.4,
           "projectedScore": 113.4,
-          "opponentProjectedScore": 119.5,
-          "spread": -6.1,
-          "spreadLabel": "-6.1 pts"
+          "opponentProjectedScore": 124.5,
+          "spread": -11.1,
+          "spreadLabel": "-11.1 pts"
         },
         {
           "week": 14,
@@ -1115,13 +1115,13 @@
       "rosterId": 11,
       "teamName": "Texas Tunas",
       "managerName": "mdwelch11",
-      "powerRank": 8,
-      "powerScore": 76.9,
+      "powerRank": 9,
+      "powerScore": 75.6,
       "actualWins": 7,
       "actualLosses": 5,
       "actualPoints": 1403.4,
-      "rosExpectedWins": 1.4,
-      "rosExpectedLosses": 0.6,
+      "rosExpectedWins": 1.2,
+      "rosExpectedLosses": 0.8,
       "completedWeeks": [
         1,
         2,
@@ -1137,12 +1137,12 @@
         12
       ],
       "remainingWeeks": 2,
-      "expectedWins": 8.4,
+      "expectedWins": 8.2,
       "preSeasonExpectedWins": 7.2,
-      "winDelta": 1.2,
-      "expectedLosses": 5.6,
-      "playoffProbability": 98.4,
-      "championshipProbability": 18.0,
+      "winDelta": 1.0,
+      "expectedLosses": 5.8,
+      "playoffProbability": 95.5,
+      "championshipProbability": 5.5,
       "lastPlaceProbability": 0.0,
       "medianSeed": 4,
       "outlook": "Front-line bye contender with a championship path.",
@@ -1152,24 +1152,24 @@
           "milestone": "Pre-Season Baseline",
           "date": "2026-09-01",
           "expectedWins": 7.2,
-          "playoffOdds": 98.4,
-          "rank": 8,
+          "playoffOdds": 95.5,
+          "rank": 9,
           "event": "Draft Audit Baseline"
         },
         {
           "milestone": "Week 1 Kickoff",
           "date": "2026-09-09",
           "expectedWins": 7.3,
-          "playoffOdds": 98.4,
-          "rank": 8,
+          "playoffOdds": 95.5,
+          "rank": 9,
           "event": "Pre-game Line Set"
         },
         {
           "milestone": "Week 1 Final Audit",
           "date": "2026-09-16",
-          "expectedWins": 8.4,
-          "playoffOdds": 98.4,
-          "rank": 8,
+          "expectedWins": 8.2,
+          "playoffOdds": 95.5,
+          "rank": 9,
           "event": "Week 1 Final Audit & Efficiency"
         }
       ],
@@ -1185,9 +1185,9 @@
           "opponentActualScore": 157.2,
           "scoreDiff": -47.24,
           "winProbability": 0.0,
-          "projectedScore": 113.8,
+          "projectedScore": 102.8,
           "opponentProjectedScore": 104.0,
-          "spread": 9.8,
+          "spread": -1.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -1201,9 +1201,9 @@
           "opponentActualScore": 90.88,
           "scoreDiff": 59.0,
           "winProbability": 100.0,
-          "projectedScore": 113.8,
+          "projectedScore": 102.8,
           "opponentProjectedScore": 86.6,
-          "spread": 27.2,
+          "spread": 16.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -1217,9 +1217,9 @@
           "opponentActualScore": 96.98,
           "scoreDiff": 8.0,
           "winProbability": 100.0,
-          "projectedScore": 113.8,
+          "projectedScore": 102.8,
           "opponentProjectedScore": 106.3,
-          "spread": 7.5,
+          "spread": -3.5,
           "spreadLabel": "FINAL"
         },
         {
@@ -1233,9 +1233,9 @@
           "opponentActualScore": 144.82,
           "scoreDiff": -36.0,
           "winProbability": 0.0,
-          "projectedScore": 113.8,
+          "projectedScore": 102.8,
           "opponentProjectedScore": 113.4,
-          "spread": 0.4,
+          "spread": -10.6,
           "spreadLabel": "FINAL"
         },
         {
@@ -1249,9 +1249,9 @@
           "opponentActualScore": 111.24,
           "scoreDiff": -29.54,
           "winProbability": 0.0,
-          "projectedScore": 113.8,
-          "opponentProjectedScore": 83.1,
-          "spread": 30.7,
+          "projectedScore": 102.8,
+          "opponentProjectedScore": 98.1,
+          "spread": 4.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -1265,9 +1265,9 @@
           "opponentActualScore": 70.62,
           "scoreDiff": 9.36,
           "winProbability": 100.0,
-          "projectedScore": 113.8,
-          "opponentProjectedScore": 99.6,
-          "spread": 14.2,
+          "projectedScore": 102.8,
+          "opponentProjectedScore": 95.7,
+          "spread": 7.1,
           "spreadLabel": "FINAL"
         },
         {
@@ -1281,9 +1281,9 @@
           "opponentActualScore": 78.02,
           "scoreDiff": 47.26,
           "winProbability": 100.0,
-          "projectedScore": 113.8,
+          "projectedScore": 102.8,
           "opponentProjectedScore": 106.6,
-          "spread": 7.2,
+          "spread": -3.8,
           "spreadLabel": "FINAL"
         },
         {
@@ -1297,9 +1297,9 @@
           "opponentActualScore": 103.56,
           "scoreDiff": 55.52,
           "winProbability": 100.0,
-          "projectedScore": 113.8,
-          "opponentProjectedScore": 119.5,
-          "spread": -5.7,
+          "projectedScore": 102.8,
+          "opponentProjectedScore": 124.5,
+          "spread": -21.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -1313,9 +1313,9 @@
           "opponentActualScore": 119.58,
           "scoreDiff": -25.86,
           "winProbability": 0.0,
-          "projectedScore": 113.8,
+          "projectedScore": 102.8,
           "opponentProjectedScore": 106.5,
-          "spread": 7.3,
+          "spread": -3.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -1329,9 +1329,9 @@
           "opponentActualScore": 77.62,
           "scoreDiff": 82.14,
           "winProbability": 100.0,
-          "projectedScore": 113.8,
-          "opponentProjectedScore": 84.9,
-          "spread": 28.9,
+          "projectedScore": 102.8,
+          "opponentProjectedScore": 79.6,
+          "spread": 23.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -1345,9 +1345,9 @@
           "opponentActualScore": 148.5,
           "scoreDiff": -42.7,
           "winProbability": 0.0,
-          "projectedScore": 113.8,
-          "opponentProjectedScore": 102.2,
-          "spread": 11.6,
+          "projectedScore": 102.8,
+          "opponentProjectedScore": 103.3,
+          "spread": -0.5,
           "spreadLabel": "FINAL"
         },
         {
@@ -1361,9 +1361,9 @@
           "opponentActualScore": 102.62,
           "scoreDiff": 21.82,
           "winProbability": 100.0,
-          "projectedScore": 113.8,
+          "projectedScore": 102.8,
           "opponentProjectedScore": 104.0,
-          "spread": 9.8,
+          "spread": -1.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -1376,11 +1376,11 @@
           "actualScore": null,
           "opponentActualScore": null,
           "scoreDiff": null,
-          "winProbability": 90.6,
-          "projectedScore": 113.8,
+          "winProbability": 79.4,
+          "projectedScore": 102.8,
           "opponentProjectedScore": 86.6,
-          "spread": 27.2,
-          "spreadLabel": "+27.2 pts"
+          "spread": 16.2,
+          "spreadLabel": "+16.2 pts"
         },
         {
           "week": 14,
@@ -1392,11 +1392,11 @@
           "actualScore": null,
           "opponentActualScore": null,
           "scoreDiff": null,
-          "winProbability": 65.1,
-          "projectedScore": 113.8,
+          "winProbability": 42.8,
+          "projectedScore": 102.8,
           "opponentProjectedScore": 106.3,
-          "spread": 7.5,
-          "spreadLabel": "+7.5 pts"
+          "spread": -3.5,
+          "spreadLabel": "-3.5 pts"
         }
       ]
     },
@@ -1430,18 +1430,18 @@
       "preSeasonExpectedWins": 9.0,
       "winDelta": -1.5,
       "expectedLosses": 6.5,
-      "playoffProbability": 74.7,
-      "championshipProbability": 20.9,
+      "playoffProbability": 77.0,
+      "championshipProbability": 32.2,
       "lastPlaceProbability": 0.0,
       "medianSeed": 6,
-      "outlook": "Live playoff contender whose weekly variance will decide seeding.",
+      "outlook": "Front-line bye contender with a championship path.",
       "color": "#7e22ce",
       "trajectory": [
         {
           "milestone": "Pre-Season Baseline",
           "date": "2026-09-01",
           "expectedWins": 9.0,
-          "playoffOdds": 74.7,
+          "playoffOdds": 77.0,
           "rank": 2,
           "event": "Draft Audit Baseline"
         },
@@ -1449,7 +1449,7 @@
           "milestone": "Week 1 Kickoff",
           "date": "2026-09-09",
           "expectedWins": 8.9,
-          "playoffOdds": 74.7,
+          "playoffOdds": 77.0,
           "rank": 2,
           "event": "Pre-game Line Set"
         },
@@ -1457,7 +1457,7 @@
           "milestone": "Week 1 Final Audit",
           "date": "2026-09-16",
           "expectedWins": 7.5,
-          "playoffOdds": 74.7,
+          "playoffOdds": 77.0,
           "rank": 2,
           "event": "Week 1 Final Audit & Efficiency"
         }
@@ -1474,9 +1474,9 @@
           "opponentActualScore": 112.46,
           "scoreDiff": 21.4,
           "winProbability": 100.0,
-          "projectedScore": 119.5,
+          "projectedScore": 124.5,
           "opponentProjectedScore": 106.3,
-          "spread": 13.2,
+          "spread": 18.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -1490,9 +1490,9 @@
           "opponentActualScore": 125.76,
           "scoreDiff": 2.36,
           "winProbability": 100.0,
-          "projectedScore": 119.5,
+          "projectedScore": 124.5,
           "opponentProjectedScore": 113.4,
-          "spread": 6.1,
+          "spread": 11.1,
           "spreadLabel": "FINAL"
         },
         {
@@ -1506,9 +1506,9 @@
           "opponentActualScore": 110.04,
           "scoreDiff": 4.52,
           "winProbability": 100.0,
-          "projectedScore": 119.5,
-          "opponentProjectedScore": 83.1,
-          "spread": 36.4,
+          "projectedScore": 124.5,
+          "opponentProjectedScore": 98.1,
+          "spread": 26.4,
           "spreadLabel": "FINAL"
         },
         {
@@ -1522,9 +1522,9 @@
           "opponentActualScore": 118.66,
           "scoreDiff": -9.34,
           "winProbability": 0.0,
-          "projectedScore": 119.5,
-          "opponentProjectedScore": 99.6,
-          "spread": 19.9,
+          "projectedScore": 124.5,
+          "opponentProjectedScore": 95.7,
+          "spread": 28.8,
           "spreadLabel": "FINAL"
         },
         {
@@ -1538,9 +1538,9 @@
           "opponentActualScore": 143.36,
           "scoreDiff": 2.54,
           "winProbability": 100.0,
-          "projectedScore": 119.5,
+          "projectedScore": 124.5,
           "opponentProjectedScore": 106.6,
-          "spread": 12.9,
+          "spread": 17.9,
           "spreadLabel": "FINAL"
         },
         {
@@ -1554,9 +1554,9 @@
           "opponentActualScore": 101.7,
           "scoreDiff": -29.6,
           "winProbability": 0.0,
-          "projectedScore": 119.5,
-          "opponentProjectedScore": 84.9,
-          "spread": 34.6,
+          "projectedScore": 124.5,
+          "opponentProjectedScore": 79.6,
+          "spread": 44.9,
           "spreadLabel": "FINAL"
         },
         {
@@ -1570,9 +1570,9 @@
           "opponentActualScore": 136.52,
           "scoreDiff": -47.04,
           "winProbability": 0.0,
-          "projectedScore": 119.5,
+          "projectedScore": 124.5,
           "opponentProjectedScore": 106.5,
-          "spread": 13.0,
+          "spread": 18.0,
           "spreadLabel": "FINAL"
         },
         {
@@ -1586,9 +1586,9 @@
           "opponentActualScore": 159.08,
           "scoreDiff": -55.52,
           "winProbability": 0.0,
-          "projectedScore": 119.5,
-          "opponentProjectedScore": 113.8,
-          "spread": 5.7,
+          "projectedScore": 124.5,
+          "opponentProjectedScore": 102.8,
+          "spread": 21.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -1602,9 +1602,9 @@
           "opponentActualScore": 99.46,
           "scoreDiff": -35.1,
           "winProbability": 0.0,
-          "projectedScore": 119.5,
-          "opponentProjectedScore": 102.2,
-          "spread": 17.3,
+          "projectedScore": 124.5,
+          "opponentProjectedScore": 103.3,
+          "spread": 21.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -1618,9 +1618,9 @@
           "opponentActualScore": 88.72,
           "scoreDiff": 42.48,
           "winProbability": 100.0,
-          "projectedScore": 119.5,
+          "projectedScore": 124.5,
           "opponentProjectedScore": 104.0,
-          "spread": 15.5,
+          "spread": 20.5,
           "spreadLabel": "FINAL"
         },
         {
@@ -1634,9 +1634,9 @@
           "opponentActualScore": 45.66,
           "scoreDiff": 74.5,
           "winProbability": 100.0,
-          "projectedScore": 119.5,
+          "projectedScore": 124.5,
           "opponentProjectedScore": 86.6,
-          "spread": 32.9,
+          "spread": 37.9,
           "spreadLabel": "FINAL"
         },
         {
@@ -1650,9 +1650,9 @@
           "opponentActualScore": 131.4,
           "scoreDiff": -18.76,
           "winProbability": 0.0,
-          "projectedScore": 119.5,
+          "projectedScore": 124.5,
           "opponentProjectedScore": 106.3,
-          "spread": 13.2,
+          "spread": 18.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -1665,11 +1665,11 @@
           "actualScore": null,
           "opponentActualScore": null,
           "scoreDiff": null,
-          "winProbability": 62.4,
-          "projectedScore": 119.5,
+          "winProbability": 71.6,
+          "projectedScore": 124.5,
           "opponentProjectedScore": 113.4,
-          "spread": 6.1,
-          "spreadLabel": "+6.1 pts"
+          "spread": 11.1,
+          "spreadLabel": "+11.1 pts"
         },
         {
           "week": 14,
@@ -1681,11 +1681,11 @@
           "actualScore": null,
           "opponentActualScore": null,
           "scoreDiff": null,
-          "winProbability": 95.4,
-          "projectedScore": 119.5,
-          "opponentProjectedScore": 83.1,
-          "spread": 36.4,
-          "spreadLabel": "+36.4 pts"
+          "winProbability": 90.0,
+          "projectedScore": 124.5,
+          "opponentProjectedScore": 98.1,
+          "spread": 26.4,
+          "spreadLabel": "+26.4 pts"
         }
       ]
     },
@@ -1694,12 +1694,12 @@
       "teamName": "Team akwelch3492",
       "managerName": "akwelch3492",
       "powerRank": 7,
-      "powerScore": 76.9,
+      "powerScore": 77.0,
       "actualWins": 6,
       "actualLosses": 6,
       "actualPoints": 1365.64,
-      "rosExpectedWins": 0.9,
-      "rosExpectedLosses": 1.1,
+      "rosExpectedWins": 1.1,
+      "rosExpectedLosses": 0.9,
       "completedWeeks": [
         1,
         2,
@@ -1715,14 +1715,14 @@
         12
       ],
       "remainingWeeks": 2,
-      "expectedWins": 6.9,
+      "expectedWins": 7.1,
       "preSeasonExpectedWins": 5.3,
-      "winDelta": 1.6,
-      "expectedLosses": 7.1,
-      "playoffProbability": 48.1,
-      "championshipProbability": 4.0,
+      "winDelta": 1.8,
+      "expectedLosses": 6.9,
+      "playoffProbability": 57.6,
+      "championshipProbability": 5.4,
       "lastPlaceProbability": 0.0,
-      "medianSeed": 7,
+      "medianSeed": 6,
       "outlook": "Live playoff contender whose weekly variance will decide seeding.",
       "color": "#9f1239",
       "trajectory": [
@@ -1730,7 +1730,7 @@
           "milestone": "Pre-Season Baseline",
           "date": "2026-09-01",
           "expectedWins": 5.3,
-          "playoffOdds": 48.1,
+          "playoffOdds": 57.6,
           "rank": 7,
           "event": "Draft Audit Baseline"
         },
@@ -1738,15 +1738,15 @@
           "milestone": "Week 1 Kickoff",
           "date": "2026-09-09",
           "expectedWins": 5.4,
-          "playoffOdds": 48.1,
+          "playoffOdds": 57.6,
           "rank": 7,
           "event": "Pre-game Line Set"
         },
         {
           "milestone": "Week 1 Final Audit",
           "date": "2026-09-16",
-          "expectedWins": 6.9,
-          "playoffOdds": 48.1,
+          "expectedWins": 7.1,
+          "playoffOdds": 57.6,
           "rank": 7,
           "event": "Week 1 Final Audit & Efficiency"
         }
@@ -1764,8 +1764,8 @@
           "scoreDiff": -21.4,
           "winProbability": 0.0,
           "projectedScore": 106.3,
-          "opponentProjectedScore": 119.5,
-          "spread": -13.2,
+          "opponentProjectedScore": 124.5,
+          "spread": -18.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -1796,8 +1796,8 @@
           "scoreDiff": -8.0,
           "winProbability": 0.0,
           "projectedScore": 106.3,
-          "opponentProjectedScore": 113.8,
-          "spread": -7.5,
+          "opponentProjectedScore": 102.8,
+          "spread": 3.5,
           "spreadLabel": "FINAL"
         },
         {
@@ -1812,8 +1812,8 @@
           "scoreDiff": 1.78,
           "winProbability": 100.0,
           "projectedScore": 106.3,
-          "opponentProjectedScore": 102.2,
-          "spread": 4.1,
+          "opponentProjectedScore": 103.3,
+          "spread": 3.0,
           "spreadLabel": "FINAL"
         },
         {
@@ -1860,8 +1860,8 @@
           "scoreDiff": -1.08,
           "winProbability": 0.0,
           "projectedScore": 106.3,
-          "opponentProjectedScore": 84.9,
-          "spread": 21.4,
+          "opponentProjectedScore": 79.6,
+          "spread": 26.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -1892,8 +1892,8 @@
           "scoreDiff": -5.66,
           "winProbability": 0.0,
           "projectedScore": 106.3,
-          "opponentProjectedScore": 83.1,
-          "spread": 23.2,
+          "opponentProjectedScore": 98.1,
+          "spread": 8.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -1908,8 +1908,8 @@
           "scoreDiff": 1.88,
           "winProbability": 100.0,
           "projectedScore": 106.3,
-          "opponentProjectedScore": 99.6,
-          "spread": 6.7,
+          "opponentProjectedScore": 95.7,
+          "spread": 10.6,
           "spreadLabel": "FINAL"
         },
         {
@@ -1940,8 +1940,8 @@
           "scoreDiff": 18.76,
           "winProbability": 100.0,
           "projectedScore": 106.3,
-          "opponentProjectedScore": 119.5,
-          "spread": -13.2,
+          "opponentProjectedScore": 124.5,
+          "spread": -18.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -1970,25 +1970,25 @@
           "actualScore": null,
           "opponentActualScore": null,
           "scoreDiff": null,
-          "winProbability": 34.9,
+          "winProbability": 57.2,
           "projectedScore": 106.3,
-          "opponentProjectedScore": 113.8,
-          "spread": -7.5,
-          "spreadLabel": "-7.5 pts"
+          "opponentProjectedScore": 102.8,
+          "spread": 3.5,
+          "spreadLabel": "+3.5 pts"
         }
       ]
     },
     {
-      "rosterId": 4,
-      "teamName": "Team kong58",
-      "managerName": "kong58",
-      "powerRank": 4,
-      "powerScore": 82.0,
-      "actualWins": 5,
-      "actualLosses": 7,
-      "actualPoints": 1530.82,
-      "rosExpectedWins": 1.4,
-      "rosExpectedLosses": 0.6,
+      "rosterId": 12,
+      "teamName": "rLee3D",
+      "managerName": "rLee3D",
+      "powerRank": 10,
+      "powerScore": 70.4,
+      "actualWins": 6,
+      "actualLosses": 6,
+      "actualPoints": 1310.54,
+      "rosExpectedWins": 0.5,
+      "rosExpectedLosses": 1.5,
       "completedWeeks": [
         1,
         2,
@@ -2004,12 +2004,301 @@
         12
       ],
       "remainingWeeks": 2,
-      "expectedWins": 6.4,
+      "expectedWins": 6.5,
+      "preSeasonExpectedWins": 6.0,
+      "winDelta": 0.5,
+      "expectedLosses": 7.5,
+      "playoffProbability": 10.5,
+      "championshipProbability": 0.4,
+      "lastPlaceProbability": 0.0,
+      "medianSeed": 8,
+      "outlook": "Needs favorable close-game outcomes to climb into the bracket.",
+      "color": "#3f6212",
+      "trajectory": [
+        {
+          "milestone": "Pre-Season Baseline",
+          "date": "2026-09-01",
+          "expectedWins": 6.0,
+          "playoffOdds": 10.5,
+          "rank": 10,
+          "event": "Draft Audit Baseline"
+        },
+        {
+          "milestone": "Week 1 Kickoff",
+          "date": "2026-09-09",
+          "expectedWins": 6.0,
+          "playoffOdds": 10.5,
+          "rank": 10,
+          "event": "Pre-game Line Set"
+        },
+        {
+          "milestone": "Week 1 Final Audit",
+          "date": "2026-09-16",
+          "expectedWins": 6.5,
+          "playoffOdds": 10.5,
+          "rank": 10,
+          "event": "Week 1 Final Audit & Efficiency"
+        }
+      ],
+      "weeklySchedule": [
+        {
+          "week": 1,
+          "opponentRosterId": 1,
+          "opponentName": "Team jccbraves99",
+          "opponentManager": "jccbraves99",
+          "isCompleted": true,
+          "result": "W",
+          "actualScore": 162.16,
+          "opponentActualScore": 103.04,
+          "scoreDiff": 59.12,
+          "winProbability": 100.0,
+          "projectedScore": 98.1,
+          "opponentProjectedScore": 95.7,
+          "spread": 2.4,
+          "spreadLabel": "FINAL"
+        },
+        {
+          "week": 2,
+          "opponentRosterId": 4,
+          "opponentName": "Team kong58",
+          "opponentManager": "kong58",
+          "isCompleted": true,
+          "result": "L",
+          "actualScore": 107.0,
+          "opponentActualScore": 153.38,
+          "scoreDiff": -46.38,
+          "winProbability": 0.0,
+          "projectedScore": 98.1,
+          "opponentProjectedScore": 106.6,
+          "spread": -8.5,
+          "spreadLabel": "FINAL"
+        },
+        {
+          "week": 3,
+          "opponentRosterId": 6,
+          "opponentName": "Team Gnomeington",
+          "opponentManager": "Gnomeington",
+          "isCompleted": true,
+          "result": "L",
+          "actualScore": 110.04,
+          "opponentActualScore": 114.56,
+          "scoreDiff": -4.52,
+          "winProbability": 0.0,
+          "projectedScore": 98.1,
+          "opponentProjectedScore": 124.5,
+          "spread": -26.4,
+          "spreadLabel": "FINAL"
+        },
+        {
+          "week": 4,
+          "opponentRosterId": 7,
+          "opponentName": "Team bubberdubber",
+          "opponentManager": "bubberdubber",
+          "isCompleted": true,
+          "result": "W",
+          "actualScore": 128.18,
+          "opponentActualScore": 112.88,
+          "scoreDiff": 15.3,
+          "winProbability": 100.0,
+          "projectedScore": 98.1,
+          "opponentProjectedScore": 106.5,
+          "spread": -8.4,
+          "spreadLabel": "FINAL"
+        },
+        {
+          "week": 5,
+          "opponentRosterId": 11,
+          "opponentName": "Texas Tunas",
+          "opponentManager": "mdwelch11",
+          "isCompleted": true,
+          "result": "W",
+          "actualScore": 111.24,
+          "opponentActualScore": 81.7,
+          "scoreDiff": 29.54,
+          "winProbability": 100.0,
+          "projectedScore": 98.1,
+          "opponentProjectedScore": 102.8,
+          "spread": -4.7,
+          "spreadLabel": "FINAL"
+        },
+        {
+          "week": 6,
+          "opponentRosterId": 8,
+          "opponentName": "Team mannyrsox24",
+          "opponentManager": "mannyrsox24",
+          "isCompleted": true,
+          "result": "L",
+          "actualScore": 88.98,
+          "opponentActualScore": 136.1,
+          "scoreDiff": -47.12,
+          "winProbability": 0.0,
+          "projectedScore": 98.1,
+          "opponentProjectedScore": 103.3,
+          "spread": -5.2,
+          "spreadLabel": "FINAL"
+        },
+        {
+          "week": 7,
+          "opponentRosterId": 9,
+          "opponentName": "Team mtrebing31",
+          "opponentManager": "mtrebing31",
+          "isCompleted": true,
+          "result": "L",
+          "actualScore": 107.78,
+          "opponentActualScore": 120.28,
+          "scoreDiff": -12.5,
+          "winProbability": 0.0,
+          "projectedScore": 98.1,
+          "opponentProjectedScore": 104.0,
+          "spread": -5.9,
+          "spreadLabel": "FINAL"
+        },
+        {
+          "week": 8,
+          "opponentRosterId": 2,
+          "opponentName": "Gridiron Gorillas",
+          "opponentManager": "sduda351",
+          "isCompleted": true,
+          "result": "W",
+          "actualScore": 90.3,
+          "opponentActualScore": 83.94,
+          "scoreDiff": 6.36,
+          "winProbability": 100.0,
+          "projectedScore": 98.1,
+          "opponentProjectedScore": 86.6,
+          "spread": 11.5,
+          "spreadLabel": "FINAL"
+        },
+        {
+          "week": 9,
+          "opponentRosterId": 10,
+          "opponentName": "Team akwelch3492",
+          "opponentManager": "akwelch3492",
+          "isCompleted": true,
+          "result": "W",
+          "actualScore": 131.64,
+          "opponentActualScore": 125.98,
+          "scoreDiff": 5.66,
+          "winProbability": 100.0,
+          "projectedScore": 98.1,
+          "opponentProjectedScore": 106.3,
+          "spread": -8.2,
+          "spreadLabel": "FINAL"
+        },
+        {
+          "week": 10,
+          "opponentRosterId": 5,
+          "opponentName": "Team arkinsjt",
+          "opponentManager": "arkinsjt",
+          "isCompleted": true,
+          "result": "L",
+          "actualScore": 94.38,
+          "opponentActualScore": 124.48,
+          "scoreDiff": -30.1,
+          "winProbability": 0.0,
+          "projectedScore": 98.1,
+          "opponentProjectedScore": 113.4,
+          "spread": -15.3,
+          "spreadLabel": "FINAL"
+        },
+        {
+          "week": 11,
+          "opponentRosterId": 3,
+          "opponentName": "Team DRockefeller",
+          "opponentManager": "DRockefeller",
+          "isCompleted": true,
+          "result": "W",
+          "actualScore": 69.2,
+          "opponentActualScore": 54.66,
+          "scoreDiff": 14.54,
+          "winProbability": 100.0,
+          "projectedScore": 98.1,
+          "opponentProjectedScore": 79.6,
+          "spread": 18.5,
+          "spreadLabel": "FINAL"
+        },
+        {
+          "week": 12,
+          "opponentRosterId": 1,
+          "opponentName": "Team jccbraves99",
+          "opponentManager": "jccbraves99",
+          "isCompleted": true,
+          "result": "L",
+          "actualScore": 109.64,
+          "opponentActualScore": 119.56,
+          "scoreDiff": -9.92,
+          "winProbability": 0.0,
+          "projectedScore": 98.1,
+          "opponentProjectedScore": 95.7,
+          "spread": 2.4,
+          "spreadLabel": "FINAL"
+        },
+        {
+          "week": 13,
+          "opponentRosterId": 4,
+          "opponentName": "Team kong58",
+          "opponentManager": "kong58",
+          "isCompleted": false,
+          "result": null,
+          "actualScore": null,
+          "opponentActualScore": null,
+          "scoreDiff": null,
+          "winProbability": 33.0,
+          "projectedScore": 98.1,
+          "opponentProjectedScore": 106.6,
+          "spread": -8.5,
+          "spreadLabel": "-8.5 pts"
+        },
+        {
+          "week": 14,
+          "opponentRosterId": 6,
+          "opponentName": "Team Gnomeington",
+          "opponentManager": "Gnomeington",
+          "isCompleted": false,
+          "result": null,
+          "actualScore": null,
+          "opponentActualScore": null,
+          "scoreDiff": null,
+          "winProbability": 10.0,
+          "projectedScore": 98.1,
+          "opponentProjectedScore": 124.5,
+          "spread": -26.4,
+          "spreadLabel": "-26.4 pts"
+        }
+      ]
+    },
+    {
+      "rosterId": 4,
+      "teamName": "Team kong58",
+      "managerName": "kong58",
+      "powerRank": 4,
+      "powerScore": 82.0,
+      "actualWins": 5,
+      "actualLosses": 7,
+      "actualPoints": 1530.82,
+      "rosExpectedWins": 1.3,
+      "rosExpectedLosses": 0.7,
+      "completedWeeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "remainingWeeks": 2,
+      "expectedWins": 6.3,
       "preSeasonExpectedWins": 7.7,
-      "winDelta": -1.3,
-      "expectedLosses": 7.6,
-      "playoffProbability": 46.1,
-      "championshipProbability": 4.4,
+      "winDelta": -1.4,
+      "expectedLosses": 7.7,
+      "playoffProbability": 37.6,
+      "championshipProbability": 3.4,
       "lastPlaceProbability": 0.0,
       "medianSeed": 7,
       "outlook": "Needs favorable close-game outcomes to climb into the bracket.",
@@ -2019,7 +2308,7 @@
           "milestone": "Pre-Season Baseline",
           "date": "2026-09-01",
           "expectedWins": 7.7,
-          "playoffOdds": 46.1,
+          "playoffOdds": 37.6,
           "rank": 4,
           "event": "Draft Audit Baseline"
         },
@@ -2027,15 +2316,15 @@
           "milestone": "Week 1 Kickoff",
           "date": "2026-09-09",
           "expectedWins": 7.6,
-          "playoffOdds": 46.1,
+          "playoffOdds": 37.6,
           "rank": 4,
           "event": "Pre-game Line Set"
         },
         {
           "milestone": "Week 1 Final Audit",
           "date": "2026-09-16",
-          "expectedWins": 6.4,
-          "playoffOdds": 46.1,
+          "expectedWins": 6.3,
+          "playoffOdds": 37.6,
           "rank": 4,
           "event": "Week 1 Final Audit & Efficiency"
         }
@@ -2069,8 +2358,8 @@
           "scoreDiff": 46.38,
           "winProbability": 100.0,
           "projectedScore": 106.6,
-          "opponentProjectedScore": 83.1,
-          "spread": 23.5,
+          "opponentProjectedScore": 98.1,
+          "spread": 8.5,
           "spreadLabel": "FINAL"
         },
         {
@@ -2085,8 +2374,8 @@
           "scoreDiff": -5.96,
           "winProbability": 0.0,
           "projectedScore": 106.6,
-          "opponentProjectedScore": 99.6,
-          "spread": 7.0,
+          "opponentProjectedScore": 95.7,
+          "spread": 10.9,
           "spreadLabel": "FINAL"
         },
         {
@@ -2101,8 +2390,8 @@
           "scoreDiff": -27.04,
           "winProbability": 0.0,
           "projectedScore": 106.6,
-          "opponentProjectedScore": 84.9,
-          "spread": 21.7,
+          "opponentProjectedScore": 79.6,
+          "spread": 27.0,
           "spreadLabel": "FINAL"
         },
         {
@@ -2117,8 +2406,8 @@
           "scoreDiff": -2.54,
           "winProbability": 0.0,
           "projectedScore": 106.6,
-          "opponentProjectedScore": 119.5,
-          "spread": -12.9,
+          "opponentProjectedScore": 124.5,
+          "spread": -17.9,
           "spreadLabel": "FINAL"
         },
         {
@@ -2149,8 +2438,8 @@
           "scoreDiff": -47.26,
           "winProbability": 0.0,
           "projectedScore": 106.6,
-          "opponentProjectedScore": 113.8,
-          "spread": -7.2,
+          "opponentProjectedScore": 102.8,
+          "spread": 3.8,
           "spreadLabel": "FINAL"
         },
         {
@@ -2165,8 +2454,8 @@
           "scoreDiff": 7.66,
           "winProbability": 100.0,
           "projectedScore": 106.6,
-          "opponentProjectedScore": 102.2,
-          "spread": 4.4,
+          "opponentProjectedScore": 103.3,
+          "spread": 3.3,
           "spreadLabel": "FINAL"
         },
         {
@@ -2243,11 +2532,11 @@
           "actualScore": null,
           "opponentActualScore": null,
           "scoreDiff": null,
-          "winProbability": 87.6,
+          "winProbability": 67.0,
           "projectedScore": 106.6,
-          "opponentProjectedScore": 83.1,
-          "spread": 23.5,
-          "spreadLabel": "+23.5 pts"
+          "opponentProjectedScore": 98.1,
+          "spread": 8.5,
+          "spreadLabel": "+8.5 pts"
         },
         {
           "week": 14,
@@ -2259,11 +2548,11 @@
           "actualScore": null,
           "opponentActualScore": null,
           "scoreDiff": null,
-          "winProbability": 64.2,
+          "winProbability": 71.3,
           "projectedScore": 106.6,
-          "opponentProjectedScore": 99.6,
-          "spread": 7.0,
-          "spreadLabel": "+7.0 pts"
+          "opponentProjectedScore": 95.7,
+          "spread": 10.9,
+          "spreadLabel": "+10.9 pts"
         }
       ]
     },
@@ -2272,7 +2561,7 @@
       "teamName": "Team mtrebing31",
       "managerName": "mtrebing31",
       "powerRank": 5,
-      "powerScore": 77.6,
+      "powerScore": 78.1,
       "actualWins": 5,
       "actualLosses": 7,
       "actualPoints": 1316.08,
@@ -2297,7 +2586,7 @@
       "preSeasonExpectedWins": 6.7,
       "winDelta": -0.4,
       "expectedLosses": 7.7,
-      "playoffProbability": 5.8,
+      "playoffProbability": 5.2,
       "championshipProbability": 0.4,
       "lastPlaceProbability": 0.0,
       "medianSeed": 9,
@@ -2308,7 +2597,7 @@
           "milestone": "Pre-Season Baseline",
           "date": "2026-09-01",
           "expectedWins": 6.7,
-          "playoffOdds": 5.8,
+          "playoffOdds": 5.2,
           "rank": 5,
           "event": "Draft Audit Baseline"
         },
@@ -2316,7 +2605,7 @@
           "milestone": "Week 1 Kickoff",
           "date": "2026-09-09",
           "expectedWins": 6.7,
-          "playoffOdds": 5.8,
+          "playoffOdds": 5.2,
           "rank": 5,
           "event": "Pre-game Line Set"
         },
@@ -2324,7 +2613,7 @@
           "milestone": "Week 1 Final Audit",
           "date": "2026-09-16",
           "expectedWins": 6.3,
-          "playoffOdds": 5.8,
+          "playoffOdds": 5.2,
           "rank": 5,
           "event": "Week 1 Final Audit & Efficiency"
         }
@@ -2342,8 +2631,8 @@
           "scoreDiff": 47.24,
           "winProbability": 100.0,
           "projectedScore": 104.0,
-          "opponentProjectedScore": 113.8,
-          "spread": -9.8,
+          "opponentProjectedScore": 102.8,
+          "spread": 1.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -2358,8 +2647,8 @@
           "scoreDiff": -4.94,
           "winProbability": 0.0,
           "projectedScore": 104.0,
-          "opponentProjectedScore": 102.2,
-          "spread": 1.8,
+          "opponentProjectedScore": 103.3,
+          "spread": 0.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -2374,8 +2663,8 @@
           "scoreDiff": 14.62,
           "winProbability": 100.0,
           "projectedScore": 104.0,
-          "opponentProjectedScore": 84.9,
-          "spread": 19.1,
+          "opponentProjectedScore": 79.6,
+          "spread": 24.4,
           "spreadLabel": "FINAL"
         },
         {
@@ -2438,8 +2727,8 @@
           "scoreDiff": 12.5,
           "winProbability": 100.0,
           "projectedScore": 104.0,
-          "opponentProjectedScore": 83.1,
-          "spread": 20.9,
+          "opponentProjectedScore": 98.1,
+          "spread": 5.9,
           "spreadLabel": "FINAL"
         },
         {
@@ -2454,8 +2743,8 @@
           "scoreDiff": 43.38,
           "winProbability": 100.0,
           "projectedScore": 104.0,
-          "opponentProjectedScore": 99.6,
-          "spread": 4.4,
+          "opponentProjectedScore": 95.7,
+          "spread": 8.3,
           "spreadLabel": "FINAL"
         },
         {
@@ -2486,8 +2775,8 @@
           "scoreDiff": -42.48,
           "winProbability": 0.0,
           "projectedScore": 104.0,
-          "opponentProjectedScore": 119.5,
-          "spread": -15.5,
+          "opponentProjectedScore": 124.5,
+          "spread": -20.5,
           "spreadLabel": "FINAL"
         },
         {
@@ -2518,8 +2807,8 @@
           "scoreDiff": -21.82,
           "winProbability": 0.0,
           "projectedScore": 104.0,
-          "opponentProjectedScore": 113.8,
-          "spread": -9.8,
+          "opponentProjectedScore": 102.8,
+          "spread": 1.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -2532,11 +2821,11 @@
           "actualScore": null,
           "opponentActualScore": null,
           "scoreDiff": null,
-          "winProbability": 53.7,
+          "winProbability": 51.5,
           "projectedScore": 104.0,
-          "opponentProjectedScore": 102.2,
-          "spread": 1.8,
-          "spreadLabel": "+1.8 pts"
+          "opponentProjectedScore": 103.3,
+          "spread": 0.7,
+          "spreadLabel": "+0.7 pts"
         },
         {
           "week": 14,
@@ -2548,300 +2837,11 @@
           "actualScore": null,
           "opponentActualScore": null,
           "scoreDiff": null,
-          "winProbability": 83.1,
+          "winProbability": 88.4,
           "projectedScore": 104.0,
-          "opponentProjectedScore": 84.9,
-          "spread": 19.1,
-          "spreadLabel": "+19.1 pts"
-        }
-      ]
-    },
-    {
-      "rosterId": 12,
-      "teamName": "rLee3D",
-      "managerName": "rLee3D",
-      "powerRank": 11,
-      "powerScore": 63.6,
-      "actualWins": 6,
-      "actualLosses": 6,
-      "actualPoints": 1310.54,
-      "rosExpectedWins": 0.3,
-      "rosExpectedLosses": 1.7,
-      "completedWeeks": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "remainingWeeks": 2,
-      "expectedWins": 6.3,
-      "preSeasonExpectedWins": 6.0,
-      "winDelta": 0.3,
-      "expectedLosses": 7.7,
-      "playoffProbability": 4.5,
-      "championshipProbability": 0.0,
-      "lastPlaceProbability": 0.0,
-      "medianSeed": 9,
-      "outlook": "Needs favorable close-game outcomes to climb into the bracket.",
-      "color": "#3f6212",
-      "trajectory": [
-        {
-          "milestone": "Pre-Season Baseline",
-          "date": "2026-09-01",
-          "expectedWins": 6.0,
-          "playoffOdds": 4.5,
-          "rank": 11,
-          "event": "Draft Audit Baseline"
-        },
-        {
-          "milestone": "Week 1 Kickoff",
-          "date": "2026-09-09",
-          "expectedWins": 6.0,
-          "playoffOdds": 4.5,
-          "rank": 11,
-          "event": "Pre-game Line Set"
-        },
-        {
-          "milestone": "Week 1 Final Audit",
-          "date": "2026-09-16",
-          "expectedWins": 6.3,
-          "playoffOdds": 4.5,
-          "rank": 11,
-          "event": "Week 1 Final Audit & Efficiency"
-        }
-      ],
-      "weeklySchedule": [
-        {
-          "week": 1,
-          "opponentRosterId": 1,
-          "opponentName": "Team jccbraves99",
-          "opponentManager": "jccbraves99",
-          "isCompleted": true,
-          "result": "W",
-          "actualScore": 162.16,
-          "opponentActualScore": 103.04,
-          "scoreDiff": 59.12,
-          "winProbability": 100.0,
-          "projectedScore": 83.1,
-          "opponentProjectedScore": 99.6,
-          "spread": -16.5,
-          "spreadLabel": "FINAL"
-        },
-        {
-          "week": 2,
-          "opponentRosterId": 4,
-          "opponentName": "Team kong58",
-          "opponentManager": "kong58",
-          "isCompleted": true,
-          "result": "L",
-          "actualScore": 107.0,
-          "opponentActualScore": 153.38,
-          "scoreDiff": -46.38,
-          "winProbability": 0.0,
-          "projectedScore": 83.1,
-          "opponentProjectedScore": 106.6,
-          "spread": -23.5,
-          "spreadLabel": "FINAL"
-        },
-        {
-          "week": 3,
-          "opponentRosterId": 6,
-          "opponentName": "Team Gnomeington",
-          "opponentManager": "Gnomeington",
-          "isCompleted": true,
-          "result": "L",
-          "actualScore": 110.04,
-          "opponentActualScore": 114.56,
-          "scoreDiff": -4.52,
-          "winProbability": 0.0,
-          "projectedScore": 83.1,
-          "opponentProjectedScore": 119.5,
-          "spread": -36.4,
-          "spreadLabel": "FINAL"
-        },
-        {
-          "week": 4,
-          "opponentRosterId": 7,
-          "opponentName": "Team bubberdubber",
-          "opponentManager": "bubberdubber",
-          "isCompleted": true,
-          "result": "W",
-          "actualScore": 128.18,
-          "opponentActualScore": 112.88,
-          "scoreDiff": 15.3,
-          "winProbability": 100.0,
-          "projectedScore": 83.1,
-          "opponentProjectedScore": 106.5,
-          "spread": -23.4,
-          "spreadLabel": "FINAL"
-        },
-        {
-          "week": 5,
-          "opponentRosterId": 11,
-          "opponentName": "Texas Tunas",
-          "opponentManager": "mdwelch11",
-          "isCompleted": true,
-          "result": "W",
-          "actualScore": 111.24,
-          "opponentActualScore": 81.7,
-          "scoreDiff": 29.54,
-          "winProbability": 100.0,
-          "projectedScore": 83.1,
-          "opponentProjectedScore": 113.8,
-          "spread": -30.7,
-          "spreadLabel": "FINAL"
-        },
-        {
-          "week": 6,
-          "opponentRosterId": 8,
-          "opponentName": "Team mannyrsox24",
-          "opponentManager": "mannyrsox24",
-          "isCompleted": true,
-          "result": "L",
-          "actualScore": 88.98,
-          "opponentActualScore": 136.1,
-          "scoreDiff": -47.12,
-          "winProbability": 0.0,
-          "projectedScore": 83.1,
-          "opponentProjectedScore": 102.2,
-          "spread": -19.1,
-          "spreadLabel": "FINAL"
-        },
-        {
-          "week": 7,
-          "opponentRosterId": 9,
-          "opponentName": "Team mtrebing31",
-          "opponentManager": "mtrebing31",
-          "isCompleted": true,
-          "result": "L",
-          "actualScore": 107.78,
-          "opponentActualScore": 120.28,
-          "scoreDiff": -12.5,
-          "winProbability": 0.0,
-          "projectedScore": 83.1,
-          "opponentProjectedScore": 104.0,
-          "spread": -20.9,
-          "spreadLabel": "FINAL"
-        },
-        {
-          "week": 8,
-          "opponentRosterId": 2,
-          "opponentName": "Gridiron Gorillas",
-          "opponentManager": "sduda351",
-          "isCompleted": true,
-          "result": "W",
-          "actualScore": 90.3,
-          "opponentActualScore": 83.94,
-          "scoreDiff": 6.36,
-          "winProbability": 100.0,
-          "projectedScore": 83.1,
-          "opponentProjectedScore": 86.6,
-          "spread": -3.5,
-          "spreadLabel": "FINAL"
-        },
-        {
-          "week": 9,
-          "opponentRosterId": 10,
-          "opponentName": "Team akwelch3492",
-          "opponentManager": "akwelch3492",
-          "isCompleted": true,
-          "result": "W",
-          "actualScore": 131.64,
-          "opponentActualScore": 125.98,
-          "scoreDiff": 5.66,
-          "winProbability": 100.0,
-          "projectedScore": 83.1,
-          "opponentProjectedScore": 106.3,
-          "spread": -23.2,
-          "spreadLabel": "FINAL"
-        },
-        {
-          "week": 10,
-          "opponentRosterId": 5,
-          "opponentName": "Team arkinsjt",
-          "opponentManager": "arkinsjt",
-          "isCompleted": true,
-          "result": "L",
-          "actualScore": 94.38,
-          "opponentActualScore": 124.48,
-          "scoreDiff": -30.1,
-          "winProbability": 0.0,
-          "projectedScore": 83.1,
-          "opponentProjectedScore": 113.4,
-          "spread": -30.3,
-          "spreadLabel": "FINAL"
-        },
-        {
-          "week": 11,
-          "opponentRosterId": 3,
-          "opponentName": "Team DRockefeller",
-          "opponentManager": "DRockefeller",
-          "isCompleted": true,
-          "result": "W",
-          "actualScore": 69.2,
-          "opponentActualScore": 54.66,
-          "scoreDiff": 14.54,
-          "winProbability": 100.0,
-          "projectedScore": 83.1,
-          "opponentProjectedScore": 84.9,
-          "spread": -1.8,
-          "spreadLabel": "FINAL"
-        },
-        {
-          "week": 12,
-          "opponentRosterId": 1,
-          "opponentName": "Team jccbraves99",
-          "opponentManager": "jccbraves99",
-          "isCompleted": true,
-          "result": "L",
-          "actualScore": 109.64,
-          "opponentActualScore": 119.56,
-          "scoreDiff": -9.92,
-          "winProbability": 0.0,
-          "projectedScore": 83.1,
-          "opponentProjectedScore": 99.6,
-          "spread": -16.5,
-          "spreadLabel": "FINAL"
-        },
-        {
-          "week": 13,
-          "opponentRosterId": 4,
-          "opponentName": "Team kong58",
-          "opponentManager": "kong58",
-          "isCompleted": false,
-          "result": null,
-          "actualScore": null,
-          "opponentActualScore": null,
-          "scoreDiff": null,
-          "winProbability": 12.4,
-          "projectedScore": 83.1,
-          "opponentProjectedScore": 106.6,
-          "spread": -23.5,
-          "spreadLabel": "-23.5 pts"
-        },
-        {
-          "week": 14,
-          "opponentRosterId": 6,
-          "opponentName": "Team Gnomeington",
-          "opponentManager": "Gnomeington",
-          "isCompleted": false,
-          "result": null,
-          "actualScore": null,
-          "opponentActualScore": null,
-          "scoreDiff": null,
-          "winProbability": 4.6,
-          "projectedScore": 83.1,
-          "opponentProjectedScore": 119.5,
-          "spread": -36.4,
-          "spreadLabel": "-36.4 pts"
+          "opponentProjectedScore": 79.6,
+          "spread": 24.4,
+          "spreadLabel": "+24.4 pts"
         }
       ]
     },
@@ -2849,8 +2849,8 @@
       "rosterId": 1,
       "teamName": "Team jccbraves99",
       "managerName": "jccbraves99",
-      "powerRank": 9,
-      "powerScore": 76.2,
+      "powerRank": 8,
+      "powerScore": 76.3,
       "actualWins": 5,
       "actualLosses": 7,
       "actualPoints": 1371.92,
@@ -2875,8 +2875,8 @@
       "preSeasonExpectedWins": 6.6,
       "winDelta": -0.5,
       "expectedLosses": 7.9,
-      "playoffProbability": 21.6,
-      "championshipProbability": 0.8,
+      "playoffProbability": 16.3,
+      "championshipProbability": 0.5,
       "lastPlaceProbability": 0.0,
       "medianSeed": 8,
       "outlook": "Needs favorable close-game outcomes to climb into the bracket.",
@@ -2886,24 +2886,24 @@
           "milestone": "Pre-Season Baseline",
           "date": "2026-09-01",
           "expectedWins": 6.6,
-          "playoffOdds": 21.6,
-          "rank": 9,
+          "playoffOdds": 16.3,
+          "rank": 8,
           "event": "Draft Audit Baseline"
         },
         {
           "milestone": "Week 1 Kickoff",
           "date": "2026-09-09",
           "expectedWins": 6.6,
-          "playoffOdds": 21.6,
-          "rank": 9,
+          "playoffOdds": 16.3,
+          "rank": 8,
           "event": "Pre-game Line Set"
         },
         {
           "milestone": "Week 1 Final Audit",
           "date": "2026-09-16",
           "expectedWins": 6.1,
-          "playoffOdds": 21.6,
-          "rank": 9,
+          "playoffOdds": 16.3,
+          "rank": 8,
           "event": "Week 1 Final Audit & Efficiency"
         }
       ],
@@ -2919,9 +2919,9 @@
           "opponentActualScore": 162.16,
           "scoreDiff": -59.12,
           "winProbability": 0.0,
-          "projectedScore": 99.6,
-          "opponentProjectedScore": 83.1,
-          "spread": 16.5,
+          "projectedScore": 95.7,
+          "opponentProjectedScore": 98.1,
+          "spread": -2.4,
           "spreadLabel": "FINAL"
         },
         {
@@ -2935,9 +2935,9 @@
           "opponentActualScore": 74.02,
           "scoreDiff": 75.6,
           "winProbability": 100.0,
-          "projectedScore": 99.6,
-          "opponentProjectedScore": 84.9,
-          "spread": 14.7,
+          "projectedScore": 95.7,
+          "opponentProjectedScore": 79.6,
+          "spread": 16.1,
           "spreadLabel": "FINAL"
         },
         {
@@ -2951,9 +2951,9 @@
           "opponentActualScore": 144.58,
           "scoreDiff": 5.96,
           "winProbability": 100.0,
-          "projectedScore": 99.6,
+          "projectedScore": 95.7,
           "opponentProjectedScore": 106.6,
-          "spread": -7.0,
+          "spread": -10.9,
           "spreadLabel": "FINAL"
         },
         {
@@ -2967,9 +2967,9 @@
           "opponentActualScore": 109.32,
           "scoreDiff": 9.34,
           "winProbability": 100.0,
-          "projectedScore": 99.6,
-          "opponentProjectedScore": 119.5,
-          "spread": -19.9,
+          "projectedScore": 95.7,
+          "opponentProjectedScore": 124.5,
+          "spread": -28.8,
           "spreadLabel": "FINAL"
         },
         {
@@ -2983,9 +2983,9 @@
           "opponentActualScore": 152.94,
           "scoreDiff": -24.22,
           "winProbability": 0.0,
-          "projectedScore": 99.6,
+          "projectedScore": 95.7,
           "opponentProjectedScore": 106.5,
-          "spread": -6.9,
+          "spread": -10.8,
           "spreadLabel": "FINAL"
         },
         {
@@ -2999,9 +2999,9 @@
           "opponentActualScore": 79.98,
           "scoreDiff": -9.36,
           "winProbability": 0.0,
-          "projectedScore": 99.6,
-          "opponentProjectedScore": 113.8,
-          "spread": -14.2,
+          "projectedScore": 95.7,
+          "opponentProjectedScore": 102.8,
+          "spread": -7.1,
           "spreadLabel": "FINAL"
         },
         {
@@ -3015,9 +3015,9 @@
           "opponentActualScore": 123.08,
           "scoreDiff": -24.5,
           "winProbability": 0.0,
-          "projectedScore": 99.6,
-          "opponentProjectedScore": 102.2,
-          "spread": -2.6,
+          "projectedScore": 95.7,
+          "opponentProjectedScore": 103.3,
+          "spread": -7.6,
           "spreadLabel": "FINAL"
         },
         {
@@ -3031,9 +3031,9 @@
           "opponentActualScore": 134.46,
           "scoreDiff": -43.38,
           "winProbability": 0.0,
-          "projectedScore": 99.6,
+          "projectedScore": 95.7,
           "opponentProjectedScore": 104.0,
-          "spread": -4.4,
+          "spread": -8.3,
           "spreadLabel": "FINAL"
         },
         {
@@ -3047,9 +3047,9 @@
           "opponentActualScore": 89.08,
           "scoreDiff": 34.2,
           "winProbability": 100.0,
-          "projectedScore": 99.6,
+          "projectedScore": 95.7,
           "opponentProjectedScore": 86.6,
-          "spread": 13.0,
+          "spread": 9.1,
           "spreadLabel": "FINAL"
         },
         {
@@ -3063,9 +3063,9 @@
           "opponentActualScore": 104.5,
           "scoreDiff": -1.88,
           "winProbability": 0.0,
-          "projectedScore": 99.6,
+          "projectedScore": 95.7,
           "opponentProjectedScore": 106.3,
-          "spread": -6.7,
+          "spread": -10.6,
           "spreadLabel": "FINAL"
         },
         {
@@ -3079,9 +3079,9 @@
           "opponentActualScore": 124.76,
           "scoreDiff": -9.16,
           "winProbability": 0.0,
-          "projectedScore": 99.6,
+          "projectedScore": 95.7,
           "opponentProjectedScore": 113.4,
-          "spread": -13.8,
+          "spread": -17.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -3095,9 +3095,9 @@
           "opponentActualScore": 109.64,
           "scoreDiff": 9.92,
           "winProbability": 100.0,
-          "projectedScore": 99.6,
-          "opponentProjectedScore": 83.1,
-          "spread": 16.5,
+          "projectedScore": 95.7,
+          "opponentProjectedScore": 98.1,
+          "spread": -2.4,
           "spreadLabel": "FINAL"
         },
         {
@@ -3110,11 +3110,11 @@
           "actualScore": null,
           "opponentActualScore": null,
           "scoreDiff": null,
-          "winProbability": 77.3,
-          "projectedScore": 99.6,
-          "opponentProjectedScore": 84.9,
-          "spread": 14.7,
-          "spreadLabel": "+14.7 pts"
+          "winProbability": 79.3,
+          "projectedScore": 95.7,
+          "opponentProjectedScore": 79.6,
+          "spread": 16.1,
+          "spreadLabel": "+16.1 pts"
         },
         {
           "week": 14,
@@ -3126,11 +3126,11 @@
           "actualScore": null,
           "opponentActualScore": null,
           "scoreDiff": null,
-          "winProbability": 35.8,
-          "projectedScore": 99.6,
+          "winProbability": 28.7,
+          "projectedScore": 95.7,
           "opponentProjectedScore": 106.6,
-          "spread": -7.0,
-          "spreadLabel": "-7.0 pts"
+          "spread": -10.9,
+          "spreadLabel": "-10.9 pts"
         }
       ]
     },
@@ -3138,300 +3138,11 @@
       "rosterId": 3,
       "teamName": "Team DRockefeller",
       "managerName": "DRockefeller",
-      "powerRank": 10,
-      "powerScore": 69.9,
+      "powerRank": 11,
+      "powerScore": 68.3,
       "actualWins": 5,
       "actualLosses": 7,
       "actualPoints": 1171.52,
-      "rosExpectedWins": 0.5,
-      "rosExpectedLosses": 1.5,
-      "completedWeeks": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "remainingWeeks": 2,
-      "expectedWins": 5.5,
-      "preSeasonExpectedWins": 6.9,
-      "winDelta": -1.4,
-      "expectedLosses": 8.5,
-      "playoffProbability": 0.8,
-      "championshipProbability": 0.0,
-      "lastPlaceProbability": 0.0,
-      "medianSeed": 11,
-      "outlook": "Needs favorable close-game outcomes to climb into the bracket.",
-      "color": "#b91c1c",
-      "trajectory": [
-        {
-          "milestone": "Pre-Season Baseline",
-          "date": "2026-09-01",
-          "expectedWins": 6.9,
-          "playoffOdds": 0.8,
-          "rank": 10,
-          "event": "Draft Audit Baseline"
-        },
-        {
-          "milestone": "Week 1 Kickoff",
-          "date": "2026-09-09",
-          "expectedWins": 6.8,
-          "playoffOdds": 0.8,
-          "rank": 10,
-          "event": "Pre-game Line Set"
-        },
-        {
-          "milestone": "Week 1 Final Audit",
-          "date": "2026-09-16",
-          "expectedWins": 5.5,
-          "playoffOdds": 0.8,
-          "rank": 10,
-          "event": "Week 1 Final Audit & Efficiency"
-        }
-      ],
-      "weeklySchedule": [
-        {
-          "week": 1,
-          "opponentRosterId": 8,
-          "opponentName": "Team mannyrsox24",
-          "opponentManager": "mannyrsox24",
-          "isCompleted": true,
-          "result": "W",
-          "actualScore": 109.52,
-          "opponentActualScore": 101.36,
-          "scoreDiff": 8.16,
-          "winProbability": 100.0,
-          "projectedScore": 84.9,
-          "opponentProjectedScore": 102.2,
-          "spread": -17.3,
-          "spreadLabel": "FINAL"
-        },
-        {
-          "week": 2,
-          "opponentRosterId": 1,
-          "opponentName": "Team jccbraves99",
-          "opponentManager": "jccbraves99",
-          "isCompleted": true,
-          "result": "L",
-          "actualScore": 74.02,
-          "opponentActualScore": 149.62,
-          "scoreDiff": -75.6,
-          "winProbability": 0.0,
-          "projectedScore": 84.9,
-          "opponentProjectedScore": 99.6,
-          "spread": -14.7,
-          "spreadLabel": "FINAL"
-        },
-        {
-          "week": 3,
-          "opponentRosterId": 9,
-          "opponentName": "Team mtrebing31",
-          "opponentManager": "mtrebing31",
-          "isCompleted": true,
-          "result": "L",
-          "actualScore": 103.06,
-          "opponentActualScore": 117.68,
-          "scoreDiff": -14.62,
-          "winProbability": 0.0,
-          "projectedScore": 84.9,
-          "opponentProjectedScore": 104.0,
-          "spread": -19.1,
-          "spreadLabel": "FINAL"
-        },
-        {
-          "week": 4,
-          "opponentRosterId": 4,
-          "opponentName": "Team kong58",
-          "opponentManager": "kong58",
-          "isCompleted": true,
-          "result": "W",
-          "actualScore": 128.76,
-          "opponentActualScore": 101.72,
-          "scoreDiff": 27.04,
-          "winProbability": 100.0,
-          "projectedScore": 84.9,
-          "opponentProjectedScore": 106.6,
-          "spread": -21.7,
-          "spreadLabel": "FINAL"
-        },
-        {
-          "week": 5,
-          "opponentRosterId": 2,
-          "opponentName": "Gridiron Gorillas",
-          "opponentManager": "sduda351",
-          "isCompleted": true,
-          "result": "W",
-          "actualScore": 105.86,
-          "opponentActualScore": 74.84,
-          "scoreDiff": 31.02,
-          "winProbability": 100.0,
-          "projectedScore": 84.9,
-          "opponentProjectedScore": 86.6,
-          "spread": -1.7,
-          "spreadLabel": "FINAL"
-        },
-        {
-          "week": 6,
-          "opponentRosterId": 6,
-          "opponentName": "Team Gnomeington",
-          "opponentManager": "Gnomeington",
-          "isCompleted": true,
-          "result": "W",
-          "actualScore": 101.7,
-          "opponentActualScore": 72.1,
-          "scoreDiff": 29.6,
-          "winProbability": 100.0,
-          "projectedScore": 84.9,
-          "opponentProjectedScore": 119.5,
-          "spread": -34.6,
-          "spreadLabel": "FINAL"
-        },
-        {
-          "week": 7,
-          "opponentRosterId": 10,
-          "opponentName": "Team akwelch3492",
-          "opponentManager": "akwelch3492",
-          "isCompleted": true,
-          "result": "W",
-          "actualScore": 106.84,
-          "opponentActualScore": 105.76,
-          "scoreDiff": 1.08,
-          "winProbability": 100.0,
-          "projectedScore": 84.9,
-          "opponentProjectedScore": 106.3,
-          "spread": -21.4,
-          "spreadLabel": "FINAL"
-        },
-        {
-          "week": 8,
-          "opponentRosterId": 7,
-          "opponentName": "Team bubberdubber",
-          "opponentManager": "bubberdubber",
-          "isCompleted": true,
-          "result": "L",
-          "actualScore": 93.36,
-          "opponentActualScore": 149.2,
-          "scoreDiff": -55.84,
-          "winProbability": 0.0,
-          "projectedScore": 84.9,
-          "opponentProjectedScore": 106.5,
-          "spread": -21.6,
-          "spreadLabel": "FINAL"
-        },
-        {
-          "week": 9,
-          "opponentRosterId": 5,
-          "opponentName": "Team arkinsjt",
-          "opponentManager": "arkinsjt",
-          "isCompleted": true,
-          "result": "L",
-          "actualScore": 91.66,
-          "opponentActualScore": 136.0,
-          "scoreDiff": -44.34,
-          "winProbability": 0.0,
-          "projectedScore": 84.9,
-          "opponentProjectedScore": 113.4,
-          "spread": -28.5,
-          "spreadLabel": "FINAL"
-        },
-        {
-          "week": 10,
-          "opponentRosterId": 11,
-          "opponentName": "Texas Tunas",
-          "opponentManager": "mdwelch11",
-          "isCompleted": true,
-          "result": "L",
-          "actualScore": 77.62,
-          "opponentActualScore": 159.76,
-          "scoreDiff": -82.14,
-          "winProbability": 0.0,
-          "projectedScore": 84.9,
-          "opponentProjectedScore": 113.8,
-          "spread": -28.9,
-          "spreadLabel": "FINAL"
-        },
-        {
-          "week": 11,
-          "opponentRosterId": 12,
-          "opponentName": "rLee3D",
-          "opponentManager": "rLee3D",
-          "isCompleted": true,
-          "result": "L",
-          "actualScore": 54.66,
-          "opponentActualScore": 69.2,
-          "scoreDiff": -14.54,
-          "winProbability": 0.0,
-          "projectedScore": 84.9,
-          "opponentProjectedScore": 83.1,
-          "spread": 1.8,
-          "spreadLabel": "FINAL"
-        },
-        {
-          "week": 12,
-          "opponentRosterId": 8,
-          "opponentName": "Team mannyrsox24",
-          "opponentManager": "mannyrsox24",
-          "isCompleted": true,
-          "result": "L",
-          "actualScore": 124.46,
-          "opponentActualScore": 146.14,
-          "scoreDiff": -21.68,
-          "winProbability": 0.0,
-          "projectedScore": 84.9,
-          "opponentProjectedScore": 102.2,
-          "spread": -17.3,
-          "spreadLabel": "FINAL"
-        },
-        {
-          "week": 13,
-          "opponentRosterId": 1,
-          "opponentName": "Team jccbraves99",
-          "opponentManager": "jccbraves99",
-          "isCompleted": false,
-          "result": null,
-          "actualScore": null,
-          "opponentActualScore": null,
-          "scoreDiff": null,
-          "winProbability": 22.7,
-          "projectedScore": 84.9,
-          "opponentProjectedScore": 99.6,
-          "spread": -14.7,
-          "spreadLabel": "-14.7 pts"
-        },
-        {
-          "week": 14,
-          "opponentRosterId": 9,
-          "opponentName": "Team mtrebing31",
-          "opponentManager": "mtrebing31",
-          "isCompleted": false,
-          "result": null,
-          "actualScore": null,
-          "opponentActualScore": null,
-          "scoreDiff": null,
-          "winProbability": 16.9,
-          "projectedScore": 84.9,
-          "opponentProjectedScore": 104.0,
-          "spread": -19.1,
-          "spreadLabel": "-19.1 pts"
-        }
-      ]
-    },
-    {
-      "rosterId": 2,
-      "teamName": "Gridiron Gorillas",
-      "managerName": "sduda351",
-      "powerRank": 12,
-      "powerScore": 57.6,
-      "actualWins": 1,
-      "actualLosses": 11,
-      "actualPoints": 1037.64,
       "rosExpectedWins": 0.4,
       "rosExpectedLosses": 1.6,
       "completedWeeks": [
@@ -3449,10 +3160,299 @@
         12
       ],
       "remainingWeeks": 2,
-      "expectedWins": 1.4,
+      "expectedWins": 5.4,
+      "preSeasonExpectedWins": 6.9,
+      "winDelta": -1.5,
+      "expectedLosses": 8.6,
+      "playoffProbability": 0.3,
+      "championshipProbability": 0.0,
+      "lastPlaceProbability": 0.0,
+      "medianSeed": 11,
+      "outlook": "Needs favorable close-game outcomes to climb into the bracket.",
+      "color": "#b91c1c",
+      "trajectory": [
+        {
+          "milestone": "Pre-Season Baseline",
+          "date": "2026-09-01",
+          "expectedWins": 6.9,
+          "playoffOdds": 0.3,
+          "rank": 11,
+          "event": "Draft Audit Baseline"
+        },
+        {
+          "milestone": "Week 1 Kickoff",
+          "date": "2026-09-09",
+          "expectedWins": 6.8,
+          "playoffOdds": 0.3,
+          "rank": 11,
+          "event": "Pre-game Line Set"
+        },
+        {
+          "milestone": "Week 1 Final Audit",
+          "date": "2026-09-16",
+          "expectedWins": 5.4,
+          "playoffOdds": 0.3,
+          "rank": 11,
+          "event": "Week 1 Final Audit & Efficiency"
+        }
+      ],
+      "weeklySchedule": [
+        {
+          "week": 1,
+          "opponentRosterId": 8,
+          "opponentName": "Team mannyrsox24",
+          "opponentManager": "mannyrsox24",
+          "isCompleted": true,
+          "result": "W",
+          "actualScore": 109.52,
+          "opponentActualScore": 101.36,
+          "scoreDiff": 8.16,
+          "winProbability": 100.0,
+          "projectedScore": 79.6,
+          "opponentProjectedScore": 103.3,
+          "spread": -23.7,
+          "spreadLabel": "FINAL"
+        },
+        {
+          "week": 2,
+          "opponentRosterId": 1,
+          "opponentName": "Team jccbraves99",
+          "opponentManager": "jccbraves99",
+          "isCompleted": true,
+          "result": "L",
+          "actualScore": 74.02,
+          "opponentActualScore": 149.62,
+          "scoreDiff": -75.6,
+          "winProbability": 0.0,
+          "projectedScore": 79.6,
+          "opponentProjectedScore": 95.7,
+          "spread": -16.1,
+          "spreadLabel": "FINAL"
+        },
+        {
+          "week": 3,
+          "opponentRosterId": 9,
+          "opponentName": "Team mtrebing31",
+          "opponentManager": "mtrebing31",
+          "isCompleted": true,
+          "result": "L",
+          "actualScore": 103.06,
+          "opponentActualScore": 117.68,
+          "scoreDiff": -14.62,
+          "winProbability": 0.0,
+          "projectedScore": 79.6,
+          "opponentProjectedScore": 104.0,
+          "spread": -24.4,
+          "spreadLabel": "FINAL"
+        },
+        {
+          "week": 4,
+          "opponentRosterId": 4,
+          "opponentName": "Team kong58",
+          "opponentManager": "kong58",
+          "isCompleted": true,
+          "result": "W",
+          "actualScore": 128.76,
+          "opponentActualScore": 101.72,
+          "scoreDiff": 27.04,
+          "winProbability": 100.0,
+          "projectedScore": 79.6,
+          "opponentProjectedScore": 106.6,
+          "spread": -27.0,
+          "spreadLabel": "FINAL"
+        },
+        {
+          "week": 5,
+          "opponentRosterId": 2,
+          "opponentName": "Gridiron Gorillas",
+          "opponentManager": "sduda351",
+          "isCompleted": true,
+          "result": "W",
+          "actualScore": 105.86,
+          "opponentActualScore": 74.84,
+          "scoreDiff": 31.02,
+          "winProbability": 100.0,
+          "projectedScore": 79.6,
+          "opponentProjectedScore": 86.6,
+          "spread": -7.0,
+          "spreadLabel": "FINAL"
+        },
+        {
+          "week": 6,
+          "opponentRosterId": 6,
+          "opponentName": "Team Gnomeington",
+          "opponentManager": "Gnomeington",
+          "isCompleted": true,
+          "result": "W",
+          "actualScore": 101.7,
+          "opponentActualScore": 72.1,
+          "scoreDiff": 29.6,
+          "winProbability": 100.0,
+          "projectedScore": 79.6,
+          "opponentProjectedScore": 124.5,
+          "spread": -44.9,
+          "spreadLabel": "FINAL"
+        },
+        {
+          "week": 7,
+          "opponentRosterId": 10,
+          "opponentName": "Team akwelch3492",
+          "opponentManager": "akwelch3492",
+          "isCompleted": true,
+          "result": "W",
+          "actualScore": 106.84,
+          "opponentActualScore": 105.76,
+          "scoreDiff": 1.08,
+          "winProbability": 100.0,
+          "projectedScore": 79.6,
+          "opponentProjectedScore": 106.3,
+          "spread": -26.7,
+          "spreadLabel": "FINAL"
+        },
+        {
+          "week": 8,
+          "opponentRosterId": 7,
+          "opponentName": "Team bubberdubber",
+          "opponentManager": "bubberdubber",
+          "isCompleted": true,
+          "result": "L",
+          "actualScore": 93.36,
+          "opponentActualScore": 149.2,
+          "scoreDiff": -55.84,
+          "winProbability": 0.0,
+          "projectedScore": 79.6,
+          "opponentProjectedScore": 106.5,
+          "spread": -26.9,
+          "spreadLabel": "FINAL"
+        },
+        {
+          "week": 9,
+          "opponentRosterId": 5,
+          "opponentName": "Team arkinsjt",
+          "opponentManager": "arkinsjt",
+          "isCompleted": true,
+          "result": "L",
+          "actualScore": 91.66,
+          "opponentActualScore": 136.0,
+          "scoreDiff": -44.34,
+          "winProbability": 0.0,
+          "projectedScore": 79.6,
+          "opponentProjectedScore": 113.4,
+          "spread": -33.8,
+          "spreadLabel": "FINAL"
+        },
+        {
+          "week": 10,
+          "opponentRosterId": 11,
+          "opponentName": "Texas Tunas",
+          "opponentManager": "mdwelch11",
+          "isCompleted": true,
+          "result": "L",
+          "actualScore": 77.62,
+          "opponentActualScore": 159.76,
+          "scoreDiff": -82.14,
+          "winProbability": 0.0,
+          "projectedScore": 79.6,
+          "opponentProjectedScore": 102.8,
+          "spread": -23.2,
+          "spreadLabel": "FINAL"
+        },
+        {
+          "week": 11,
+          "opponentRosterId": 12,
+          "opponentName": "rLee3D",
+          "opponentManager": "rLee3D",
+          "isCompleted": true,
+          "result": "L",
+          "actualScore": 54.66,
+          "opponentActualScore": 69.2,
+          "scoreDiff": -14.54,
+          "winProbability": 0.0,
+          "projectedScore": 79.6,
+          "opponentProjectedScore": 98.1,
+          "spread": -18.5,
+          "spreadLabel": "FINAL"
+        },
+        {
+          "week": 12,
+          "opponentRosterId": 8,
+          "opponentName": "Team mannyrsox24",
+          "opponentManager": "mannyrsox24",
+          "isCompleted": true,
+          "result": "L",
+          "actualScore": 124.46,
+          "opponentActualScore": 146.14,
+          "scoreDiff": -21.68,
+          "winProbability": 0.0,
+          "projectedScore": 79.6,
+          "opponentProjectedScore": 103.3,
+          "spread": -23.7,
+          "spreadLabel": "FINAL"
+        },
+        {
+          "week": 13,
+          "opponentRosterId": 1,
+          "opponentName": "Team jccbraves99",
+          "opponentManager": "jccbraves99",
+          "isCompleted": false,
+          "result": null,
+          "actualScore": null,
+          "opponentActualScore": null,
+          "scoreDiff": null,
+          "winProbability": 20.7,
+          "projectedScore": 79.6,
+          "opponentProjectedScore": 95.7,
+          "spread": -16.1,
+          "spreadLabel": "-16.1 pts"
+        },
+        {
+          "week": 14,
+          "opponentRosterId": 9,
+          "opponentName": "Team mtrebing31",
+          "opponentManager": "mtrebing31",
+          "isCompleted": false,
+          "result": null,
+          "actualScore": null,
+          "opponentActualScore": null,
+          "scoreDiff": null,
+          "winProbability": 11.6,
+          "projectedScore": 79.6,
+          "opponentProjectedScore": 104.0,
+          "spread": -24.4,
+          "spreadLabel": "-24.4 pts"
+        }
+      ]
+    },
+    {
+      "rosterId": 2,
+      "teamName": "Gridiron Gorillas",
+      "managerName": "sduda351",
+      "powerRank": 12,
+      "powerScore": 60.7,
+      "actualWins": 1,
+      "actualLosses": 11,
+      "actualPoints": 1037.64,
+      "rosExpectedWins": 0.5,
+      "rosExpectedLosses": 1.5,
+      "completedWeeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "remainingWeeks": 2,
+      "expectedWins": 1.5,
       "preSeasonExpectedWins": 2.1,
-      "winDelta": -0.7,
-      "expectedLosses": 12.6,
+      "winDelta": -0.6,
+      "expectedLosses": 12.5,
       "playoffProbability": 0.0,
       "championshipProbability": 0.0,
       "lastPlaceProbability": 100.0,
@@ -3479,7 +3479,7 @@
         {
           "milestone": "Week 1 Final Audit",
           "date": "2026-09-16",
-          "expectedWins": 1.4,
+          "expectedWins": 1.5,
           "playoffOdds": 0.0,
           "rank": 12,
           "event": "Week 1 Final Audit & Efficiency"
@@ -3514,8 +3514,8 @@
           "scoreDiff": -59.0,
           "winProbability": 0.0,
           "projectedScore": 86.6,
-          "opponentProjectedScore": 113.8,
-          "spread": -27.2,
+          "opponentProjectedScore": 102.8,
+          "spread": -16.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -3530,8 +3530,8 @@
           "scoreDiff": -44.6,
           "winProbability": 0.0,
           "projectedScore": 86.6,
-          "opponentProjectedScore": 102.2,
-          "spread": -15.6,
+          "opponentProjectedScore": 103.3,
+          "spread": -16.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -3562,8 +3562,8 @@
           "scoreDiff": -31.02,
           "winProbability": 0.0,
           "projectedScore": 86.6,
-          "opponentProjectedScore": 84.9,
-          "spread": 1.7,
+          "opponentProjectedScore": 79.6,
+          "spread": 7.0,
           "spreadLabel": "FINAL"
         },
         {
@@ -3610,8 +3610,8 @@
           "scoreDiff": -6.36,
           "winProbability": 0.0,
           "projectedScore": 86.6,
-          "opponentProjectedScore": 83.1,
-          "spread": 3.5,
+          "opponentProjectedScore": 98.1,
+          "spread": -11.5,
           "spreadLabel": "FINAL"
         },
         {
@@ -3626,8 +3626,8 @@
           "scoreDiff": -34.2,
           "winProbability": 0.0,
           "projectedScore": 86.6,
-          "opponentProjectedScore": 99.6,
-          "spread": -13.0,
+          "opponentProjectedScore": 95.7,
+          "spread": -9.1,
           "spreadLabel": "FINAL"
         },
         {
@@ -3658,8 +3658,8 @@
           "scoreDiff": -74.5,
           "winProbability": 0.0,
           "projectedScore": 86.6,
-          "opponentProjectedScore": 119.5,
-          "spread": -32.9,
+          "opponentProjectedScore": 124.5,
+          "spread": -37.9,
           "spreadLabel": "FINAL"
         },
         {
@@ -3688,11 +3688,11 @@
           "actualScore": null,
           "opponentActualScore": null,
           "scoreDiff": null,
-          "winProbability": 9.4,
+          "winProbability": 20.6,
           "projectedScore": 86.6,
-          "opponentProjectedScore": 113.8,
-          "spread": -27.2,
-          "spreadLabel": "-27.2 pts"
+          "opponentProjectedScore": 102.8,
+          "spread": -16.2,
+          "spreadLabel": "-16.2 pts"
         },
         {
           "week": 14,
@@ -3704,11 +3704,11 @@
           "actualScore": null,
           "opponentActualScore": null,
           "scoreDiff": null,
-          "winProbability": 21.4,
+          "winProbability": 19.9,
           "projectedScore": 86.6,
-          "opponentProjectedScore": 102.2,
-          "spread": -15.6,
-          "spreadLabel": "-15.6 pts"
+          "opponentProjectedScore": 103.3,
+          "spread": -16.7,
+          "spreadLabel": "-16.7 pts"
         }
       ]
     }
