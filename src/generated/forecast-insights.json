@@ -1,20 +1,20 @@
 {
-  "forecastRunId": "fc_202612080326_42",
-  "generatedAt": "2026-12-08T03:26:08.197333+00:00",
+  "forecastRunId": "fc_202612080609_42",
+  "generatedAt": "2026-12-08T06:09:08.223021+00:00",
   "simulationsCount": 10000,
   "randomSeed": 42,
   "modelVersion": "v2.0-canonical-power-final-results",
-  "powerSnapshotAt": "2026-12-08T03:25:46.890577+00:00",
+  "powerSnapshotAt": "2026-12-08T06:08:59.960357+00:00",
   "rosterInsightsAt": "2026-08-20T15:03:38.112470+00:00",
-  "recapSnapshotAt": "2026-12-08T03:26:06.611589+00:00",
+  "recapSnapshotAt": "2026-12-08T06:09:07.334962+00:00",
   "methodology": "Monte Carlo estimates using the weekly Power Index, verified final results, a 14-week schedule and a 6-team playoff bracket. The mapping from roster value to scoring distributions is a modeling assumption, not an empirically calibrated guarantee.",
   "teams": {
     "1": {
       "rosterId": 1,
       "teamName": "Ertz & Krafts \ud83c\udfc6",
       "projectedRank": 2,
-      "expectedSeed": 2.8,
-      "medianSeed": 3,
+      "expectedSeed": 4.7,
+      "medianSeed": 5,
       "powerRank": 2,
       "powerScore": 79.09,
       "powerRankDelta": 0,
@@ -61,11 +61,11 @@
         "volatilityImpactNarrative": "With a stable profile (22.1/100), the model applies a weekly scoring standard deviation of \u00b112.9 pts. The top 3 starters account for 42.8% of starting redraft value and RBs represent 46.7%. In 10,000 simulations, this volatility models an expected weekly floor of 113.6 pts (10th percentile) and a shootout ceiling of 146.7 pts (90th percentile)."
       },
       "actualWins": 8,
-      "actualLosses": 4,
+      "actualLosses": 5,
       "actualTies": 0,
-      "actualPoints": 1610.6,
-      "rosExpectedWins": 1.3,
-      "rosExpectedLosses": 0.7,
+      "actualPoints": 1700.32,
+      "rosExpectedWins": 0.8,
+      "rosExpectedLosses": 0.2,
       "completedWeeks": [
         1,
         2,
@@ -78,46 +78,47 @@
         9,
         10,
         11,
-        12
+        12,
+        13
       ],
-      "remainingWeeks": 2,
-      "expectedWins": 9.3,
-      "expectedLosses": 4.7,
-      "expectedPointsFor": 1871.0,
-      "playoffProbability": 99.6,
-      "byeProbability": 40.2,
-      "championshipProbability": 24.7,
+      "remainingWeeks": 1,
+      "expectedWins": 8.8,
+      "expectedLosses": 5.2,
+      "expectedPointsFor": 1830.7,
+      "playoffProbability": 100.0,
+      "byeProbability": 0.0,
+      "championshipProbability": 19.0,
       "lastPlaceProbability": 0.0,
-      "bestCaseSeed": 1,
-      "worstCaseSeed": 7,
+      "bestCaseSeed": 3,
+      "worstCaseSeed": 6,
       "seedDistribution": [
         {
           "seed": 1,
-          "probability": 25.6
+          "probability": 0.0
         },
         {
           "seed": 2,
-          "probability": 14.7
+          "probability": 0.0
         },
         {
           "seed": 3,
-          "probability": 26.7
+          "probability": 6.9
         },
         {
           "seed": 4,
-          "probability": 21.6
+          "probability": 32.3
         },
         {
           "seed": 5,
-          "probability": 7.0
+          "probability": 41.5
         },
         {
           "seed": 6,
-          "probability": 4.1
+          "probability": 19.3
         },
         {
           "seed": 7,
-          "probability": 0.4
+          "probability": 0.0
         },
         {
           "seed": 8,
@@ -325,16 +326,16 @@
           "week": 13,
           "opponentRosterId": 12,
           "opponentName": "Bronco Stampede",
-          "isCompleted": false,
-          "result": null,
-          "actualScore": null,
-          "opponentActualScore": null,
-          "scoreDiff": null,
-          "winProbability": 43.5,
-          "projectedScore": 130.1,
-          "opponentProjectedScore": 133.3,
+          "isCompleted": true,
+          "result": "L",
+          "actualScore": 89.72,
+          "opponentActualScore": 160.28,
+          "scoreDiff": -70.56,
+          "winProbability": 0.0,
+          "projectedScore": 89.7,
+          "opponentProjectedScore": 160.3,
           "spread": -3.2,
-          "spreadLabel": "-3.2 pts"
+          "spreadLabel": "FINAL"
         },
         {
           "week": 14,
@@ -353,26 +354,26 @@
         }
       ],
       "fluctuationNarrative": {
-        "headline": "9.3 expected wins \u00b7 24.7% title probability",
-        "trend": "Rising",
+        "headline": "8.8 expected wins \u00b7 19.0% title probability",
+        "trend": "Falling",
         "primaryDriver": "SIMULATION_UPDATE",
-        "analysis": "The current simulation projects 9.3 wins, a 99.6% playoff chance and a 24.7% title chance, with 12 completed weeks locked.",
+        "analysis": "The current simulation projects 8.8 wins, a 100.0% playoff chance and a 19.0% title chance, with 13 completed weeks locked.",
         "keyRisk": "Probabilities depend on roster-value and scoring-variance assumptions; they are estimates, not guarantees.",
         "historyNotes": [
           {
-            "date": "2026-12-07T06:39:23.961837+00:00",
-            "event": "Previous published simulation",
-            "expectedWins": 9.2,
-            "playoffOdds": 99.6,
-            "titleOdds": 24.0,
-            "rank": 2
-          },
-          {
             "date": "2026-12-08T03:26:08.197333+00:00",
-            "event": "Current simulation",
+            "event": "Previous published simulation",
             "expectedWins": 9.3,
             "playoffOdds": 99.6,
             "titleOdds": 24.7,
+            "rank": 2
+          },
+          {
+            "date": "2026-12-08T06:09:08.223021+00:00",
+            "event": "Current simulation",
+            "expectedWins": 8.8,
+            "playoffOdds": 100.0,
+            "titleOdds": 19.0,
             "rank": 2
           }
         ]
@@ -382,7 +383,7 @@
       "rosterId": 2,
       "teamName": "2 Dagos and A Dream",
       "projectedRank": 6,
-      "expectedSeed": 4.0,
+      "expectedSeed": 3.3,
       "medianSeed": 4,
       "powerRank": 8,
       "powerScore": 38.95,
@@ -429,12 +430,12 @@
         },
         "volatilityImpactNarrative": "With a high variance profile (89.8/100), the model applies a weekly scoring standard deviation of \u00b117.3 pts. The top 3 starters account for 80.7% of starting redraft value and RBs represent 84.7%. In 10,000 simulations, this volatility models an expected weekly floor of 96.7 pts (10th percentile) and a shootout ceiling of 141.1 pts (90th percentile)."
       },
-      "actualWins": 8,
+      "actualWins": 9,
       "actualLosses": 4,
       "actualTies": 0,
-      "actualPoints": 1585.02,
-      "rosExpectedWins": 1.0,
-      "rosExpectedLosses": 1.0,
+      "actualPoints": 1720.28,
+      "rosExpectedWins": 0.4,
+      "rosExpectedLosses": 0.6,
       "completedWeeks": [
         1,
         2,
@@ -447,50 +448,51 @@
         9,
         10,
         11,
-        12
+        12,
+        13
       ],
-      "remainingWeeks": 2,
-      "expectedWins": 9.0,
-      "expectedLosses": 5.0,
-      "expectedPointsFor": 1822.7,
-      "playoffProbability": 97.9,
-      "byeProbability": 25.4,
-      "championshipProbability": 5.4,
+      "remainingWeeks": 1,
+      "expectedWins": 9.4,
+      "expectedLosses": 4.6,
+      "expectedPointsFor": 1839.0,
+      "playoffProbability": 100.0,
+      "byeProbability": 40.5,
+      "championshipProbability": 6.6,
       "lastPlaceProbability": 0.0,
       "bestCaseSeed": 1,
-      "worstCaseSeed": 8,
+      "worstCaseSeed": 6,
       "seedDistribution": [
         {
           "seed": 1,
-          "probability": 6.2
+          "probability": 10.4
         },
         {
           "seed": 2,
-          "probability": 19.2
+          "probability": 30.0
         },
         {
           "seed": 3,
-          "probability": 8.0
+          "probability": 8.7
         },
         {
           "seed": 4,
-          "probability": 22.9
+          "probability": 26.7
         },
         {
           "seed": 5,
-          "probability": 23.7
+          "probability": 18.6
         },
         {
           "seed": 6,
-          "probability": 17.9
+          "probability": 5.5
         },
         {
           "seed": 7,
-          "probability": 2.0
+          "probability": 0.0
         },
         {
           "seed": 8,
-          "probability": 0.1
+          "probability": 0.0
         },
         {
           "seed": 9,
@@ -694,16 +696,16 @@
           "week": 13,
           "opponentRosterId": 4,
           "opponentName": "Bub\u2019s Club",
-          "isCompleted": false,
-          "result": null,
-          "actualScore": null,
-          "opponentActualScore": null,
-          "scoreDiff": null,
-          "winProbability": 61.6,
-          "projectedScore": 118.9,
-          "opponentProjectedScore": 112.4,
+          "isCompleted": true,
+          "result": "W",
+          "actualScore": 135.26,
+          "opponentActualScore": 108.22,
+          "scoreDiff": 27.04,
+          "winProbability": 100.0,
+          "projectedScore": 135.3,
+          "opponentProjectedScore": 108.2,
           "spread": 6.5,
-          "spreadLabel": "+6.5 pts"
+          "spreadLabel": "FINAL"
         },
         {
           "week": 14,
@@ -722,26 +724,26 @@
         }
       ],
       "fluctuationNarrative": {
-        "headline": "9.0 expected wins \u00b7 5.4% title probability",
-        "trend": "Stable",
+        "headline": "9.4 expected wins \u00b7 6.6% title probability",
+        "trend": "Rising",
         "primaryDriver": "SIMULATION_UPDATE",
-        "analysis": "The current simulation projects 9.0 wins, a 97.9% playoff chance and a 5.4% title chance, with 12 completed weeks locked.",
+        "analysis": "The current simulation projects 9.4 wins, a 100.0% playoff chance and a 6.6% title chance, with 13 completed weeks locked.",
         "keyRisk": "Probabilities depend on roster-value and scoring-variance assumptions; they are estimates, not guarantees.",
         "historyNotes": [
           {
-            "date": "2026-12-07T06:39:23.961837+00:00",
-            "event": "Previous published simulation",
-            "expectedWins": 9.0,
-            "playoffOdds": 97.7,
-            "titleOdds": 5.2,
-            "rank": 6
-          },
-          {
             "date": "2026-12-08T03:26:08.197333+00:00",
-            "event": "Current simulation",
+            "event": "Previous published simulation",
             "expectedWins": 9.0,
             "playoffOdds": 97.9,
             "titleOdds": 5.4,
+            "rank": 6
+          },
+          {
+            "date": "2026-12-08T06:09:08.223021+00:00",
+            "event": "Current simulation",
+            "expectedWins": 9.4,
+            "playoffOdds": 100.0,
+            "titleOdds": 6.6,
             "rank": 6
           }
         ]
@@ -750,14 +752,14 @@
     "3": {
       "rosterId": 3,
       "teamName": "The Ape",
-      "projectedRank": 4,
-      "expectedSeed": 4.1,
-      "medianSeed": 4,
+      "projectedRank": 5,
+      "expectedSeed": 3.5,
+      "medianSeed": 3,
       "powerRank": 4,
       "powerScore": 59.16,
-      "powerRankDelta": 0,
-      "powerDeltaLabel": "Even with Power Rank",
-      "powerConnectionNarrative": "Title odds rank #4 versus Power Index #4. The forecast also includes completed results, schedule and simulated weekly scoring variance. The difference alone does not identify a causal driver.",
+      "powerRankDelta": -1,
+      "powerDeltaLabel": "-1 vs Power Rank",
+      "powerConnectionNarrative": "Title odds rank #5 versus Power Index #4. The forecast also includes completed results, schedule and simulated weekly scoring variance. The difference alone does not identify a causal driver.",
       "modelFactors": {
         "compositePowerScore": 59.2,
         "projectedMeanScore": 124.6,
@@ -798,12 +800,12 @@
         },
         "volatilityImpactNarrative": "With a balanced profile (52.2/100), the model applies a weekly scoring standard deviation of \u00b114.9 pts. The top 3 starters account for 51.9% of starting redraft value and RBs represent 29.3%. In 10,000 simulations, this volatility models an expected weekly floor of 105.5 pts (10th percentile) and a shootout ceiling of 143.7 pts (90th percentile)."
       },
-      "actualWins": 8,
+      "actualWins": 9,
       "actualLosses": 4,
       "actualTies": 0,
-      "actualPoints": 1481.26,
-      "rosExpectedWins": 1.3,
-      "rosExpectedLosses": 0.7,
+      "actualPoints": 1619.74,
+      "rosExpectedWins": 0.7,
+      "rosExpectedLosses": 0.3,
       "completedWeeks": [
         1,
         2,
@@ -816,50 +818,51 @@
         9,
         10,
         11,
-        12
+        12,
+        13
       ],
-      "remainingWeeks": 2,
-      "expectedWins": 9.3,
-      "expectedLosses": 4.7,
-      "expectedPointsFor": 1730.1,
-      "playoffProbability": 94.9,
-      "byeProbability": 23.2,
-      "championshipProbability": 10.1,
+      "remainingWeeks": 1,
+      "expectedWins": 9.7,
+      "expectedLosses": 4.3,
+      "expectedPointsFor": 1744.2,
+      "playoffProbability": 100.0,
+      "byeProbability": 18.7,
+      "championshipProbability": 10.7,
       "lastPlaceProbability": 0.0,
-      "bestCaseSeed": 1,
-      "worstCaseSeed": 8,
+      "bestCaseSeed": 2,
+      "worstCaseSeed": 6,
       "seedDistribution": [
         {
           "seed": 1,
-          "probability": 4.1
+          "probability": 0.0
         },
         {
           "seed": 2,
-          "probability": 19.1
+          "probability": 18.7
         },
         {
           "seed": 3,
-          "probability": 19.1
+          "probability": 53.0
         },
         {
           "seed": 4,
-          "probability": 11.9
+          "probability": 1.4
         },
         {
           "seed": 5,
-          "probability": 21.9
+          "probability": 10.1
         },
         {
           "seed": 6,
-          "probability": 18.8
+          "probability": 16.9
         },
         {
           "seed": 7,
-          "probability": 4.4
+          "probability": 0.0
         },
         {
           "seed": 8,
-          "probability": 0.8
+          "probability": 0.0
         },
         {
           "seed": 9,
@@ -1063,16 +1066,16 @@
           "week": 13,
           "opponentRosterId": 9,
           "opponentName": "Max\u2019s Shadynasty",
-          "isCompleted": false,
-          "result": null,
-          "actualScore": null,
-          "opponentActualScore": null,
-          "scoreDiff": null,
-          "winProbability": 56.4,
-          "projectedScore": 124.6,
-          "opponentProjectedScore": 121.1,
+          "isCompleted": true,
+          "result": "W",
+          "actualScore": 138.48,
+          "opponentActualScore": 108.06,
+          "scoreDiff": 30.42,
+          "winProbability": 100.0,
+          "projectedScore": 138.5,
+          "opponentProjectedScore": 108.1,
           "spread": 3.5,
-          "spreadLabel": "+3.5 pts"
+          "spreadLabel": "FINAL"
         },
         {
           "week": 14,
@@ -1091,27 +1094,27 @@
         }
       ],
       "fluctuationNarrative": {
-        "headline": "9.3 expected wins \u00b7 10.1% title probability",
-        "trend": "Stable",
+        "headline": "9.7 expected wins \u00b7 10.7% title probability",
+        "trend": "Rising",
         "primaryDriver": "SIMULATION_UPDATE",
-        "analysis": "The current simulation projects 9.3 wins, a 94.9% playoff chance and a 10.1% title chance, with 12 completed weeks locked.",
+        "analysis": "The current simulation projects 9.7 wins, a 100.0% playoff chance and a 10.7% title chance, with 13 completed weeks locked.",
         "keyRisk": "Probabilities depend on roster-value and scoring-variance assumptions; they are estimates, not guarantees.",
         "historyNotes": [
           {
-            "date": "2026-12-07T06:39:23.961837+00:00",
-            "event": "Previous published simulation",
-            "expectedWins": 9.3,
-            "playoffOdds": 94.6,
-            "titleOdds": 10.6,
-            "rank": 4
-          },
-          {
             "date": "2026-12-08T03:26:08.197333+00:00",
-            "event": "Current simulation",
+            "event": "Previous published simulation",
             "expectedWins": 9.3,
             "playoffOdds": 94.9,
             "titleOdds": 10.1,
             "rank": 4
+          },
+          {
+            "date": "2026-12-08T06:09:08.223021+00:00",
+            "event": "Current simulation",
+            "expectedWins": 9.7,
+            "playoffOdds": 100.0,
+            "titleOdds": 10.7,
+            "rank": 5
           }
         ]
       }
@@ -1120,7 +1123,7 @@
       "rosterId": 4,
       "teamName": "Bub\u2019s Club",
       "projectedRank": 10,
-      "expectedSeed": 9.9,
+      "expectedSeed": 10.0,
       "medianSeed": 10,
       "powerRank": 10,
       "powerScore": 15.76,
@@ -1168,11 +1171,11 @@
         "volatilityImpactNarrative": "With a high variance profile (79.0/100), the model applies a weekly scoring standard deviation of \u00b116.6 pts. The top 3 starters account for 64.3% of starting redraft value and RBs represent 57.6%. In 10,000 simulations, this volatility models an expected weekly floor of 91.1 pts (10th percentile) and a shootout ceiling of 133.7 pts (90th percentile)."
       },
       "actualWins": 4,
-      "actualLosses": 8,
+      "actualLosses": 9,
       "actualTies": 0,
-      "actualPoints": 1270.58,
-      "rosExpectedWins": 0.7,
-      "rosExpectedLosses": 1.3,
+      "actualPoints": 1378.8,
+      "rosExpectedWins": 0.3,
+      "rosExpectedLosses": 0.7,
       "completedWeeks": [
         1,
         2,
@@ -1185,17 +1188,18 @@
         9,
         10,
         11,
-        12
+        12,
+        13
       ],
-      "remainingWeeks": 2,
-      "expectedWins": 4.7,
-      "expectedLosses": 9.3,
-      "expectedPointsFor": 1494.9,
+      "remainingWeeks": 1,
+      "expectedWins": 4.3,
+      "expectedLosses": 9.7,
+      "expectedPointsFor": 1491.1,
       "playoffProbability": 0.0,
       "byeProbability": 0.0,
       "championshipProbability": 0.0,
       "lastPlaceProbability": 0.0,
-      "bestCaseSeed": 9,
+      "bestCaseSeed": 10,
       "worstCaseSeed": 11,
       "seedDistribution": [
         {
@@ -1232,15 +1236,15 @@
         },
         {
           "seed": 9,
-          "probability": 17.6
+          "probability": 0.0
         },
         {
           "seed": 10,
-          "probability": 77.6
+          "probability": 99.9
         },
         {
           "seed": 11,
-          "probability": 4.8
+          "probability": 0.1
         },
         {
           "seed": 12,
@@ -1432,16 +1436,16 @@
           "week": 13,
           "opponentRosterId": 2,
           "opponentName": "2 Dagos and A Dream",
-          "isCompleted": false,
-          "result": null,
-          "actualScore": null,
-          "opponentActualScore": null,
-          "scoreDiff": null,
-          "winProbability": 38.4,
-          "projectedScore": 112.4,
-          "opponentProjectedScore": 118.9,
+          "isCompleted": true,
+          "result": "L",
+          "actualScore": 108.22,
+          "opponentActualScore": 135.26,
+          "scoreDiff": -27.04,
+          "winProbability": 0.0,
+          "projectedScore": 108.2,
+          "opponentProjectedScore": 135.3,
           "spread": -6.5,
-          "spreadLabel": "-6.5 pts"
+          "spreadLabel": "FINAL"
         },
         {
           "week": 14,
@@ -1460,14 +1464,14 @@
         }
       ],
       "fluctuationNarrative": {
-        "headline": "4.7 expected wins \u00b7 0.0% title probability",
-        "trend": "Stable",
+        "headline": "4.3 expected wins \u00b7 0.0% title probability",
+        "trend": "Falling",
         "primaryDriver": "SIMULATION_UPDATE",
-        "analysis": "The current simulation projects 4.7 wins, a 0.0% playoff chance and a 0.0% title chance, with 12 completed weeks locked.",
+        "analysis": "The current simulation projects 4.3 wins, a 0.0% playoff chance and a 0.0% title chance, with 13 completed weeks locked.",
         "keyRisk": "Probabilities depend on roster-value and scoring-variance assumptions; they are estimates, not guarantees.",
         "historyNotes": [
           {
-            "date": "2026-12-07T06:39:23.961837+00:00",
+            "date": "2026-12-08T03:26:08.197333+00:00",
             "event": "Previous published simulation",
             "expectedWins": 4.7,
             "playoffOdds": 0.0,
@@ -1475,9 +1479,9 @@
             "rank": 10
           },
           {
-            "date": "2026-12-08T03:26:08.197333+00:00",
+            "date": "2026-12-08T06:09:08.223021+00:00",
             "event": "Current simulation",
-            "expectedWins": 4.7,
+            "expectedWins": 4.3,
             "playoffOdds": 0.0,
             "titleOdds": 0.0,
             "rank": 10
@@ -1489,7 +1493,7 @@
       "rosterId": 5,
       "teamName": "My Nabers Tetties",
       "projectedRank": 9,
-      "expectedSeed": 9.2,
+      "expectedSeed": 8.9,
       "medianSeed": 9,
       "powerRank": 11,
       "powerScore": 13.12,
@@ -1536,12 +1540,12 @@
         },
         "volatilityImpactNarrative": "With a volatile profile (67.5/100), the model applies a weekly scoring standard deviation of \u00b115.9 pts. The top 3 starters account for 61.8% of starting redraft value and RBs represent 0.0%. In 10,000 simulations, this volatility models an expected weekly floor of 91.3 pts (10th percentile) and a shootout ceiling of 132.0 pts (90th percentile)."
       },
-      "actualWins": 5,
+      "actualWins": 6,
       "actualLosses": 7,
       "actualTies": 0,
-      "actualPoints": 1288.82,
-      "rosExpectedWins": 0.7,
-      "rosExpectedLosses": 1.3,
+      "actualPoints": 1355.76,
+      "rosExpectedWins": 0.3,
+      "rosExpectedLosses": 0.7,
       "completedWeeks": [
         1,
         2,
@@ -1554,18 +1558,19 @@
         9,
         10,
         11,
-        12
+        12,
+        13
       ],
-      "remainingWeeks": 2,
-      "expectedWins": 5.7,
-      "expectedLosses": 8.3,
-      "expectedPointsFor": 1512.2,
+      "remainingWeeks": 1,
+      "expectedWins": 6.3,
+      "expectedLosses": 7.7,
+      "expectedPointsFor": 1467.5,
       "playoffProbability": 0.0,
       "byeProbability": 0.0,
       "championshipProbability": 0.0,
       "lastPlaceProbability": 0.0,
       "bestCaseSeed": 8,
-      "worstCaseSeed": 11,
+      "worstCaseSeed": 9,
       "seedDistribution": [
         {
           "seed": 1,
@@ -1597,19 +1602,19 @@
         },
         {
           "seed": 8,
-          "probability": 2.3
+          "probability": 11.5
         },
         {
           "seed": 9,
-          "probability": 79.7
+          "probability": 88.5
         },
         {
           "seed": 10,
-          "probability": 17.8
+          "probability": 0.0
         },
         {
           "seed": 11,
-          "probability": 0.2
+          "probability": 0.0
         },
         {
           "seed": 12,
@@ -1801,16 +1806,16 @@
           "week": 13,
           "opponentRosterId": 11,
           "opponentName": "Terry Tate\u2019s Pain Train",
-          "isCompleted": false,
-          "result": null,
-          "actualScore": null,
-          "opponentActualScore": null,
-          "scoreDiff": null,
-          "winProbability": 40.1,
-          "projectedScore": 111.7,
-          "opponentProjectedScore": 117.2,
+          "isCompleted": true,
+          "result": "W",
+          "actualScore": 66.94,
+          "opponentActualScore": 64.12,
+          "scoreDiff": 2.82,
+          "winProbability": 100.0,
+          "projectedScore": 66.9,
+          "opponentProjectedScore": 64.1,
           "spread": -5.5,
-          "spreadLabel": "-5.5 pts"
+          "spreadLabel": "FINAL"
         },
         {
           "week": 14,
@@ -1829,14 +1834,14 @@
         }
       ],
       "fluctuationNarrative": {
-        "headline": "5.7 expected wins \u00b7 0.0% title probability",
-        "trend": "Stable",
+        "headline": "6.3 expected wins \u00b7 0.0% title probability",
+        "trend": "Rising",
         "primaryDriver": "SIMULATION_UPDATE",
-        "analysis": "The current simulation projects 5.7 wins, a 0.0% playoff chance and a 0.0% title chance, with 12 completed weeks locked.",
+        "analysis": "The current simulation projects 6.3 wins, a 0.0% playoff chance and a 0.0% title chance, with 13 completed weeks locked.",
         "keyRisk": "Probabilities depend on roster-value and scoring-variance assumptions; they are estimates, not guarantees.",
         "historyNotes": [
           {
-            "date": "2026-12-07T06:39:23.961837+00:00",
+            "date": "2026-12-08T03:26:08.197333+00:00",
             "event": "Previous published simulation",
             "expectedWins": 5.7,
             "playoffOdds": 0.0,
@@ -1844,9 +1849,9 @@
             "rank": 9
           },
           {
-            "date": "2026-12-08T03:26:08.197333+00:00",
+            "date": "2026-12-08T06:09:08.223021+00:00",
             "event": "Current simulation",
-            "expectedWins": 5.7,
+            "expectedWins": 6.3,
             "playoffOdds": 0.0,
             "titleOdds": 0.0,
             "rank": 9
@@ -1858,7 +1863,7 @@
       "rosterId": 6,
       "teamName": "Final Boss",
       "projectedRank": 11,
-      "expectedSeed": 10.9,
+      "expectedSeed": 11.0,
       "medianSeed": 11,
       "powerRank": 12,
       "powerScore": 11.02,
@@ -1906,11 +1911,11 @@
         "volatilityImpactNarrative": "With a high variance profile (70.7/100), the model applies a weekly scoring standard deviation of \u00b116.1 pts. The top 3 starters account for 58.7% of starting redraft value and RBs represent 16.2%. In 10,000 simulations, this volatility models an expected weekly floor of 90.4 pts (10th percentile) and a shootout ceiling of 131.7 pts (90th percentile)."
       },
       "actualWins": 3,
-      "actualLosses": 9,
+      "actualLosses": 10,
       "actualTies": 0,
-      "actualPoints": 1223.92,
-      "rosExpectedWins": 0.4,
-      "rosExpectedLosses": 1.6,
+      "actualPoints": 1301.82,
+      "rosExpectedWins": 0.2,
+      "rosExpectedLosses": 0.8,
       "completedWeeks": [
         1,
         2,
@@ -1923,17 +1928,18 @@
         9,
         10,
         11,
-        12
+        12,
+        13
       ],
-      "remainingWeeks": 2,
-      "expectedWins": 3.4,
-      "expectedLosses": 10.6,
-      "expectedPointsFor": 1446.1,
+      "remainingWeeks": 1,
+      "expectedWins": 3.2,
+      "expectedLosses": 10.8,
+      "expectedPointsFor": 1413.0,
       "playoffProbability": 0.0,
       "byeProbability": 0.0,
       "championshipProbability": 0.0,
       "lastPlaceProbability": 0.0,
-      "bestCaseSeed": 9,
+      "bestCaseSeed": 10,
       "worstCaseSeed": 11,
       "seedDistribution": [
         {
@@ -1970,15 +1976,15 @@
         },
         {
           "seed": 9,
-          "probability": 0.4
+          "probability": 0.0
         },
         {
           "seed": 10,
-          "probability": 4.6
+          "probability": 0.1
         },
         {
           "seed": 11,
-          "probability": 95.0
+          "probability": 99.9
         },
         {
           "seed": 12,
@@ -2170,16 +2176,16 @@
           "week": 13,
           "opponentRosterId": 10,
           "opponentName": "Bijan And The Maye-ssiah",
-          "isCompleted": false,
-          "result": null,
-          "actualScore": null,
-          "opponentActualScore": null,
-          "scoreDiff": null,
-          "winProbability": 24.5,
-          "projectedScore": 111.1,
-          "opponentProjectedScore": 126.3,
+          "isCompleted": true,
+          "result": "L",
+          "actualScore": 77.9,
+          "opponentActualScore": 124.9,
+          "scoreDiff": -47.0,
+          "winProbability": 0.0,
+          "projectedScore": 77.9,
+          "opponentProjectedScore": 124.9,
           "spread": -15.2,
-          "spreadLabel": "-15.2 pts"
+          "spreadLabel": "FINAL"
         },
         {
           "week": 14,
@@ -2198,14 +2204,14 @@
         }
       ],
       "fluctuationNarrative": {
-        "headline": "3.4 expected wins \u00b7 0.0% title probability",
-        "trend": "Stable",
+        "headline": "3.2 expected wins \u00b7 0.0% title probability",
+        "trend": "Falling",
         "primaryDriver": "SIMULATION_UPDATE",
-        "analysis": "The current simulation projects 3.4 wins, a 0.0% playoff chance and a 0.0% title chance, with 12 completed weeks locked.",
+        "analysis": "The current simulation projects 3.2 wins, a 0.0% playoff chance and a 0.0% title chance, with 13 completed weeks locked.",
         "keyRisk": "Probabilities depend on roster-value and scoring-variance assumptions; they are estimates, not guarantees.",
         "historyNotes": [
           {
-            "date": "2026-12-07T06:39:23.961837+00:00",
+            "date": "2026-12-08T03:26:08.197333+00:00",
             "event": "Previous published simulation",
             "expectedWins": 3.4,
             "playoffOdds": 0.0,
@@ -2213,9 +2219,9 @@
             "rank": 11
           },
           {
-            "date": "2026-12-08T03:26:08.197333+00:00",
+            "date": "2026-12-08T06:09:08.223021+00:00",
             "event": "Current simulation",
-            "expectedWins": 3.4,
+            "expectedWins": 3.2,
             "playoffOdds": 0.0,
             "titleOdds": 0.0,
             "rank": 11
@@ -2227,7 +2233,7 @@
       "rosterId": 7,
       "teamName": "Gridiron geezers",
       "projectedRank": 8,
-      "expectedSeed": 7.5,
+      "expectedSeed": 7.7,
       "medianSeed": 8,
       "powerRank": 6,
       "powerScore": 54.94,
@@ -2275,11 +2281,11 @@
         "volatilityImpactNarrative": "With a high variance profile (72.2/100), the model applies a weekly scoring standard deviation of \u00b116.2 pts. The top 3 starters account for 69.9% of starting redraft value and RBs represent 77.8%. In 10,000 simulations, this volatility models an expected weekly floor of 102.6 pts (10th percentile) and a shootout ceiling of 144.1 pts (90th percentile)."
       },
       "actualWins": 6,
-      "actualLosses": 6,
+      "actualLosses": 7,
       "actualTies": 0,
-      "actualPoints": 1507.54,
-      "rosExpectedWins": 1.1,
-      "rosExpectedLosses": 0.9,
+      "actualPoints": 1643.26,
+      "rosExpectedWins": 0.6,
+      "rosExpectedLosses": 0.4,
       "completedWeeks": [
         1,
         2,
@@ -2292,17 +2298,18 @@
         9,
         10,
         11,
-        12
+        12,
+        13
       ],
-      "remainingWeeks": 2,
-      "expectedWins": 7.1,
-      "expectedLosses": 6.9,
-      "expectedPointsFor": 1754.7,
-      "playoffProbability": 5.9,
+      "remainingWeeks": 1,
+      "expectedWins": 6.6,
+      "expectedLosses": 7.4,
+      "expectedPointsFor": 1766.9,
+      "playoffProbability": 0.0,
       "byeProbability": 0.0,
-      "championshipProbability": 0.4,
+      "championshipProbability": 0.0,
       "lastPlaceProbability": 0.0,
-      "bestCaseSeed": 5,
+      "bestCaseSeed": 7,
       "worstCaseSeed": 9,
       "seedDistribution": [
         {
@@ -2323,23 +2330,23 @@
         },
         {
           "seed": 5,
-          "probability": 0.5
+          "probability": 0.0
         },
         {
           "seed": 6,
-          "probability": 5.4
+          "probability": 0.0
         },
         {
           "seed": 7,
-          "probability": 42.4
+          "probability": 45.2
         },
         {
           "seed": 8,
-          "probability": 49.5
+          "probability": 43.4
         },
         {
           "seed": 9,
-          "probability": 2.3
+          "probability": 11.5
         },
         {
           "seed": 10,
@@ -2539,16 +2546,16 @@
           "week": 13,
           "opponentRosterId": 8,
           "opponentName": "arkinsjt",
-          "isCompleted": false,
-          "result": null,
-          "actualScore": null,
-          "opponentActualScore": null,
-          "scoreDiff": null,
-          "winProbability": 48.5,
-          "projectedScore": 123.4,
-          "opponentProjectedScore": 124.3,
+          "isCompleted": true,
+          "result": "L",
+          "actualScore": 135.72,
+          "opponentActualScore": 135.76,
+          "scoreDiff": -0.04,
+          "winProbability": 0.0,
+          "projectedScore": 135.7,
+          "opponentProjectedScore": 135.8,
           "spread": -0.9,
-          "spreadLabel": "-0.9 pts"
+          "spreadLabel": "FINAL"
         },
         {
           "week": 14,
@@ -2567,26 +2574,26 @@
         }
       ],
       "fluctuationNarrative": {
-        "headline": "7.1 expected wins \u00b7 0.4% title probability",
-        "trend": "Stable",
+        "headline": "6.6 expected wins \u00b7 0.0% title probability",
+        "trend": "Falling",
         "primaryDriver": "SIMULATION_UPDATE",
-        "analysis": "The current simulation projects 7.1 wins, a 5.9% playoff chance and a 0.4% title chance, with 12 completed weeks locked.",
+        "analysis": "The current simulation projects 6.6 wins, a 0.0% playoff chance and a 0.0% title chance, with 13 completed weeks locked.",
         "keyRisk": "Probabilities depend on roster-value and scoring-variance assumptions; they are estimates, not guarantees.",
         "historyNotes": [
           {
-            "date": "2026-12-07T06:39:23.961837+00:00",
-            "event": "Previous published simulation",
-            "expectedWins": 7.1,
-            "playoffOdds": 6.0,
-            "titleOdds": 0.5,
-            "rank": 8
-          },
-          {
             "date": "2026-12-08T03:26:08.197333+00:00",
-            "event": "Current simulation",
+            "event": "Previous published simulation",
             "expectedWins": 7.1,
             "playoffOdds": 5.9,
             "titleOdds": 0.4,
+            "rank": 8
+          },
+          {
+            "date": "2026-12-08T06:09:08.223021+00:00",
+            "event": "Current simulation",
+            "expectedWins": 6.6,
+            "playoffOdds": 0.0,
+            "titleOdds": 0.0,
             "rank": 8
           }
         ]
@@ -2596,8 +2603,8 @@
       "rosterId": 8,
       "teamName": "arkinsjt",
       "projectedRank": 3,
-      "expectedSeed": 3.0,
-      "medianSeed": 3,
+      "expectedSeed": 2.5,
+      "medianSeed": 2,
       "powerRank": 5,
       "powerScore": 58.21,
       "powerRankDelta": 2,
@@ -2643,12 +2650,12 @@
         },
         "volatilityImpactNarrative": "With a balanced profile (47.6/100), the model applies a weekly scoring standard deviation of \u00b114.6 pts. The top 3 starters account for 52.8% of starting redraft value and RBs represent 18.8%. In 10,000 simulations, this volatility models an expected weekly floor of 105.6 pts (10th percentile) and a shootout ceiling of 143.0 pts (90th percentile)."
       },
-      "actualWins": 8,
+      "actualWins": 9,
       "actualLosses": 4,
       "actualTies": 0,
-      "actualPoints": 1644.44,
-      "rosExpectedWins": 1.1,
-      "rosExpectedLosses": 0.9,
+      "actualPoints": 1780.2,
+      "rosExpectedWins": 0.6,
+      "rosExpectedLosses": 0.4,
       "completedWeeks": [
         1,
         2,
@@ -2661,46 +2668,47 @@
         9,
         10,
         11,
-        12
+        12,
+        13
       ],
-      "remainingWeeks": 2,
-      "expectedWins": 9.1,
-      "expectedLosses": 4.9,
-      "expectedPointsFor": 1893.1,
-      "playoffProbability": 99.2,
-      "byeProbability": 46.2,
-      "championshipProbability": 12.2,
+      "remainingWeeks": 1,
+      "expectedWins": 9.6,
+      "expectedLosses": 4.4,
+      "expectedPointsFor": 1904.4,
+      "playoffProbability": 100.0,
+      "byeProbability": 59.5,
+      "championshipProbability": 13.8,
       "lastPlaceProbability": 0.0,
       "bestCaseSeed": 1,
-      "worstCaseSeed": 7,
+      "worstCaseSeed": 5,
       "seedDistribution": [
         {
           "seed": 1,
-          "probability": 16.8
+          "probability": 15.5
         },
         {
           "seed": 2,
-          "probability": 29.4
+          "probability": 44.0
         },
         {
           "seed": 3,
-          "probability": 21.6
+          "probability": 11.5
         },
         {
           "seed": 4,
-          "probability": 12.3
+          "probability": 29.0
         },
         {
           "seed": 5,
-          "probability": 10.4
+          "probability": 0.0
         },
         {
           "seed": 6,
-          "probability": 8.6
+          "probability": 0.0
         },
         {
           "seed": 7,
-          "probability": 0.9
+          "probability": 0.0
         },
         {
           "seed": 8,
@@ -2908,16 +2916,16 @@
           "week": 13,
           "opponentRosterId": 7,
           "opponentName": "Gridiron geezers",
-          "isCompleted": false,
-          "result": null,
-          "actualScore": null,
-          "opponentActualScore": null,
-          "scoreDiff": null,
-          "winProbability": 51.5,
-          "projectedScore": 124.3,
-          "opponentProjectedScore": 123.4,
+          "isCompleted": true,
+          "result": "W",
+          "actualScore": 135.76,
+          "opponentActualScore": 135.72,
+          "scoreDiff": 0.04,
+          "winProbability": 100.0,
+          "projectedScore": 135.8,
+          "opponentProjectedScore": 135.7,
           "spread": 0.9,
-          "spreadLabel": "+0.9 pts"
+          "spreadLabel": "FINAL"
         },
         {
           "week": 14,
@@ -2936,26 +2944,26 @@
         }
       ],
       "fluctuationNarrative": {
-        "headline": "9.1 expected wins \u00b7 12.2% title probability",
-        "trend": "Stable",
+        "headline": "9.6 expected wins \u00b7 13.8% title probability",
+        "trend": "Rising",
         "primaryDriver": "SIMULATION_UPDATE",
-        "analysis": "The current simulation projects 9.1 wins, a 99.2% playoff chance and a 12.2% title chance, with 12 completed weeks locked.",
+        "analysis": "The current simulation projects 9.6 wins, a 100.0% playoff chance and a 13.8% title chance, with 13 completed weeks locked.",
         "keyRisk": "Probabilities depend on roster-value and scoring-variance assumptions; they are estimates, not guarantees.",
         "historyNotes": [
           {
-            "date": "2026-12-07T06:39:23.961837+00:00",
-            "event": "Previous published simulation",
-            "expectedWins": 9.1,
-            "playoffOdds": 99.1,
-            "titleOdds": 12.9,
-            "rank": 3
-          },
-          {
             "date": "2026-12-08T03:26:08.197333+00:00",
-            "event": "Current simulation",
+            "event": "Previous published simulation",
             "expectedWins": 9.1,
             "playoffOdds": 99.2,
             "titleOdds": 12.2,
+            "rank": 3
+          },
+          {
+            "date": "2026-12-08T06:09:08.223021+00:00",
+            "event": "Current simulation",
+            "expectedWins": 9.6,
+            "playoffOdds": 100.0,
+            "titleOdds": 13.8,
             "rank": 3
           }
         ]
@@ -2965,7 +2973,7 @@
       "rosterId": 9,
       "teamName": "Max\u2019s Shadynasty",
       "projectedRank": 7,
-      "expectedSeed": 7.2,
+      "expectedSeed": 7.5,
       "medianSeed": 7,
       "powerRank": 7,
       "powerScore": 46.77,
@@ -3013,11 +3021,11 @@
         "volatilityImpactNarrative": "With a stable profile (34.2/100), the model applies a weekly scoring standard deviation of \u00b113.7 pts. The top 3 starters account for 49.1% of starting redraft value and RBs represent 36.1%. In 10,000 simulations, this volatility models an expected weekly floor of 103.5 pts (10th percentile) and a shootout ceiling of 138.7 pts (90th percentile)."
       },
       "actualWins": 7,
-      "actualLosses": 5,
+      "actualLosses": 6,
       "actualTies": 0,
-      "actualPoints": 1365.36,
-      "rosExpectedWins": 0.7,
-      "rosExpectedLosses": 1.3,
+      "actualPoints": 1473.42,
+      "rosExpectedWins": 0.3,
+      "rosExpectedLosses": 0.7,
       "completedWeeks": [
         1,
         2,
@@ -3030,18 +3038,19 @@
         9,
         10,
         11,
-        12
+        12,
+        13
       ],
-      "remainingWeeks": 2,
-      "expectedWins": 7.7,
-      "expectedLosses": 6.3,
-      "expectedPointsFor": 1607.5,
-      "playoffProbability": 12.4,
+      "remainingWeeks": 1,
+      "expectedWins": 7.3,
+      "expectedLosses": 6.7,
+      "expectedPointsFor": 1594.4,
+      "playoffProbability": 0.0,
       "byeProbability": 0.0,
-      "championshipProbability": 0.6,
+      "championshipProbability": 0.0,
       "lastPlaceProbability": 0.0,
-      "bestCaseSeed": 3,
-      "worstCaseSeed": 9,
+      "bestCaseSeed": 7,
+      "worstCaseSeed": 8,
       "seedDistribution": [
         {
           "seed": 1,
@@ -3053,27 +3062,27 @@
         },
         {
           "seed": 3,
-          "probability": 0.4
+          "probability": 0.0
         },
         {
           "seed": 4,
-          "probability": 1.7
+          "probability": 0.0
         },
         {
           "seed": 5,
-          "probability": 4.3
+          "probability": 0.0
         },
         {
           "seed": 6,
-          "probability": 6.0
+          "probability": 0.0
         },
         {
           "seed": 7,
-          "probability": 41.5
+          "probability": 54.8
         },
         {
           "seed": 8,
-          "probability": 46.1
+          "probability": 45.2
         },
         {
           "seed": 9,
@@ -3277,16 +3286,16 @@
           "week": 13,
           "opponentRosterId": 3,
           "opponentName": "The Ape",
-          "isCompleted": false,
-          "result": null,
-          "actualScore": null,
-          "opponentActualScore": null,
-          "scoreDiff": null,
-          "winProbability": 43.6,
-          "projectedScore": 121.1,
-          "opponentProjectedScore": 124.6,
+          "isCompleted": true,
+          "result": "L",
+          "actualScore": 108.06,
+          "opponentActualScore": 138.48,
+          "scoreDiff": -30.42,
+          "winProbability": 0.0,
+          "projectedScore": 108.1,
+          "opponentProjectedScore": 138.5,
           "spread": -3.5,
-          "spreadLabel": "-3.5 pts"
+          "spreadLabel": "FINAL"
         },
         {
           "week": 14,
@@ -3305,26 +3314,26 @@
         }
       ],
       "fluctuationNarrative": {
-        "headline": "7.7 expected wins \u00b7 0.6% title probability",
-        "trend": "Stable",
+        "headline": "7.3 expected wins \u00b7 0.0% title probability",
+        "trend": "Falling",
         "primaryDriver": "SIMULATION_UPDATE",
-        "analysis": "The current simulation projects 7.7 wins, a 12.4% playoff chance and a 0.6% title chance, with 12 completed weeks locked.",
+        "analysis": "The current simulation projects 7.3 wins, a 0.0% playoff chance and a 0.0% title chance, with 13 completed weeks locked.",
         "keyRisk": "Probabilities depend on roster-value and scoring-variance assumptions; they are estimates, not guarantees.",
         "historyNotes": [
           {
-            "date": "2026-12-07T06:39:23.961837+00:00",
-            "event": "Previous published simulation",
-            "expectedWins": 7.7,
-            "playoffOdds": 13.1,
-            "titleOdds": 0.7,
-            "rank": 7
-          },
-          {
             "date": "2026-12-08T03:26:08.197333+00:00",
-            "event": "Current simulation",
+            "event": "Previous published simulation",
             "expectedWins": 7.7,
             "playoffOdds": 12.4,
             "titleOdds": 0.6,
+            "rank": 7
+          },
+          {
+            "date": "2026-12-08T06:09:08.223021+00:00",
+            "event": "Current simulation",
+            "expectedWins": 7.3,
+            "playoffOdds": 0.0,
+            "titleOdds": 0.0,
             "rank": 7
           }
         ]
@@ -3333,14 +3342,14 @@
     "10": {
       "rosterId": 10,
       "teamName": "Bijan And The Maye-ssiah",
-      "projectedRank": 5,
-      "expectedSeed": 5.2,
-      "medianSeed": 5,
+      "projectedRank": 4,
+      "expectedSeed": 5.5,
+      "medianSeed": 7,
       "powerRank": 3,
       "powerScore": 65.21,
-      "powerRankDelta": -2,
-      "powerDeltaLabel": "-2 vs Power Rank",
-      "powerConnectionNarrative": "Title odds rank #5 versus Power Index #3. The forecast also includes completed results, schedule and simulated weekly scoring variance. The difference alone does not identify a causal driver.",
+      "powerRankDelta": -1,
+      "powerDeltaLabel": "-1 vs Power Rank",
+      "powerConnectionNarrative": "Title odds rank #4 versus Power Index #3. The forecast also includes completed results, schedule and simulated weekly scoring variance. The difference alone does not identify a causal driver.",
       "modelFactors": {
         "compositePowerScore": 65.2,
         "projectedMeanScore": 126.3,
@@ -3381,12 +3390,12 @@
         },
         "volatilityImpactNarrative": "With a volatile profile (58.3/100), the model applies a weekly scoring standard deviation of \u00b115.3 pts. The top 3 starters account for 62.4% of starting redraft value and RBs represent 48.8%. In 10,000 simulations, this volatility models an expected weekly floor of 106.7 pts (10th percentile) and a shootout ceiling of 145.9 pts (90th percentile)."
       },
-      "actualWins": 7,
+      "actualWins": 8,
       "actualLosses": 5,
       "actualTies": 0,
-      "actualPoints": 1560.98,
-      "rosExpectedWins": 1.5,
-      "rosExpectedLosses": 0.5,
+      "actualPoints": 1685.88,
+      "rosExpectedWins": 0.7,
+      "rosExpectedLosses": 0.3,
       "completedWeeks": [
         1,
         2,
@@ -3399,18 +3408,19 @@
         9,
         10,
         11,
-        12
+        12,
+        13
       ],
-      "remainingWeeks": 2,
-      "expectedWins": 8.5,
-      "expectedLosses": 5.5,
-      "expectedPointsFor": 1813.5,
-      "playoffProbability": 91.6,
-      "byeProbability": 0.3,
-      "championshipProbability": 10.1,
+      "remainingWeeks": 1,
+      "expectedWins": 8.7,
+      "expectedLosses": 5.3,
+      "expectedPointsFor": 1811.9,
+      "playoffProbability": 100.0,
+      "byeProbability": 0.0,
+      "championshipProbability": 11.0,
       "lastPlaceProbability": 0.0,
-      "bestCaseSeed": 2,
-      "worstCaseSeed": 8,
+      "bestCaseSeed": 3,
+      "worstCaseSeed": 6,
       "seedDistribution": [
         {
           "seed": 1,
@@ -3418,31 +3428,31 @@
         },
         {
           "seed": 2,
-          "probability": 0.3
+          "probability": 0.0
         },
         {
           "seed": 3,
-          "probability": 5.9
+          "probability": 1.3
         },
         {
           "seed": 4,
-          "probability": 22.3
+          "probability": 10.6
         },
         {
           "seed": 5,
-          "probability": 28.0
+          "probability": 29.8
         },
         {
           "seed": 6,
-          "probability": 35.1
+          "probability": 58.3
         },
         {
           "seed": 7,
-          "probability": 7.0
+          "probability": 0.0
         },
         {
           "seed": 8,
-          "probability": 1.4
+          "probability": 0.0
         },
         {
           "seed": 9,
@@ -3646,16 +3656,16 @@
           "week": 13,
           "opponentRosterId": 6,
           "opponentName": "Final Boss",
-          "isCompleted": false,
-          "result": null,
-          "actualScore": null,
-          "opponentActualScore": null,
-          "scoreDiff": null,
-          "winProbability": 75.5,
-          "projectedScore": 126.3,
-          "opponentProjectedScore": 111.1,
+          "isCompleted": true,
+          "result": "W",
+          "actualScore": 124.9,
+          "opponentActualScore": 77.9,
+          "scoreDiff": 47.0,
+          "winProbability": 100.0,
+          "projectedScore": 124.9,
+          "opponentProjectedScore": 77.9,
           "spread": 15.2,
-          "spreadLabel": "+15.2 pts"
+          "spreadLabel": "FINAL"
         },
         {
           "week": 14,
@@ -3674,27 +3684,27 @@
         }
       ],
       "fluctuationNarrative": {
-        "headline": "8.5 expected wins \u00b7 10.1% title probability",
-        "trend": "Stable",
+        "headline": "8.7 expected wins \u00b7 11.0% title probability",
+        "trend": "Rising",
         "primaryDriver": "SIMULATION_UPDATE",
-        "analysis": "The current simulation projects 8.5 wins, a 91.6% playoff chance and a 10.1% title chance, with 12 completed weeks locked.",
+        "analysis": "The current simulation projects 8.7 wins, a 100.0% playoff chance and a 11.0% title chance, with 13 completed weeks locked.",
         "keyRisk": "Probabilities depend on roster-value and scoring-variance assumptions; they are estimates, not guarantees.",
         "historyNotes": [
           {
-            "date": "2026-12-07T06:39:23.961837+00:00",
-            "event": "Previous published simulation",
-            "expectedWins": 8.5,
-            "playoffOdds": 91.3,
-            "titleOdds": 10.2,
-            "rank": 5
-          },
-          {
             "date": "2026-12-08T03:26:08.197333+00:00",
-            "event": "Current simulation",
+            "event": "Previous published simulation",
             "expectedWins": 8.5,
             "playoffOdds": 91.6,
             "titleOdds": 10.1,
             "rank": 5
+          },
+          {
+            "date": "2026-12-08T06:09:08.223021+00:00",
+            "event": "Current simulation",
+            "expectedWins": 8.7,
+            "playoffOdds": 100.0,
+            "titleOdds": 11.0,
+            "rank": 4
           }
         ]
       }
@@ -3751,11 +3761,11 @@
         "volatilityImpactNarrative": "With a balanced profile (46.3/100), the model applies a weekly scoring standard deviation of \u00b114.5 pts. The top 3 starters account for 51.7% of starting redraft value and RBs represent 32.6%. In 10,000 simulations, this volatility models an expected weekly floor of 98.6 pts (10th percentile) and a shootout ceiling of 135.8 pts (90th percentile)."
       },
       "actualWins": 0,
-      "actualLosses": 12,
+      "actualLosses": 13,
       "actualTies": 0,
-      "actualPoints": 1005.06,
-      "rosExpectedWins": 1.0,
-      "rosExpectedLosses": 1.0,
+      "actualPoints": 1069.18,
+      "rosExpectedWins": 0.4,
+      "rosExpectedLosses": 0.6,
       "completedWeeks": [
         1,
         2,
@@ -3768,12 +3778,13 @@
         9,
         10,
         11,
-        12
+        12,
+        13
       ],
-      "remainingWeeks": 2,
-      "expectedWins": 1.0,
-      "expectedLosses": 13.0,
-      "expectedPointsFor": 1239.4,
+      "remainingWeeks": 1,
+      "expectedWins": 0.4,
+      "expectedLosses": 13.6,
+      "expectedPointsFor": 1186.4,
       "playoffProbability": 0.0,
       "byeProbability": 0.0,
       "championshipProbability": 0.0,
@@ -4015,16 +4026,16 @@
           "week": 13,
           "opponentRosterId": 5,
           "opponentName": "My Nabers Tetties",
-          "isCompleted": false,
-          "result": null,
-          "actualScore": null,
-          "opponentActualScore": null,
-          "scoreDiff": null,
-          "winProbability": 59.9,
-          "projectedScore": 117.2,
-          "opponentProjectedScore": 111.7,
+          "isCompleted": true,
+          "result": "L",
+          "actualScore": 64.12,
+          "opponentActualScore": 66.94,
+          "scoreDiff": -2.82,
+          "winProbability": 0.0,
+          "projectedScore": 64.1,
+          "opponentProjectedScore": 66.9,
           "spread": 5.5,
-          "spreadLabel": "+5.5 pts"
+          "spreadLabel": "FINAL"
         },
         {
           "week": 14,
@@ -4043,14 +4054,14 @@
         }
       ],
       "fluctuationNarrative": {
-        "headline": "1.0 expected wins \u00b7 0.0% title probability",
-        "trend": "Stable",
+        "headline": "0.4 expected wins \u00b7 0.0% title probability",
+        "trend": "Falling",
         "primaryDriver": "SIMULATION_UPDATE",
-        "analysis": "The current simulation projects 1.0 wins, a 0.0% playoff chance and a 0.0% title chance, with 12 completed weeks locked.",
+        "analysis": "The current simulation projects 0.4 wins, a 0.0% playoff chance and a 0.0% title chance, with 13 completed weeks locked.",
         "keyRisk": "Probabilities depend on roster-value and scoring-variance assumptions; they are estimates, not guarantees.",
         "historyNotes": [
           {
-            "date": "2026-12-07T06:39:23.961837+00:00",
+            "date": "2026-12-08T03:26:08.197333+00:00",
             "event": "Previous published simulation",
             "expectedWins": 1.0,
             "playoffOdds": 0.0,
@@ -4058,9 +4069,9 @@
             "rank": 12
           },
           {
-            "date": "2026-12-08T03:26:08.197333+00:00",
+            "date": "2026-12-08T06:09:08.223021+00:00",
             "event": "Current simulation",
-            "expectedWins": 1.0,
+            "expectedWins": 0.4,
             "playoffOdds": 0.0,
             "titleOdds": 0.0,
             "rank": 12
@@ -4072,8 +4083,8 @@
       "rosterId": 12,
       "teamName": "Bronco Stampede",
       "projectedRank": 1,
-      "expectedSeed": 2.2,
-      "medianSeed": 2,
+      "expectedSeed": 1.4,
+      "medianSeed": 1,
       "powerRank": 1,
       "powerScore": 90.21,
       "powerRankDelta": 0,
@@ -4119,12 +4130,12 @@
         },
         "volatilityImpactNarrative": "With a stable profile (30.5/100), the model applies a weekly scoring standard deviation of \u00b113.5 pts. The top 3 starters account for 50.7% of starting redraft value and RBs represent 25.5%. In 10,000 simulations, this volatility models an expected weekly floor of 116.0 pts (10th percentile) and a shootout ceiling of 150.5 pts (90th percentile)."
       },
-      "actualWins": 8,
+      "actualWins": 9,
       "actualLosses": 4,
       "actualTies": 0,
-      "actualPoints": 1726.92,
-      "rosExpectedWins": 1.3,
-      "rosExpectedLosses": 0.7,
+      "actualPoints": 1887.2,
+      "rosExpectedWins": 0.7,
+      "rosExpectedLosses": 0.3,
       "completedWeeks": [
         1,
         2,
@@ -4137,46 +4148,47 @@
         9,
         10,
         11,
-        12
+        12,
+        13
       ],
-      "remainingWeeks": 2,
-      "expectedWins": 9.3,
-      "expectedLosses": 4.7,
-      "expectedPointsFor": 1993.7,
-      "playoffProbability": 98.6,
-      "byeProbability": 64.7,
-      "championshipProbability": 36.5,
+      "remainingWeeks": 1,
+      "expectedWins": 9.7,
+      "expectedLosses": 4.3,
+      "expectedPointsFor": 2020.7,
+      "playoffProbability": 100.0,
+      "byeProbability": 81.3,
+      "championshipProbability": 38.9,
       "lastPlaceProbability": 0.0,
       "bestCaseSeed": 1,
-      "worstCaseSeed": 7,
+      "worstCaseSeed": 3,
       "seedDistribution": [
         {
           "seed": 1,
-          "probability": 47.3
+          "probability": 74.1
         },
         {
           "seed": 2,
-          "probability": 17.4
+          "probability": 7.3
         },
         {
           "seed": 3,
-          "probability": 18.4
+          "probability": 18.7
         },
         {
           "seed": 4,
-          "probability": 7.2
+          "probability": 0.0
         },
         {
           "seed": 5,
-          "probability": 4.2
+          "probability": 0.0
         },
         {
           "seed": 6,
-          "probability": 4.1
+          "probability": 0.0
         },
         {
           "seed": 7,
-          "probability": 1.4
+          "probability": 0.0
         },
         {
           "seed": 8,
@@ -4384,16 +4396,16 @@
           "week": 13,
           "opponentRosterId": 1,
           "opponentName": "Ertz & Krafts \ud83c\udfc6",
-          "isCompleted": false,
-          "result": null,
-          "actualScore": null,
-          "opponentActualScore": null,
-          "scoreDiff": null,
-          "winProbability": 56.5,
-          "projectedScore": 133.3,
-          "opponentProjectedScore": 130.1,
+          "isCompleted": true,
+          "result": "W",
+          "actualScore": 160.28,
+          "opponentActualScore": 89.72,
+          "scoreDiff": 70.56,
+          "winProbability": 100.0,
+          "projectedScore": 160.3,
+          "opponentProjectedScore": 89.7,
           "spread": 3.2,
-          "spreadLabel": "+3.2 pts"
+          "spreadLabel": "FINAL"
         },
         {
           "week": 14,
@@ -4412,26 +4424,26 @@
         }
       ],
       "fluctuationNarrative": {
-        "headline": "9.3 expected wins \u00b7 36.5% title probability",
-        "trend": "Stable",
+        "headline": "9.7 expected wins \u00b7 38.9% title probability",
+        "trend": "Rising",
         "primaryDriver": "SIMULATION_UPDATE",
-        "analysis": "The current simulation projects 9.3 wins, a 98.6% playoff chance and a 36.5% title chance, with 12 completed weeks locked.",
+        "analysis": "The current simulation projects 9.7 wins, a 100.0% playoff chance and a 38.9% title chance, with 13 completed weeks locked.",
         "keyRisk": "Probabilities depend on roster-value and scoring-variance assumptions; they are estimates, not guarantees.",
         "historyNotes": [
           {
-            "date": "2026-12-07T06:39:23.961837+00:00",
+            "date": "2026-12-08T03:26:08.197333+00:00",
             "event": "Previous published simulation",
             "expectedWins": 9.3,
             "playoffOdds": 98.6,
-            "titleOdds": 36.0,
+            "titleOdds": 36.5,
             "rank": 1
           },
           {
-            "date": "2026-12-08T03:26:08.197333+00:00",
+            "date": "2026-12-08T06:09:08.223021+00:00",
             "event": "Current simulation",
-            "expectedWins": 9.3,
-            "playoffOdds": 98.6,
-            "titleOdds": 36.5,
+            "expectedWins": 9.7,
+            "playoffOdds": 100.0,
+            "titleOdds": 38.9,
             "rank": 1
           }
         ]
