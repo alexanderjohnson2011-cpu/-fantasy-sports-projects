@@ -1,31 +1,31 @@
 {
-  "forecastRunId": "fc_202612080609_42",
-  "generatedAt": "2026-12-08T06:09:08.223021+00:00",
+  "forecastRunId": "fc_202612081513_42",
+  "generatedAt": "2026-12-08T15:13:49.979504+00:00",
   "simulationsCount": 10000,
   "randomSeed": 42,
   "modelVersion": "v2.0-canonical-power-final-results",
-  "powerSnapshotAt": "2026-12-08T06:08:59.960357+00:00",
+  "powerSnapshotAt": "2026-12-08T15:13:38.916471+00:00",
   "rosterInsightsAt": "2026-08-20T15:03:38.112470+00:00",
-  "recapSnapshotAt": "2026-12-08T06:09:07.334962+00:00",
+  "recapSnapshotAt": "2026-12-08T15:13:48.874473+00:00",
   "methodology": "Monte Carlo estimates using the weekly Power Index, verified final results, a 14-week schedule and a 6-team playoff bracket. The mapping from roster value to scoring distributions is a modeling assumption, not an empirically calibrated guarantee.",
   "teams": {
     "1": {
       "rosterId": 1,
       "teamName": "Ertz & Krafts \ud83c\udfc6",
       "projectedRank": 2,
-      "expectedSeed": 4.7,
+      "expectedSeed": 4.8,
       "medianSeed": 5,
       "powerRank": 2,
-      "powerScore": 79.09,
+      "powerScore": 76.93,
       "powerRankDelta": 0,
       "powerDeltaLabel": "Even with Power Rank",
       "powerConnectionNarrative": "Title odds rank #2 versus Power Index #2. The forecast also includes completed results, schedule and simulated weekly scoring variance. The difference alone does not identify a causal driver.",
       "modelFactors": {
-        "compositePowerScore": 79.1,
-        "projectedMeanScore": 130.1,
+        "compositePowerScore": 76.9,
+        "projectedMeanScore": 129.5,
         "weeklyStdDev": 12.9,
-        "p10WeeklyFloor": 113.6,
-        "p90WeeklyCeiling": 146.7,
+        "p10WeeklyFloor": 113.0,
+        "p90WeeklyCeiling": 146.1,
         "volatilityScore": 22.1,
         "volatilityLabel": "Stable",
         "topThreeShare": 42.8,
@@ -34,8 +34,8 @@
         "concentrationRisk": 26.0,
         "pillars": {
           "lineup": {
-            "rank": 5,
-            "score": 62.0,
+            "rank": 6,
+            "score": 58.0,
             "weight": "55%",
             "label": "3-FLEX Starter Core"
           },
@@ -58,7 +58,7 @@
             "label": "2025 Points Scored"
           }
         },
-        "volatilityImpactNarrative": "With a stable profile (22.1/100), the model applies a weekly scoring standard deviation of \u00b112.9 pts. The top 3 starters account for 42.8% of starting redraft value and RBs represent 46.7%. In 10,000 simulations, this volatility models an expected weekly floor of 113.6 pts (10th percentile) and a shootout ceiling of 146.7 pts (90th percentile)."
+        "volatilityImpactNarrative": "With a stable profile (22.1/100), the model applies a weekly scoring standard deviation of \u00b112.9 pts. The top 3 starters account for 42.8% of starting redraft value and RBs represent 46.7%. In 10,000 simulations, this volatility models an expected weekly floor of 113.0 pts (10th percentile) and a shootout ceiling of 146.1 pts (90th percentile)."
       },
       "actualWins": 8,
       "actualLosses": 5,
@@ -84,10 +84,10 @@
       "remainingWeeks": 1,
       "expectedWins": 8.8,
       "expectedLosses": 5.2,
-      "expectedPointsFor": 1830.7,
+      "expectedPointsFor": 1830.1,
       "playoffProbability": 100.0,
       "byeProbability": 0.0,
-      "championshipProbability": 19.0,
+      "championshipProbability": 17.6,
       "lastPlaceProbability": 0.0,
       "bestCaseSeed": 3,
       "worstCaseSeed": 6,
@@ -102,19 +102,19 @@
         },
         {
           "seed": 3,
-          "probability": 6.9
+          "probability": 6.5
         },
         {
           "seed": 4,
-          "probability": 32.3
+          "probability": 31.6
         },
         {
           "seed": 5,
-          "probability": 41.5
+          "probability": 41.6
         },
         {
           "seed": 6,
-          "probability": 19.3
+          "probability": 20.3
         },
         {
           "seed": 7,
@@ -154,7 +154,7 @@
           "winProbability": 100.0,
           "projectedScore": 169.6,
           "opponentProjectedScore": 93.0,
-          "spread": 9.0,
+          "spread": 8.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -169,7 +169,7 @@
           "winProbability": 0.0,
           "projectedScore": 118.6,
           "opponentProjectedScore": 190.0,
-          "spread": -3.2,
+          "spread": -4.1,
           "spreadLabel": "FINAL"
         },
         {
@@ -184,7 +184,7 @@
           "winProbability": 100.0,
           "projectedScore": 127.7,
           "opponentProjectedScore": 98.2,
-          "spread": 19.0,
+          "spread": 18.3,
           "spreadLabel": "FINAL"
         },
         {
@@ -199,7 +199,7 @@
           "winProbability": 0.0,
           "projectedScore": 105.5,
           "opponentProjectedScore": 111.8,
-          "spread": 17.7,
+          "spread": 16.9,
           "spreadLabel": "FINAL"
         },
         {
@@ -214,7 +214,7 @@
           "winProbability": 100.0,
           "projectedScore": 133.4,
           "opponentProjectedScore": 120.3,
-          "spread": 5.8,
+          "spread": 5.4,
           "spreadLabel": "FINAL"
         },
         {
@@ -229,7 +229,7 @@
           "winProbability": 100.0,
           "projectedScore": 109.9,
           "opponentProjectedScore": 67.7,
-          "spread": 12.9,
+          "spread": 12.4,
           "spreadLabel": "FINAL"
         },
         {
@@ -244,7 +244,7 @@
           "winProbability": 100.0,
           "projectedScore": 164.1,
           "opponentProjectedScore": 136.1,
-          "spread": 5.5,
+          "spread": 4.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -259,7 +259,7 @@
           "winProbability": 100.0,
           "projectedScore": 161.0,
           "opponentProjectedScore": 117.4,
-          "spread": 18.4,
+          "spread": 17.8,
           "spreadLabel": "FINAL"
         },
         {
@@ -274,7 +274,7 @@
           "winProbability": 0.0,
           "projectedScore": 90.0,
           "opponentProjectedScore": 104.9,
-          "spread": 6.7,
+          "spread": 5.6,
           "spreadLabel": "FINAL"
         },
         {
@@ -289,7 +289,7 @@
           "winProbability": 0.0,
           "projectedScore": 134.1,
           "opponentProjectedScore": 151.7,
-          "spread": 11.2,
+          "spread": 10.6,
           "spreadLabel": "FINAL"
         },
         {
@@ -304,7 +304,7 @@
           "winProbability": 100.0,
           "projectedScore": 162.1,
           "opponentProjectedScore": 89.2,
-          "spread": 3.8,
+          "spread": 3.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -319,7 +319,7 @@
           "winProbability": 100.0,
           "projectedScore": 134.5,
           "opponentProjectedScore": 83.5,
-          "spread": 9.0,
+          "spread": 8.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -334,7 +334,7 @@
           "winProbability": 0.0,
           "projectedScore": 89.7,
           "opponentProjectedScore": 160.3,
-          "spread": -3.2,
+          "spread": -4.1,
           "spreadLabel": "FINAL"
         },
         {
@@ -346,34 +346,34 @@
           "actualScore": null,
           "opponentActualScore": null,
           "scoreDiff": null,
-          "winProbability": 82.0,
-          "projectedScore": 130.1,
-          "opponentProjectedScore": 111.1,
-          "spread": 19.0,
-          "spreadLabel": "+19.0 pts"
+          "winProbability": 81.0,
+          "projectedScore": 129.5,
+          "opponentProjectedScore": 111.2,
+          "spread": 18.3,
+          "spreadLabel": "+18.3 pts"
         }
       ],
       "fluctuationNarrative": {
-        "headline": "8.8 expected wins \u00b7 19.0% title probability",
-        "trend": "Falling",
+        "headline": "8.8 expected wins \u00b7 17.6% title probability",
+        "trend": "Stable",
         "primaryDriver": "SIMULATION_UPDATE",
-        "analysis": "The current simulation projects 8.8 wins, a 100.0% playoff chance and a 19.0% title chance, with 13 completed weeks locked.",
+        "analysis": "The current simulation projects 8.8 wins, a 100.0% playoff chance and a 17.6% title chance, with 13 completed weeks locked.",
         "keyRisk": "Probabilities depend on roster-value and scoring-variance assumptions; they are estimates, not guarantees.",
         "historyNotes": [
           {
-            "date": "2026-12-08T03:26:08.197333+00:00",
-            "event": "Previous published simulation",
-            "expectedWins": 9.3,
-            "playoffOdds": 99.6,
-            "titleOdds": 24.7,
-            "rank": 2
-          },
-          {
             "date": "2026-12-08T06:09:08.223021+00:00",
-            "event": "Current simulation",
+            "event": "Previous published simulation",
             "expectedWins": 8.8,
             "playoffOdds": 100.0,
             "titleOdds": 19.0,
+            "rank": 2
+          },
+          {
+            "date": "2026-12-08T15:13:49.979504+00:00",
+            "event": "Current simulation",
+            "expectedWins": 8.8,
+            "playoffOdds": 100.0,
+            "titleOdds": 17.6,
             "rank": 2
           }
         ]
@@ -386,7 +386,7 @@
       "expectedSeed": 3.3,
       "medianSeed": 4,
       "powerRank": 8,
-      "powerScore": 38.95,
+      "powerScore": 39.04,
       "powerRankDelta": 2,
       "powerDeltaLabel": "+2 vs Power Rank",
       "powerConnectionNarrative": "Title odds rank #6 versus Power Index #8. The forecast also includes completed results, schedule and simulated weekly scoring variance. The difference alone does not identify a causal driver.",
@@ -395,7 +395,7 @@
         "projectedMeanScore": 118.9,
         "weeklyStdDev": 17.3,
         "p10WeeklyFloor": 96.7,
-        "p90WeeklyCeiling": 141.1,
+        "p90WeeklyCeiling": 141.2,
         "volatilityScore": 89.8,
         "volatilityLabel": "High variance",
         "topThreeShare": 80.7,
@@ -411,7 +411,7 @@
           },
           "depth": {
             "rank": 10,
-            "score": 12.3,
+            "score": 12.5,
             "weight": "25%",
             "label": "Bench Replacement Cushion"
           },
@@ -428,7 +428,7 @@
             "label": "2025 Points Scored"
           }
         },
-        "volatilityImpactNarrative": "With a high variance profile (89.8/100), the model applies a weekly scoring standard deviation of \u00b117.3 pts. The top 3 starters account for 80.7% of starting redraft value and RBs represent 84.7%. In 10,000 simulations, this volatility models an expected weekly floor of 96.7 pts (10th percentile) and a shootout ceiling of 141.1 pts (90th percentile)."
+        "volatilityImpactNarrative": "With a high variance profile (89.8/100), the model applies a weekly scoring standard deviation of \u00b117.3 pts. The top 3 starters account for 80.7% of starting redraft value and RBs represent 84.7%. In 10,000 simulations, this volatility models an expected weekly floor of 96.7 pts (10th percentile) and a shootout ceiling of 141.2 pts (90th percentile)."
       },
       "actualWins": 9,
       "actualLosses": 4,
@@ -456,8 +456,8 @@
       "expectedLosses": 4.6,
       "expectedPointsFor": 1839.0,
       "playoffProbability": 100.0,
-      "byeProbability": 40.5,
-      "championshipProbability": 6.6,
+      "byeProbability": 40.9,
+      "championshipProbability": 6.7,
       "lastPlaceProbability": 0.0,
       "bestCaseSeed": 1,
       "worstCaseSeed": 6,
@@ -468,23 +468,23 @@
         },
         {
           "seed": 2,
-          "probability": 30.0
+          "probability": 30.5
         },
         {
           "seed": 3,
-          "probability": 8.7
+          "probability": 8.6
         },
         {
           "seed": 4,
-          "probability": 26.7
+          "probability": 26.8
         },
         {
           "seed": 5,
-          "probability": 18.6
+          "probability": 18.3
         },
         {
           "seed": 6,
-          "probability": 5.5
+          "probability": 5.4
         },
         {
           "seed": 7,
@@ -524,7 +524,7 @@
           "winProbability": 100.0,
           "projectedScore": 142.6,
           "opponentProjectedScore": 138.6,
-          "spread": 7.8,
+          "spread": 7.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -539,7 +539,7 @@
           "winProbability": 100.0,
           "projectedScore": 125.3,
           "opponentProjectedScore": 100.4,
-          "spread": 6.5,
+          "spread": 6.3,
           "spreadLabel": "FINAL"
         },
         {
@@ -554,7 +554,7 @@
           "winProbability": 0.0,
           "projectedScore": 127.9,
           "opponentProjectedScore": 134.4,
-          "spread": -5.4,
+          "spread": -5.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -569,7 +569,7 @@
           "winProbability": 100.0,
           "projectedScore": 129.4,
           "opponentProjectedScore": 108.9,
-          "spread": 1.7,
+          "spread": 1.8,
           "spreadLabel": "FINAL"
         },
         {
@@ -584,7 +584,7 @@
           "winProbability": 0.0,
           "projectedScore": 121.0,
           "opponentProjectedScore": 136.1,
-          "spread": -5.7,
+          "spread": -5.9,
           "spreadLabel": "FINAL"
         },
         {
@@ -614,7 +614,7 @@
           "winProbability": 100.0,
           "projectedScore": 141.4,
           "opponentProjectedScore": 92.3,
-          "spread": -4.5,
+          "spread": -5.0,
           "spreadLabel": "FINAL"
         },
         {
@@ -629,7 +629,7 @@
           "winProbability": 100.0,
           "projectedScore": 141.6,
           "opponentProjectedScore": 122.3,
-          "spread": -2.2,
+          "spread": -2.4,
           "spreadLabel": "FINAL"
         },
         {
@@ -659,7 +659,7 @@
           "winProbability": 100.0,
           "projectedScore": 151.7,
           "opponentProjectedScore": 134.1,
-          "spread": -11.2,
+          "spread": -10.6,
           "spreadLabel": "FINAL"
         },
         {
@@ -674,7 +674,7 @@
           "winProbability": 100.0,
           "projectedScore": 110.7,
           "opponentProjectedScore": 93.8,
-          "spread": -14.4,
+          "spread": -14.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -689,7 +689,7 @@
           "winProbability": 100.0,
           "projectedScore": 150.4,
           "opponentProjectedScore": 122.3,
-          "spread": 7.8,
+          "spread": 7.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -704,7 +704,7 @@
           "winProbability": 100.0,
           "projectedScore": 135.3,
           "opponentProjectedScore": 108.2,
-          "spread": 6.5,
+          "spread": 6.3,
           "spreadLabel": "FINAL"
         },
         {
@@ -716,34 +716,34 @@
           "actualScore": null,
           "opponentActualScore": null,
           "scoreDiff": null,
-          "winProbability": 40.5,
+          "winProbability": 40.9,
           "projectedScore": 118.9,
-          "opponentProjectedScore": 124.3,
-          "spread": -5.4,
-          "spreadLabel": "-5.4 pts"
+          "opponentProjectedScore": 124.1,
+          "spread": -5.2,
+          "spreadLabel": "-5.2 pts"
         }
       ],
       "fluctuationNarrative": {
-        "headline": "9.4 expected wins \u00b7 6.6% title probability",
-        "trend": "Rising",
+        "headline": "9.4 expected wins \u00b7 6.7% title probability",
+        "trend": "Stable",
         "primaryDriver": "SIMULATION_UPDATE",
-        "analysis": "The current simulation projects 9.4 wins, a 100.0% playoff chance and a 6.6% title chance, with 13 completed weeks locked.",
+        "analysis": "The current simulation projects 9.4 wins, a 100.0% playoff chance and a 6.7% title chance, with 13 completed weeks locked.",
         "keyRisk": "Probabilities depend on roster-value and scoring-variance assumptions; they are estimates, not guarantees.",
         "historyNotes": [
           {
-            "date": "2026-12-08T03:26:08.197333+00:00",
-            "event": "Previous published simulation",
-            "expectedWins": 9.0,
-            "playoffOdds": 97.9,
-            "titleOdds": 5.4,
-            "rank": 6
-          },
-          {
             "date": "2026-12-08T06:09:08.223021+00:00",
-            "event": "Current simulation",
+            "event": "Previous published simulation",
             "expectedWins": 9.4,
             "playoffOdds": 100.0,
             "titleOdds": 6.6,
+            "rank": 6
+          },
+          {
+            "date": "2026-12-08T15:13:49.979504+00:00",
+            "event": "Current simulation",
+            "expectedWins": 9.4,
+            "playoffOdds": 100.0,
+            "titleOdds": 6.7,
             "rank": 6
           }
         ]
@@ -752,20 +752,20 @@
     "3": {
       "rosterId": 3,
       "teamName": "The Ape",
-      "projectedRank": 5,
+      "projectedRank": 4,
       "expectedSeed": 3.5,
       "medianSeed": 3,
       "powerRank": 4,
-      "powerScore": 59.16,
-      "powerRankDelta": -1,
-      "powerDeltaLabel": "-1 vs Power Rank",
-      "powerConnectionNarrative": "Title odds rank #5 versus Power Index #4. The forecast also includes completed results, schedule and simulated weekly scoring variance. The difference alone does not identify a causal driver.",
+      "powerScore": 59.87,
+      "powerRankDelta": 0,
+      "powerDeltaLabel": "Even with Power Rank",
+      "powerConnectionNarrative": "Title odds rank #4 versus Power Index #4. The forecast also includes completed results, schedule and simulated weekly scoring variance. The difference alone does not identify a causal driver.",
       "modelFactors": {
-        "compositePowerScore": 59.2,
-        "projectedMeanScore": 124.6,
+        "compositePowerScore": 59.9,
+        "projectedMeanScore": 124.8,
         "weeklyStdDev": 14.9,
-        "p10WeeklyFloor": 105.5,
-        "p90WeeklyCeiling": 143.7,
+        "p10WeeklyFloor": 105.7,
+        "p90WeeklyCeiling": 143.9,
         "volatilityScore": 52.2,
         "volatilityLabel": "Balanced",
         "topThreeShare": 51.9,
@@ -775,19 +775,19 @@
         "pillars": {
           "lineup": {
             "rank": 2,
-            "score": 70.9,
+            "score": 72.7,
             "weight": "55%",
             "label": "3-FLEX Starter Core"
           },
           "depth": {
             "rank": 8,
-            "score": 27.1,
+            "score": 26.1,
             "weight": "25%",
             "label": "Bench Replacement Cushion"
           },
           "balance": {
             "rank": 3,
-            "score": 89.4,
+            "score": 88.8,
             "weight": "10%",
             "label": "Positional Fit (3 FLEX)"
           },
@@ -798,7 +798,7 @@
             "label": "2025 Points Scored"
           }
         },
-        "volatilityImpactNarrative": "With a balanced profile (52.2/100), the model applies a weekly scoring standard deviation of \u00b114.9 pts. The top 3 starters account for 51.9% of starting redraft value and RBs represent 29.3%. In 10,000 simulations, this volatility models an expected weekly floor of 105.5 pts (10th percentile) and a shootout ceiling of 143.7 pts (90th percentile)."
+        "volatilityImpactNarrative": "With a balanced profile (52.2/100), the model applies a weekly scoring standard deviation of \u00b114.9 pts. The top 3 starters account for 51.9% of starting redraft value and RBs represent 29.3%. In 10,000 simulations, this volatility models an expected weekly floor of 105.7 pts (10th percentile) and a shootout ceiling of 143.9 pts (90th percentile)."
       },
       "actualWins": 9,
       "actualLosses": 4,
@@ -824,10 +824,10 @@
       "remainingWeeks": 1,
       "expectedWins": 9.7,
       "expectedLosses": 4.3,
-      "expectedPointsFor": 1744.2,
+      "expectedPointsFor": 1744.4,
       "playoffProbability": 100.0,
-      "byeProbability": 18.7,
-      "championshipProbability": 10.7,
+      "byeProbability": 18.6,
+      "championshipProbability": 11.1,
       "lastPlaceProbability": 0.0,
       "bestCaseSeed": 2,
       "worstCaseSeed": 6,
@@ -838,11 +838,11 @@
         },
         {
           "seed": 2,
-          "probability": 18.7
+          "probability": 18.6
         },
         {
           "seed": 3,
-          "probability": 53.0
+          "probability": 53.4
         },
         {
           "seed": 4,
@@ -850,11 +850,11 @@
         },
         {
           "seed": 5,
-          "probability": 10.1
+          "probability": 10.2
         },
         {
           "seed": 6,
-          "probability": 16.9
+          "probability": 16.4
         },
         {
           "seed": 7,
@@ -894,7 +894,7 @@
           "winProbability": 100.0,
           "projectedScore": 152.3,
           "opponentProjectedScore": 115.7,
-          "spread": 7.4,
+          "spread": 7.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -924,7 +924,7 @@
           "winProbability": 100.0,
           "projectedScore": 133.1,
           "opponentProjectedScore": 63.0,
-          "spread": 12.9,
+          "spread": 13.1,
           "spreadLabel": "FINAL"
         },
         {
@@ -939,7 +939,7 @@
           "winProbability": 100.0,
           "projectedScore": 144.0,
           "opponentProjectedScore": 120.9,
-          "spread": 1.2,
+          "spread": 0.9,
           "spreadLabel": "FINAL"
         },
         {
@@ -954,7 +954,7 @@
           "winProbability": 100.0,
           "projectedScore": 136.1,
           "opponentProjectedScore": 121.0,
-          "spread": 5.7,
+          "spread": 5.9,
           "spreadLabel": "FINAL"
         },
         {
@@ -969,7 +969,7 @@
           "winProbability": 100.0,
           "projectedScore": 93.9,
           "opponentProjectedScore": 86.3,
-          "spread": -1.7,
+          "spread": -1.5,
           "spreadLabel": "FINAL"
         },
         {
@@ -984,7 +984,7 @@
           "winProbability": 0.0,
           "projectedScore": 136.1,
           "opponentProjectedScore": 164.1,
-          "spread": -5.5,
+          "spread": -4.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -999,7 +999,7 @@
           "winProbability": 0.0,
           "projectedScore": 94.9,
           "opponentProjectedScore": 144.4,
-          "spread": -8.7,
+          "spread": -8.8,
           "spreadLabel": "FINAL"
         },
         {
@@ -1014,7 +1014,7 @@
           "winProbability": 100.0,
           "projectedScore": 118.5,
           "opponentProjectedScore": 69.5,
-          "spread": 13.5,
+          "spread": 13.6,
           "spreadLabel": "FINAL"
         },
         {
@@ -1044,7 +1044,7 @@
           "winProbability": 0.0,
           "projectedScore": 100.2,
           "opponentProjectedScore": 166.5,
-          "spread": 0.3,
+          "spread": 0.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -1059,7 +1059,7 @@
           "winProbability": 100.0,
           "projectedScore": 132.2,
           "opponentProjectedScore": 91.3,
-          "spread": 7.4,
+          "spread": 7.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -1086,35 +1086,35 @@
           "actualScore": null,
           "opponentActualScore": null,
           "scoreDiff": null,
-          "winProbability": 71.7,
-          "projectedScore": 124.6,
+          "winProbability": 72.0,
+          "projectedScore": 124.8,
           "opponentProjectedScore": 111.7,
-          "spread": 12.9,
-          "spreadLabel": "+12.9 pts"
+          "spread": 13.1,
+          "spreadLabel": "+13.1 pts"
         }
       ],
       "fluctuationNarrative": {
-        "headline": "9.7 expected wins \u00b7 10.7% title probability",
-        "trend": "Rising",
+        "headline": "9.7 expected wins \u00b7 11.1% title probability",
+        "trend": "Stable",
         "primaryDriver": "SIMULATION_UPDATE",
-        "analysis": "The current simulation projects 9.7 wins, a 100.0% playoff chance and a 10.7% title chance, with 13 completed weeks locked.",
+        "analysis": "The current simulation projects 9.7 wins, a 100.0% playoff chance and a 11.1% title chance, with 13 completed weeks locked.",
         "keyRisk": "Probabilities depend on roster-value and scoring-variance assumptions; they are estimates, not guarantees.",
         "historyNotes": [
           {
-            "date": "2026-12-08T03:26:08.197333+00:00",
-            "event": "Previous published simulation",
-            "expectedWins": 9.3,
-            "playoffOdds": 94.9,
-            "titleOdds": 10.1,
-            "rank": 4
-          },
-          {
             "date": "2026-12-08T06:09:08.223021+00:00",
-            "event": "Current simulation",
+            "event": "Previous published simulation",
             "expectedWins": 9.7,
             "playoffOdds": 100.0,
             "titleOdds": 10.7,
             "rank": 5
+          },
+          {
+            "date": "2026-12-08T15:13:49.979504+00:00",
+            "event": "Current simulation",
+            "expectedWins": 9.7,
+            "playoffOdds": 100.0,
+            "titleOdds": 11.1,
+            "rank": 4
           }
         ]
       }
@@ -1126,16 +1126,16 @@
       "expectedSeed": 10.0,
       "medianSeed": 10,
       "powerRank": 10,
-      "powerScore": 15.76,
+      "powerScore": 16.46,
       "powerRankDelta": 0,
       "powerDeltaLabel": "Even with Power Rank",
       "powerConnectionNarrative": "Title odds rank #10 versus Power Index #10. The forecast also includes completed results, schedule and simulated weekly scoring variance. The difference alone does not identify a causal driver.",
       "modelFactors": {
-        "compositePowerScore": 15.8,
-        "projectedMeanScore": 112.4,
+        "compositePowerScore": 16.5,
+        "projectedMeanScore": 112.6,
         "weeklyStdDev": 16.6,
-        "p10WeeklyFloor": 91.1,
-        "p90WeeklyCeiling": 133.7,
+        "p10WeeklyFloor": 91.3,
+        "p90WeeklyCeiling": 133.9,
         "volatilityScore": 79.0,
         "volatilityLabel": "High variance",
         "topThreeShare": 64.3,
@@ -1151,13 +1151,13 @@
           },
           "depth": {
             "rank": 9,
-            "score": 22.7,
+            "score": 24.7,
             "weight": "25%",
             "label": "Bench Replacement Cushion"
           },
           "balance": {
             "rank": 5,
-            "score": 81.1,
+            "score": 83.1,
             "weight": "10%",
             "label": "Positional Fit (3 FLEX)"
           },
@@ -1168,7 +1168,7 @@
             "label": "2025 Points Scored"
           }
         },
-        "volatilityImpactNarrative": "With a high variance profile (79.0/100), the model applies a weekly scoring standard deviation of \u00b116.6 pts. The top 3 starters account for 64.3% of starting redraft value and RBs represent 57.6%. In 10,000 simulations, this volatility models an expected weekly floor of 91.1 pts (10th percentile) and a shootout ceiling of 133.7 pts (90th percentile)."
+        "volatilityImpactNarrative": "With a high variance profile (79.0/100), the model applies a weekly scoring standard deviation of \u00b116.6 pts. The top 3 starters account for 64.3% of starting redraft value and RBs represent 57.6%. In 10,000 simulations, this volatility models an expected weekly floor of 91.3 pts (10th percentile) and a shootout ceiling of 133.9 pts (90th percentile)."
       },
       "actualWins": 4,
       "actualLosses": 9,
@@ -1194,7 +1194,7 @@
       "remainingWeeks": 1,
       "expectedWins": 4.3,
       "expectedLosses": 9.7,
-      "expectedPointsFor": 1491.1,
+      "expectedPointsFor": 1491.3,
       "playoffProbability": 0.0,
       "byeProbability": 0.0,
       "championshipProbability": 0.0,
@@ -1264,7 +1264,7 @@
           "winProbability": 100.0,
           "projectedScore": 121.4,
           "opponentProjectedScore": 105.4,
-          "spread": -11.0,
+          "spread": -11.3,
           "spreadLabel": "FINAL"
         },
         {
@@ -1279,7 +1279,7 @@
           "winProbability": 0.0,
           "projectedScore": 100.4,
           "opponentProjectedScore": 125.3,
-          "spread": -6.5,
+          "spread": -6.3,
           "spreadLabel": "FINAL"
         },
         {
@@ -1294,7 +1294,7 @@
           "winProbability": 0.0,
           "projectedScore": 106.8,
           "opponentProjectedScore": 135.4,
-          "spread": -13.9,
+          "spread": -13.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -1309,7 +1309,7 @@
           "winProbability": 100.0,
           "projectedScore": 111.8,
           "opponentProjectedScore": 105.5,
-          "spread": -17.7,
+          "spread": -16.9,
           "spreadLabel": "FINAL"
         },
         {
@@ -1324,7 +1324,7 @@
           "winProbability": 0.0,
           "projectedScore": 114.9,
           "opponentProjectedScore": 154.2,
-          "spread": -20.9,
+          "spread": -21.0,
           "spreadLabel": "FINAL"
         },
         {
@@ -1339,7 +1339,7 @@
           "winProbability": 0.0,
           "projectedScore": 95.7,
           "opponentProjectedScore": 101.1,
-          "spread": 1.3,
+          "spread": 1.4,
           "spreadLabel": "FINAL"
         },
         {
@@ -1369,7 +1369,7 @@
           "winProbability": 0.0,
           "projectedScore": 123.1,
           "opponentProjectedScore": 139.8,
-          "spread": -11.9,
+          "spread": -11.5,
           "spreadLabel": "FINAL"
         },
         {
@@ -1384,7 +1384,7 @@
           "winProbability": 100.0,
           "projectedScore": 121.6,
           "opponentProjectedScore": 58.6,
-          "spread": -4.8,
+          "spread": -4.5,
           "spreadLabel": "FINAL"
         },
         {
@@ -1414,7 +1414,7 @@
           "winProbability": 100.0,
           "projectedScore": 126.7,
           "opponentProjectedScore": 85.1,
-          "spread": 0.7,
+          "spread": 0.9,
           "spreadLabel": "FINAL"
         },
         {
@@ -1429,7 +1429,7 @@
           "winProbability": 0.0,
           "projectedScore": 80.1,
           "opponentProjectedScore": 134.0,
-          "spread": -11.0,
+          "spread": -11.3,
           "spreadLabel": "FINAL"
         },
         {
@@ -1444,7 +1444,7 @@
           "winProbability": 0.0,
           "projectedScore": 108.2,
           "opponentProjectedScore": 135.3,
-          "spread": -6.5,
+          "spread": -6.3,
           "spreadLabel": "FINAL"
         },
         {
@@ -1456,30 +1456,30 @@
           "actualScore": null,
           "opponentActualScore": null,
           "scoreDiff": null,
-          "winProbability": 27.4,
-          "projectedScore": 112.4,
+          "winProbability": 27.5,
+          "projectedScore": 112.6,
           "opponentProjectedScore": 126.3,
-          "spread": -13.9,
-          "spreadLabel": "-13.9 pts"
+          "spread": -13.7,
+          "spreadLabel": "-13.7 pts"
         }
       ],
       "fluctuationNarrative": {
         "headline": "4.3 expected wins \u00b7 0.0% title probability",
-        "trend": "Falling",
+        "trend": "Stable",
         "primaryDriver": "SIMULATION_UPDATE",
         "analysis": "The current simulation projects 4.3 wins, a 0.0% playoff chance and a 0.0% title chance, with 13 completed weeks locked.",
         "keyRisk": "Probabilities depend on roster-value and scoring-variance assumptions; they are estimates, not guarantees.",
         "historyNotes": [
           {
-            "date": "2026-12-08T03:26:08.197333+00:00",
+            "date": "2026-12-08T06:09:08.223021+00:00",
             "event": "Previous published simulation",
-            "expectedWins": 4.7,
+            "expectedWins": 4.3,
             "playoffOdds": 0.0,
             "titleOdds": 0.0,
             "rank": 10
           },
           {
-            "date": "2026-12-08T06:09:08.223021+00:00",
+            "date": "2026-12-08T15:13:49.979504+00:00",
             "event": "Current simulation",
             "expectedWins": 4.3,
             "playoffOdds": 0.0,
@@ -1496,7 +1496,7 @@
       "expectedSeed": 8.9,
       "medianSeed": 9,
       "powerRank": 11,
-      "powerScore": 13.12,
+      "powerScore": 13.1,
       "powerRankDelta": 2,
       "powerDeltaLabel": "+2 vs Power Rank",
       "powerConnectionNarrative": "Title odds rank #9 versus Power Index #11. The forecast also includes completed results, schedule and simulated weekly scoring variance. The difference alone does not identify a causal driver.",
@@ -1515,19 +1515,19 @@
         "pillars": {
           "lineup": {
             "rank": 10,
-            "score": 10.2,
+            "score": 10.4,
             "weight": "55%",
             "label": "3-FLEX Starter Core"
           },
           "depth": {
             "rank": 11,
-            "score": 8.7,
+            "score": 9.0,
             "weight": "25%",
             "label": "Bench Replacement Cushion"
           },
           "balance": {
             "rank": 10,
-            "score": 49.2,
+            "score": 47.4,
             "weight": "10%",
             "label": "Positional Fit (3 FLEX)"
           },
@@ -1602,11 +1602,11 @@
         },
         {
           "seed": 8,
-          "probability": 11.5
+          "probability": 10.9
         },
         {
           "seed": 9,
-          "probability": 88.5
+          "probability": 89.1
         },
         {
           "seed": 10,
@@ -1634,7 +1634,7 @@
           "winProbability": 0.0,
           "projectedScore": 67.9,
           "opponentProjectedScore": 157.5,
-          "spread": -12.6,
+          "spread": -12.4,
           "spreadLabel": "FINAL"
         },
         {
@@ -1649,7 +1649,7 @@
           "winProbability": 100.0,
           "projectedScore": 87.8,
           "opponentProjectedScore": 78.8,
-          "spread": -5.5,
+          "spread": -5.4,
           "spreadLabel": "FINAL"
         },
         {
@@ -1664,7 +1664,7 @@
           "winProbability": 0.0,
           "projectedScore": 63.0,
           "opponentProjectedScore": 133.1,
-          "spread": -12.9,
+          "spread": -13.1,
           "spreadLabel": "FINAL"
         },
         {
@@ -1679,7 +1679,7 @@
           "winProbability": 100.0,
           "projectedScore": 150.0,
           "opponentProjectedScore": 81.9,
-          "spread": -9.4,
+          "spread": -9.6,
           "spreadLabel": "FINAL"
         },
         {
@@ -1694,7 +1694,7 @@
           "winProbability": 0.0,
           "projectedScore": 106.7,
           "opponentProjectedScore": 150.9,
-          "spread": -11.7,
+          "spread": -12.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -1739,7 +1739,7 @@
           "winProbability": 0.0,
           "projectedScore": 117.4,
           "opponentProjectedScore": 161.0,
-          "spread": -18.4,
+          "spread": -17.8,
           "spreadLabel": "FINAL"
         },
         {
@@ -1754,7 +1754,7 @@
           "winProbability": 0.0,
           "projectedScore": 114.0,
           "opponentProjectedScore": 132.9,
-          "spread": -21.6,
+          "spread": -21.9,
           "spreadLabel": "FINAL"
         },
         {
@@ -1769,7 +1769,7 @@
           "winProbability": 100.0,
           "projectedScore": 149.4,
           "opponentProjectedScore": 129.8,
-          "spread": 0.6,
+          "spread": 0.5,
           "spreadLabel": "FINAL"
         },
         {
@@ -1784,7 +1784,7 @@
           "winProbability": 0.0,
           "projectedScore": 85.1,
           "opponentProjectedScore": 126.7,
-          "spread": -0.7,
+          "spread": -0.9,
           "spreadLabel": "FINAL"
         },
         {
@@ -1799,7 +1799,7 @@
           "winProbability": 0.0,
           "projectedScore": 90.8,
           "opponentProjectedScore": 170.0,
-          "spread": -12.6,
+          "spread": -12.4,
           "spreadLabel": "FINAL"
         },
         {
@@ -1814,7 +1814,7 @@
           "winProbability": 100.0,
           "projectedScore": 66.9,
           "opponentProjectedScore": 64.1,
-          "spread": -5.5,
+          "spread": -5.4,
           "spreadLabel": "FINAL"
         },
         {
@@ -1826,30 +1826,30 @@
           "actualScore": null,
           "opponentActualScore": null,
           "scoreDiff": null,
-          "winProbability": 28.3,
+          "winProbability": 28.0,
           "projectedScore": 111.7,
-          "opponentProjectedScore": 124.6,
-          "spread": -12.9,
-          "spreadLabel": "-12.9 pts"
+          "opponentProjectedScore": 124.8,
+          "spread": -13.1,
+          "spreadLabel": "-13.1 pts"
         }
       ],
       "fluctuationNarrative": {
         "headline": "6.3 expected wins \u00b7 0.0% title probability",
-        "trend": "Rising",
+        "trend": "Stable",
         "primaryDriver": "SIMULATION_UPDATE",
         "analysis": "The current simulation projects 6.3 wins, a 0.0% playoff chance and a 0.0% title chance, with 13 completed weeks locked.",
         "keyRisk": "Probabilities depend on roster-value and scoring-variance assumptions; they are estimates, not guarantees.",
         "historyNotes": [
           {
-            "date": "2026-12-08T03:26:08.197333+00:00",
+            "date": "2026-12-08T06:09:08.223021+00:00",
             "event": "Previous published simulation",
-            "expectedWins": 5.7,
+            "expectedWins": 6.3,
             "playoffOdds": 0.0,
             "titleOdds": 0.0,
             "rank": 9
           },
           {
-            "date": "2026-12-08T06:09:08.223021+00:00",
+            "date": "2026-12-08T15:13:49.979504+00:00",
             "event": "Current simulation",
             "expectedWins": 6.3,
             "playoffOdds": 0.0,
@@ -1866,16 +1866,16 @@
       "expectedSeed": 11.0,
       "medianSeed": 11,
       "powerRank": 12,
-      "powerScore": 11.02,
+      "powerScore": 11.28,
       "powerRankDelta": 1,
       "powerDeltaLabel": "+1 vs Power Rank",
       "powerConnectionNarrative": "Title odds rank #11 versus Power Index #12. The forecast also includes completed results, schedule and simulated weekly scoring variance. The difference alone does not identify a causal driver.",
       "modelFactors": {
-        "compositePowerScore": 11.0,
-        "projectedMeanScore": 111.1,
+        "compositePowerScore": 11.3,
+        "projectedMeanScore": 111.2,
         "weeklyStdDev": 16.1,
-        "p10WeeklyFloor": 90.4,
-        "p90WeeklyCeiling": 131.7,
+        "p10WeeklyFloor": 90.5,
+        "p90WeeklyCeiling": 131.8,
         "volatilityScore": 70.7,
         "volatilityLabel": "High variance",
         "topThreeShare": 58.7,
@@ -1885,7 +1885,7 @@
         "pillars": {
           "lineup": {
             "rank": 11,
-            "score": 5.4,
+            "score": 5.7,
             "weight": "55%",
             "label": "3-FLEX Starter Core"
           },
@@ -1897,7 +1897,7 @@
           },
           "balance": {
             "rank": 6,
-            "score": 80.6,
+            "score": 81.3,
             "weight": "10%",
             "label": "Positional Fit (3 FLEX)"
           },
@@ -1908,7 +1908,7 @@
             "label": "2025 Points Scored"
           }
         },
-        "volatilityImpactNarrative": "With a high variance profile (70.7/100), the model applies a weekly scoring standard deviation of \u00b116.1 pts. The top 3 starters account for 58.7% of starting redraft value and RBs represent 16.2%. In 10,000 simulations, this volatility models an expected weekly floor of 90.4 pts (10th percentile) and a shootout ceiling of 131.7 pts (90th percentile)."
+        "volatilityImpactNarrative": "With a high variance profile (70.7/100), the model applies a weekly scoring standard deviation of \u00b116.1 pts. The top 3 starters account for 58.7% of starting redraft value and RBs represent 16.2%. In 10,000 simulations, this volatility models an expected weekly floor of 90.5 pts (10th percentile) and a shootout ceiling of 131.8 pts (90th percentile)."
       },
       "actualWins": 3,
       "actualLosses": 10,
@@ -2004,7 +2004,7 @@
           "winProbability": 0.0,
           "projectedScore": 138.6,
           "opponentProjectedScore": 142.6,
-          "spread": -7.8,
+          "spread": -7.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -2019,7 +2019,7 @@
           "winProbability": 0.0,
           "projectedScore": 100.6,
           "opponentProjectedScore": 106.7,
-          "spread": -15.2,
+          "spread": -15.1,
           "spreadLabel": "FINAL"
         },
         {
@@ -2034,7 +2034,7 @@
           "winProbability": 0.0,
           "projectedScore": 98.2,
           "opponentProjectedScore": 127.7,
-          "spread": -19.0,
+          "spread": -18.3,
           "spreadLabel": "FINAL"
         },
         {
@@ -2049,7 +2049,7 @@
           "winProbability": 0.0,
           "projectedScore": 115.7,
           "opponentProjectedScore": 147.6,
-          "spread": -22.2,
+          "spread": -22.4,
           "spreadLabel": "FINAL"
         },
         {
@@ -2064,7 +2064,7 @@
           "winProbability": 0.0,
           "projectedScore": 69.2,
           "opponentProjectedScore": 120.6,
-          "spread": -10.0,
+          "spread": -10.1,
           "spreadLabel": "FINAL"
         },
         {
@@ -2079,7 +2079,7 @@
           "winProbability": 100.0,
           "projectedScore": 101.1,
           "opponentProjectedScore": 95.7,
-          "spread": -1.3,
+          "spread": -1.4,
           "spreadLabel": "FINAL"
         },
         {
@@ -2094,7 +2094,7 @@
           "winProbability": 0.0,
           "projectedScore": 68.7,
           "opponentProjectedScore": 154.0,
-          "spread": -13.2,
+          "spread": -12.9,
           "spreadLabel": "FINAL"
         },
         {
@@ -2109,7 +2109,7 @@
           "winProbability": 100.0,
           "projectedScore": 83.8,
           "opponentProjectedScore": 73.9,
-          "spread": -6.1,
+          "spread": -5.9,
           "spreadLabel": "FINAL"
         },
         {
@@ -2124,7 +2124,7 @@
           "winProbability": 0.0,
           "projectedScore": 69.5,
           "opponentProjectedScore": 118.5,
-          "spread": -13.5,
+          "spread": -13.6,
           "spreadLabel": "FINAL"
         },
         {
@@ -2139,7 +2139,7 @@
           "winProbability": 0.0,
           "projectedScore": 129.8,
           "opponentProjectedScore": 149.4,
-          "spread": -0.6,
+          "spread": -0.5,
           "spreadLabel": "FINAL"
         },
         {
@@ -2154,7 +2154,7 @@
           "winProbability": 100.0,
           "projectedScore": 126.5,
           "opponentProjectedScore": 118.6,
-          "spread": -12.3,
+          "spread": -12.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -2169,7 +2169,7 @@
           "winProbability": 0.0,
           "projectedScore": 122.3,
           "opponentProjectedScore": 150.4,
-          "spread": -7.8,
+          "spread": -7.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -2184,7 +2184,7 @@
           "winProbability": 0.0,
           "projectedScore": 77.9,
           "opponentProjectedScore": 124.9,
-          "spread": -15.2,
+          "spread": -15.1,
           "spreadLabel": "FINAL"
         },
         {
@@ -2196,30 +2196,30 @@
           "actualScore": null,
           "opponentActualScore": null,
           "scoreDiff": null,
-          "winProbability": 18.0,
-          "projectedScore": 111.1,
-          "opponentProjectedScore": 130.1,
-          "spread": -19.0,
-          "spreadLabel": "-19.0 pts"
+          "winProbability": 19.0,
+          "projectedScore": 111.2,
+          "opponentProjectedScore": 129.5,
+          "spread": -18.3,
+          "spreadLabel": "-18.3 pts"
         }
       ],
       "fluctuationNarrative": {
         "headline": "3.2 expected wins \u00b7 0.0% title probability",
-        "trend": "Falling",
+        "trend": "Stable",
         "primaryDriver": "SIMULATION_UPDATE",
         "analysis": "The current simulation projects 3.2 wins, a 0.0% playoff chance and a 0.0% title chance, with 13 completed weeks locked.",
         "keyRisk": "Probabilities depend on roster-value and scoring-variance assumptions; they are estimates, not guarantees.",
         "historyNotes": [
           {
-            "date": "2026-12-08T03:26:08.197333+00:00",
+            "date": "2026-12-08T06:09:08.223021+00:00",
             "event": "Previous published simulation",
-            "expectedWins": 3.4,
+            "expectedWins": 3.2,
             "playoffOdds": 0.0,
             "titleOdds": 0.0,
             "rank": 11
           },
           {
-            "date": "2026-12-08T06:09:08.223021+00:00",
+            "date": "2026-12-08T15:13:49.979504+00:00",
             "event": "Current simulation",
             "expectedWins": 3.2,
             "playoffOdds": 0.0,
@@ -2233,19 +2233,19 @@
       "rosterId": 7,
       "teamName": "Gridiron geezers",
       "projectedRank": 8,
-      "expectedSeed": 7.7,
+      "expectedSeed": 7.6,
       "medianSeed": 8,
       "powerRank": 6,
-      "powerScore": 54.94,
+      "powerScore": 56.81,
       "powerRankDelta": -2,
       "powerDeltaLabel": "-2 vs Power Rank",
       "powerConnectionNarrative": "Title odds rank #8 versus Power Index #6. The forecast also includes completed results, schedule and simulated weekly scoring variance. The difference alone does not identify a causal driver.",
       "modelFactors": {
-        "compositePowerScore": 54.9,
-        "projectedMeanScore": 123.4,
+        "compositePowerScore": 56.8,
+        "projectedMeanScore": 123.9,
         "weeklyStdDev": 16.2,
-        "p10WeeklyFloor": 102.6,
-        "p90WeeklyCeiling": 144.1,
+        "p10WeeklyFloor": 103.2,
+        "p90WeeklyCeiling": 144.7,
         "volatilityScore": 72.2,
         "volatilityLabel": "High variance",
         "topThreeShare": 69.9,
@@ -2254,20 +2254,20 @@
         "concentrationRisk": 100.0,
         "pillars": {
           "lineup": {
-            "rank": 6,
-            "score": 57.1,
+            "rank": 5,
+            "score": 59.6,
             "weight": "55%",
             "label": "3-FLEX Starter Core"
           },
           "depth": {
             "rank": 5,
-            "score": 38.6,
+            "score": 38.8,
             "weight": "25%",
             "label": "Bench Replacement Cushion"
           },
           "balance": {
             "rank": 9,
-            "score": 50.1,
+            "score": 54.5,
             "weight": "10%",
             "label": "Positional Fit (3 FLEX)"
           },
@@ -2278,7 +2278,7 @@
             "label": "2025 Points Scored"
           }
         },
-        "volatilityImpactNarrative": "With a high variance profile (72.2/100), the model applies a weekly scoring standard deviation of \u00b116.2 pts. The top 3 starters account for 69.9% of starting redraft value and RBs represent 77.8%. In 10,000 simulations, this volatility models an expected weekly floor of 102.6 pts (10th percentile) and a shootout ceiling of 144.1 pts (90th percentile)."
+        "volatilityImpactNarrative": "With a high variance profile (72.2/100), the model applies a weekly scoring standard deviation of \u00b116.2 pts. The top 3 starters account for 69.9% of starting redraft value and RBs represent 77.8%. In 10,000 simulations, this volatility models an expected weekly floor of 103.2 pts (10th percentile) and a shootout ceiling of 144.7 pts (90th percentile)."
       },
       "actualWins": 6,
       "actualLosses": 7,
@@ -2304,7 +2304,7 @@
       "remainingWeeks": 1,
       "expectedWins": 6.6,
       "expectedLosses": 7.4,
-      "expectedPointsFor": 1766.9,
+      "expectedPointsFor": 1767.4,
       "playoffProbability": 0.0,
       "byeProbability": 0.0,
       "championshipProbability": 0.0,
@@ -2338,15 +2338,15 @@
         },
         {
           "seed": 7,
-          "probability": 45.2
+          "probability": 46.2
         },
         {
           "seed": 8,
-          "probability": 43.4
+          "probability": 42.9
         },
         {
           "seed": 9,
-          "probability": 11.5
+          "probability": 10.9
         },
         {
           "seed": 10,
@@ -2374,7 +2374,7 @@
           "winProbability": 0.0,
           "projectedScore": 105.4,
           "opponentProjectedScore": 121.4,
-          "spread": 11.0,
+          "spread": 11.3,
           "spreadLabel": "FINAL"
         },
         {
@@ -2389,7 +2389,7 @@
           "winProbability": 100.0,
           "projectedScore": 169.1,
           "opponentProjectedScore": 115.9,
-          "spread": -0.9,
+          "spread": -0.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -2404,7 +2404,7 @@
           "winProbability": 100.0,
           "projectedScore": 151.8,
           "opponentProjectedScore": 83.4,
-          "spread": 6.2,
+          "spread": 6.8,
           "spreadLabel": "FINAL"
         },
         {
@@ -2419,7 +2419,7 @@
           "winProbability": 0.0,
           "projectedScore": 120.9,
           "opponentProjectedScore": 144.0,
-          "spread": -1.2,
+          "spread": -0.9,
           "spreadLabel": "FINAL"
         },
         {
@@ -2434,7 +2434,7 @@
           "winProbability": 100.0,
           "projectedScore": 150.9,
           "opponentProjectedScore": 106.7,
-          "spread": 11.7,
+          "spread": 12.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -2449,7 +2449,7 @@
           "winProbability": 0.0,
           "projectedScore": 117.9,
           "opponentProjectedScore": 144.9,
-          "spread": 2.3,
+          "spread": 2.6,
           "spreadLabel": "FINAL"
         },
         {
@@ -2464,7 +2464,7 @@
           "winProbability": 0.0,
           "projectedScore": 92.3,
           "opponentProjectedScore": 141.4,
-          "spread": 4.5,
+          "spread": 5.0,
           "spreadLabel": "FINAL"
         },
         {
@@ -2479,7 +2479,7 @@
           "winProbability": 0.0,
           "projectedScore": 91.3,
           "opponentProjectedScore": 99.0,
-          "spread": -2.9,
+          "spread": -2.4,
           "spreadLabel": "FINAL"
         },
         {
@@ -2494,7 +2494,7 @@
           "winProbability": 100.0,
           "projectedScore": 104.9,
           "opponentProjectedScore": 90.0,
-          "spread": -6.7,
+          "spread": -5.6,
           "spreadLabel": "FINAL"
         },
         {
@@ -2509,7 +2509,7 @@
           "winProbability": 100.0,
           "projectedScore": 150.6,
           "opponentProjectedScore": 136.3,
-          "spread": -9.9,
+          "spread": -9.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -2524,7 +2524,7 @@
           "winProbability": 0.0,
           "projectedScore": 118.6,
           "opponentProjectedScore": 126.5,
-          "spread": 12.3,
+          "spread": 12.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -2539,7 +2539,7 @@
           "winProbability": 100.0,
           "projectedScore": 134.0,
           "opponentProjectedScore": 80.1,
-          "spread": 11.0,
+          "spread": 11.3,
           "spreadLabel": "FINAL"
         },
         {
@@ -2554,7 +2554,7 @@
           "winProbability": 0.0,
           "projectedScore": 135.7,
           "opponentProjectedScore": 135.8,
-          "spread": -0.9,
+          "spread": -0.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -2566,30 +2566,30 @@
           "actualScore": null,
           "opponentActualScore": null,
           "scoreDiff": null,
-          "winProbability": 61.1,
-          "projectedScore": 123.4,
-          "opponentProjectedScore": 117.2,
-          "spread": 6.2,
-          "spreadLabel": "+6.2 pts"
+          "winProbability": 62.3,
+          "projectedScore": 123.9,
+          "opponentProjectedScore": 117.1,
+          "spread": 6.8,
+          "spreadLabel": "+6.8 pts"
         }
       ],
       "fluctuationNarrative": {
         "headline": "6.6 expected wins \u00b7 0.0% title probability",
-        "trend": "Falling",
+        "trend": "Stable",
         "primaryDriver": "SIMULATION_UPDATE",
         "analysis": "The current simulation projects 6.6 wins, a 0.0% playoff chance and a 0.0% title chance, with 13 completed weeks locked.",
         "keyRisk": "Probabilities depend on roster-value and scoring-variance assumptions; they are estimates, not guarantees.",
         "historyNotes": [
           {
-            "date": "2026-12-08T03:26:08.197333+00:00",
+            "date": "2026-12-08T06:09:08.223021+00:00",
             "event": "Previous published simulation",
-            "expectedWins": 7.1,
-            "playoffOdds": 5.9,
-            "titleOdds": 0.4,
+            "expectedWins": 6.6,
+            "playoffOdds": 0.0,
+            "titleOdds": 0.0,
             "rank": 8
           },
           {
-            "date": "2026-12-08T06:09:08.223021+00:00",
+            "date": "2026-12-08T15:13:49.979504+00:00",
             "event": "Current simulation",
             "expectedWins": 6.6,
             "playoffOdds": 0.0,
@@ -2606,16 +2606,16 @@
       "expectedSeed": 2.5,
       "medianSeed": 2,
       "powerRank": 5,
-      "powerScore": 58.21,
+      "powerScore": 57.33,
       "powerRankDelta": 2,
       "powerDeltaLabel": "+2 vs Power Rank",
       "powerConnectionNarrative": "Title odds rank #3 versus Power Index #5. The forecast also includes completed results, schedule and simulated weekly scoring variance. The difference alone does not identify a causal driver.",
       "modelFactors": {
-        "compositePowerScore": 58.2,
-        "projectedMeanScore": 124.3,
+        "compositePowerScore": 57.3,
+        "projectedMeanScore": 124.1,
         "weeklyStdDev": 14.6,
-        "p10WeeklyFloor": 105.6,
-        "p90WeeklyCeiling": 143.0,
+        "p10WeeklyFloor": 105.3,
+        "p90WeeklyCeiling": 142.8,
         "volatilityScore": 47.6,
         "volatilityLabel": "Balanced",
         "topThreeShare": 52.8,
@@ -2625,19 +2625,19 @@
         "pillars": {
           "lineup": {
             "rank": 3,
-            "score": 68.7,
+            "score": 67.1,
             "weight": "55%",
             "label": "3-FLEX Starter Core"
           },
           "depth": {
             "rank": 7,
-            "score": 33.1,
+            "score": 33.2,
             "weight": "25%",
             "label": "Bench Replacement Cushion"
           },
           "balance": {
             "rank": 8,
-            "score": 67.0,
+            "score": 66.5,
             "weight": "10%",
             "label": "Positional Fit (3 FLEX)"
           },
@@ -2648,7 +2648,7 @@
             "label": "2025 Points Scored"
           }
         },
-        "volatilityImpactNarrative": "With a balanced profile (47.6/100), the model applies a weekly scoring standard deviation of \u00b114.6 pts. The top 3 starters account for 52.8% of starting redraft value and RBs represent 18.8%. In 10,000 simulations, this volatility models an expected weekly floor of 105.6 pts (10th percentile) and a shootout ceiling of 143.0 pts (90th percentile)."
+        "volatilityImpactNarrative": "With a balanced profile (47.6/100), the model applies a weekly scoring standard deviation of \u00b114.6 pts. The top 3 starters account for 52.8% of starting redraft value and RBs represent 18.8%. In 10,000 simulations, this volatility models an expected weekly floor of 105.3 pts (10th percentile) and a shootout ceiling of 142.8 pts (90th percentile)."
       },
       "actualWins": 9,
       "actualLosses": 4,
@@ -2674,21 +2674,21 @@
       "remainingWeeks": 1,
       "expectedWins": 9.6,
       "expectedLosses": 4.4,
-      "expectedPointsFor": 1904.4,
+      "expectedPointsFor": 1904.1,
       "playoffProbability": 100.0,
-      "byeProbability": 59.5,
-      "championshipProbability": 13.8,
+      "byeProbability": 59.1,
+      "championshipProbability": 13.4,
       "lastPlaceProbability": 0.0,
       "bestCaseSeed": 1,
       "worstCaseSeed": 5,
       "seedDistribution": [
         {
           "seed": 1,
-          "probability": 15.5
+          "probability": 15.3
         },
         {
           "seed": 2,
-          "probability": 44.0
+          "probability": 43.8
         },
         {
           "seed": 3,
@@ -2696,7 +2696,7 @@
         },
         {
           "seed": 4,
-          "probability": 29.0
+          "probability": 29.4
         },
         {
           "seed": 5,
@@ -2744,7 +2744,7 @@
           "winProbability": 100.0,
           "projectedScore": 157.5,
           "opponentProjectedScore": 67.9,
-          "spread": 12.6,
+          "spread": 12.4,
           "spreadLabel": "FINAL"
         },
         {
@@ -2759,7 +2759,7 @@
           "winProbability": 0.0,
           "projectedScore": 115.9,
           "opponentProjectedScore": 169.1,
-          "spread": 0.9,
+          "spread": 0.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -2774,7 +2774,7 @@
           "winProbability": 100.0,
           "projectedScore": 134.4,
           "opponentProjectedScore": 127.9,
-          "spread": 5.4,
+          "spread": 5.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -2789,7 +2789,7 @@
           "winProbability": 0.0,
           "projectedScore": 114.3,
           "opponentProjectedScore": 156.2,
-          "spread": -2.0,
+          "spread": -2.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -2804,7 +2804,7 @@
           "winProbability": 0.0,
           "projectedScore": 120.3,
           "opponentProjectedScore": 133.4,
-          "spread": -5.8,
+          "spread": -5.4,
           "spreadLabel": "FINAL"
         },
         {
@@ -2819,7 +2819,7 @@
           "winProbability": 0.0,
           "projectedScore": 96.3,
           "opponentProjectedScore": 156.0,
-          "spread": -9.0,
+          "spread": -9.5,
           "spreadLabel": "FINAL"
         },
         {
@@ -2834,7 +2834,7 @@
           "winProbability": 100.0,
           "projectedScore": 154.0,
           "opponentProjectedScore": 68.7,
-          "spread": 13.2,
+          "spread": 12.9,
           "spreadLabel": "FINAL"
         },
         {
@@ -2849,7 +2849,7 @@
           "winProbability": 100.0,
           "projectedScore": 139.8,
           "opponentProjectedScore": 123.1,
-          "spread": 11.9,
+          "spread": 11.5,
           "spreadLabel": "FINAL"
         },
         {
@@ -2864,7 +2864,7 @@
           "winProbability": 100.0,
           "projectedScore": 179.2,
           "opponentProjectedScore": 104.6,
-          "spread": 3.2,
+          "spread": 2.8,
           "spreadLabel": "FINAL"
         },
         {
@@ -2879,7 +2879,7 @@
           "winProbability": 100.0,
           "projectedScore": 96.2,
           "opponentProjectedScore": 83.3,
-          "spread": 7.1,
+          "spread": 7.0,
           "spreadLabel": "FINAL"
         },
         {
@@ -2894,7 +2894,7 @@
           "winProbability": 100.0,
           "projectedScore": 166.5,
           "opponentProjectedScore": 100.2,
-          "spread": -0.3,
+          "spread": -0.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -2909,7 +2909,7 @@
           "winProbability": 100.0,
           "projectedScore": 170.0,
           "opponentProjectedScore": 90.8,
-          "spread": 12.6,
+          "spread": 12.4,
           "spreadLabel": "FINAL"
         },
         {
@@ -2924,7 +2924,7 @@
           "winProbability": 100.0,
           "projectedScore": 135.8,
           "opponentProjectedScore": 135.7,
-          "spread": 0.9,
+          "spread": 0.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -2936,34 +2936,34 @@
           "actualScore": null,
           "opponentActualScore": null,
           "scoreDiff": null,
-          "winProbability": 59.5,
-          "projectedScore": 124.3,
+          "winProbability": 59.1,
+          "projectedScore": 124.1,
           "opponentProjectedScore": 118.9,
-          "spread": 5.4,
-          "spreadLabel": "+5.4 pts"
+          "spread": 5.2,
+          "spreadLabel": "+5.2 pts"
         }
       ],
       "fluctuationNarrative": {
-        "headline": "9.6 expected wins \u00b7 13.8% title probability",
-        "trend": "Rising",
+        "headline": "9.6 expected wins \u00b7 13.4% title probability",
+        "trend": "Stable",
         "primaryDriver": "SIMULATION_UPDATE",
-        "analysis": "The current simulation projects 9.6 wins, a 100.0% playoff chance and a 13.8% title chance, with 13 completed weeks locked.",
+        "analysis": "The current simulation projects 9.6 wins, a 100.0% playoff chance and a 13.4% title chance, with 13 completed weeks locked.",
         "keyRisk": "Probabilities depend on roster-value and scoring-variance assumptions; they are estimates, not guarantees.",
         "historyNotes": [
           {
-            "date": "2026-12-08T03:26:08.197333+00:00",
-            "event": "Previous published simulation",
-            "expectedWins": 9.1,
-            "playoffOdds": 99.2,
-            "titleOdds": 12.2,
-            "rank": 3
-          },
-          {
             "date": "2026-12-08T06:09:08.223021+00:00",
-            "event": "Current simulation",
+            "event": "Previous published simulation",
             "expectedWins": 9.6,
             "playoffOdds": 100.0,
             "titleOdds": 13.8,
+            "rank": 3
+          },
+          {
+            "date": "2026-12-08T15:13:49.979504+00:00",
+            "event": "Current simulation",
+            "expectedWins": 9.6,
+            "playoffOdds": 100.0,
+            "titleOdds": 13.4,
             "rank": 3
           }
         ]
@@ -2976,16 +2976,16 @@
       "expectedSeed": 7.5,
       "medianSeed": 7,
       "powerRank": 7,
-      "powerScore": 46.77,
+      "powerScore": 47.48,
       "powerRankDelta": 0,
       "powerDeltaLabel": "Even with Power Rank",
       "powerConnectionNarrative": "Title odds rank #7 versus Power Index #7. The forecast also includes completed results, schedule and simulated weekly scoring variance. The difference alone does not identify a causal driver.",
       "modelFactors": {
-        "compositePowerScore": 46.8,
-        "projectedMeanScore": 121.1,
+        "compositePowerScore": 47.5,
+        "projectedMeanScore": 121.3,
         "weeklyStdDev": 13.7,
-        "p10WeeklyFloor": 103.5,
-        "p90WeeklyCeiling": 138.7,
+        "p10WeeklyFloor": 103.7,
+        "p90WeeklyCeiling": 138.9,
         "volatilityScore": 34.2,
         "volatilityLabel": "Stable",
         "topThreeShare": 49.1,
@@ -2995,19 +2995,19 @@
         "pillars": {
           "lineup": {
             "rank": 8,
-            "score": 37.0,
+            "score": 39.1,
             "weight": "55%",
             "label": "3-FLEX Starter Core"
           },
           "depth": {
             "rank": 3,
-            "score": 58.6,
+            "score": 57.7,
             "weight": "25%",
             "label": "Bench Replacement Cushion"
           },
           "balance": {
             "rank": 11,
-            "score": 48.1,
+            "score": 46.1,
             "weight": "10%",
             "label": "Positional Fit (3 FLEX)"
           },
@@ -3018,7 +3018,7 @@
             "label": "2025 Points Scored"
           }
         },
-        "volatilityImpactNarrative": "With a stable profile (34.2/100), the model applies a weekly scoring standard deviation of \u00b113.7 pts. The top 3 starters account for 49.1% of starting redraft value and RBs represent 36.1%. In 10,000 simulations, this volatility models an expected weekly floor of 103.5 pts (10th percentile) and a shootout ceiling of 138.7 pts (90th percentile)."
+        "volatilityImpactNarrative": "With a stable profile (34.2/100), the model applies a weekly scoring standard deviation of \u00b113.7 pts. The top 3 starters account for 49.1% of starting redraft value and RBs represent 36.1%. In 10,000 simulations, this volatility models an expected weekly floor of 103.7 pts (10th percentile) and a shootout ceiling of 138.9 pts (90th percentile)."
       },
       "actualWins": 7,
       "actualLosses": 6,
@@ -3044,7 +3044,7 @@
       "remainingWeeks": 1,
       "expectedWins": 7.3,
       "expectedLosses": 6.7,
-      "expectedPointsFor": 1594.4,
+      "expectedPointsFor": 1594.6,
       "playoffProbability": 0.0,
       "byeProbability": 0.0,
       "championshipProbability": 0.0,
@@ -3078,11 +3078,11 @@
         },
         {
           "seed": 7,
-          "probability": 54.8
+          "probability": 53.8
         },
         {
           "seed": 8,
-          "probability": 45.2
+          "probability": 46.2
         },
         {
           "seed": 9,
@@ -3114,7 +3114,7 @@
           "winProbability": 0.0,
           "projectedScore": 93.0,
           "opponentProjectedScore": 169.6,
-          "spread": -9.0,
+          "spread": -8.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -3144,7 +3144,7 @@
           "winProbability": 100.0,
           "projectedScore": 142.8,
           "opponentProjectedScore": 128.6,
-          "spread": -12.2,
+          "spread": -12.3,
           "spreadLabel": "FINAL"
         },
         {
@@ -3159,7 +3159,7 @@
           "winProbability": 0.0,
           "projectedScore": 81.9,
           "opponentProjectedScore": 150.0,
-          "spread": 9.4,
+          "spread": 9.6,
           "spreadLabel": "FINAL"
         },
         {
@@ -3174,7 +3174,7 @@
           "winProbability": 100.0,
           "projectedScore": 120.6,
           "opponentProjectedScore": 69.2,
-          "spread": 10.0,
+          "spread": 10.1,
           "spreadLabel": "FINAL"
         },
         {
@@ -3189,7 +3189,7 @@
           "winProbability": 100.0,
           "projectedScore": 144.9,
           "opponentProjectedScore": 117.9,
-          "spread": -2.3,
+          "spread": -2.6,
           "spreadLabel": "FINAL"
         },
         {
@@ -3219,7 +3219,7 @@
           "winProbability": 0.0,
           "projectedScore": 122.3,
           "opponentProjectedScore": 141.6,
-          "spread": 2.2,
+          "spread": 2.4,
           "spreadLabel": "FINAL"
         },
         {
@@ -3234,7 +3234,7 @@
           "winProbability": 0.0,
           "projectedScore": 104.6,
           "opponentProjectedScore": 179.2,
-          "spread": -3.2,
+          "spread": -2.8,
           "spreadLabel": "FINAL"
         },
         {
@@ -3249,7 +3249,7 @@
           "winProbability": 100.0,
           "projectedScore": 134.9,
           "opponentProjectedScore": 117.1,
-          "spread": -5.2,
+          "spread": -5.0,
           "spreadLabel": "FINAL"
         },
         {
@@ -3264,7 +3264,7 @@
           "winProbability": 100.0,
           "projectedScore": 106.2,
           "opponentProjectedScore": 79.4,
-          "spread": 3.9,
+          "spread": 4.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -3279,7 +3279,7 @@
           "winProbability": 0.0,
           "projectedScore": 83.5,
           "opponentProjectedScore": 134.5,
-          "spread": -9.0,
+          "spread": -8.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -3306,30 +3306,30 @@
           "actualScore": null,
           "opponentActualScore": null,
           "scoreDiff": null,
-          "winProbability": 25.9,
-          "projectedScore": 121.1,
-          "opponentProjectedScore": 133.3,
-          "spread": -12.2,
-          "spreadLabel": "-12.2 pts"
+          "winProbability": 25.7,
+          "projectedScore": 121.3,
+          "opponentProjectedScore": 133.6,
+          "spread": -12.3,
+          "spreadLabel": "-12.3 pts"
         }
       ],
       "fluctuationNarrative": {
         "headline": "7.3 expected wins \u00b7 0.0% title probability",
-        "trend": "Falling",
+        "trend": "Stable",
         "primaryDriver": "SIMULATION_UPDATE",
         "analysis": "The current simulation projects 7.3 wins, a 0.0% playoff chance and a 0.0% title chance, with 13 completed weeks locked.",
         "keyRisk": "Probabilities depend on roster-value and scoring-variance assumptions; they are estimates, not guarantees.",
         "historyNotes": [
           {
-            "date": "2026-12-08T03:26:08.197333+00:00",
+            "date": "2026-12-08T06:09:08.223021+00:00",
             "event": "Previous published simulation",
-            "expectedWins": 7.7,
-            "playoffOdds": 12.4,
-            "titleOdds": 0.6,
+            "expectedWins": 7.3,
+            "playoffOdds": 0.0,
+            "titleOdds": 0.0,
             "rank": 7
           },
           {
-            "date": "2026-12-08T06:09:08.223021+00:00",
+            "date": "2026-12-08T15:13:49.979504+00:00",
             "event": "Current simulation",
             "expectedWins": 7.3,
             "playoffOdds": 0.0,
@@ -3342,16 +3342,16 @@
     "10": {
       "rosterId": 10,
       "teamName": "Bijan And The Maye-ssiah",
-      "projectedRank": 4,
-      "expectedSeed": 5.5,
+      "projectedRank": 5,
+      "expectedSeed": 5.4,
       "medianSeed": 7,
       "powerRank": 3,
-      "powerScore": 65.21,
-      "powerRankDelta": -1,
-      "powerDeltaLabel": "-1 vs Power Rank",
-      "powerConnectionNarrative": "Title odds rank #4 versus Power Index #3. The forecast also includes completed results, schedule and simulated weekly scoring variance. The difference alone does not identify a causal driver.",
+      "powerScore": 65.45,
+      "powerRankDelta": -2,
+      "powerDeltaLabel": "-2 vs Power Rank",
+      "powerConnectionNarrative": "Title odds rank #5 versus Power Index #3. The forecast also includes completed results, schedule and simulated weekly scoring variance. The difference alone does not identify a causal driver.",
       "modelFactors": {
-        "compositePowerScore": 65.2,
+        "compositePowerScore": 65.5,
         "projectedMeanScore": 126.3,
         "weeklyStdDev": 15.3,
         "p10WeeklyFloor": 106.7,
@@ -3365,19 +3365,19 @@
         "pillars": {
           "lineup": {
             "rank": 4,
-            "score": 65.2,
+            "score": 65.8,
             "weight": "55%",
             "label": "3-FLEX Starter Core"
           },
           "depth": {
             "rank": 4,
-            "score": 48.6,
+            "score": 49.3,
             "weight": "25%",
             "label": "Bench Replacement Cushion"
           },
           "balance": {
             "rank": 7,
-            "score": 79.6,
+            "score": 77.0,
             "weight": "10%",
             "label": "Positional Fit (3 FLEX)"
           },
@@ -3414,7 +3414,7 @@
       "remainingWeeks": 1,
       "expectedWins": 8.7,
       "expectedLosses": 5.3,
-      "expectedPointsFor": 1811.9,
+      "expectedPointsFor": 1812.0,
       "playoffProbability": 100.0,
       "byeProbability": 0.0,
       "championshipProbability": 11.0,
@@ -3432,19 +3432,19 @@
         },
         {
           "seed": 3,
-          "probability": 1.3
+          "probability": 1.4
         },
         {
           "seed": 4,
-          "probability": 10.6
+          "probability": 10.8
         },
         {
           "seed": 5,
-          "probability": 29.8
+          "probability": 29.9
         },
         {
           "seed": 6,
-          "probability": 58.3
+          "probability": 57.9
         },
         {
           "seed": 7,
@@ -3484,7 +3484,7 @@
           "winProbability": 0.0,
           "projectedScore": 169.3,
           "opponentProjectedScore": 177.2,
-          "spread": -7.0,
+          "spread": -7.3,
           "spreadLabel": "FINAL"
         },
         {
@@ -3499,7 +3499,7 @@
           "winProbability": 100.0,
           "projectedScore": 106.7,
           "opponentProjectedScore": 100.6,
-          "spread": 15.2,
+          "spread": 15.1,
           "spreadLabel": "FINAL"
         },
         {
@@ -3514,7 +3514,7 @@
           "winProbability": 100.0,
           "projectedScore": 135.4,
           "opponentProjectedScore": 106.8,
-          "spread": 13.9,
+          "spread": 13.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -3529,7 +3529,7 @@
           "winProbability": 100.0,
           "projectedScore": 156.2,
           "opponentProjectedScore": 114.3,
-          "spread": 2.0,
+          "spread": 2.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -3544,7 +3544,7 @@
           "winProbability": 100.0,
           "projectedScore": 151.7,
           "opponentProjectedScore": 103.9,
-          "spread": 9.1,
+          "spread": 9.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -3559,7 +3559,7 @@
           "winProbability": 0.0,
           "projectedScore": 86.3,
           "opponentProjectedScore": 93.9,
-          "spread": 1.7,
+          "spread": 1.5,
           "spreadLabel": "FINAL"
         },
         {
@@ -3589,7 +3589,7 @@
           "winProbability": 100.0,
           "projectedScore": 99.0,
           "opponentProjectedScore": 91.3,
-          "spread": 2.9,
+          "spread": 2.4,
           "spreadLabel": "FINAL"
         },
         {
@@ -3619,7 +3619,7 @@
           "winProbability": 0.0,
           "projectedScore": 117.1,
           "opponentProjectedScore": 134.9,
-          "spread": 5.2,
+          "spread": 5.0,
           "spreadLabel": "FINAL"
         },
         {
@@ -3634,7 +3634,7 @@
           "winProbability": 0.0,
           "projectedScore": 89.2,
           "opponentProjectedScore": 162.1,
-          "spread": -3.8,
+          "spread": -3.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -3649,7 +3649,7 @@
           "winProbability": 100.0,
           "projectedScore": 163.1,
           "opponentProjectedScore": 146.4,
-          "spread": -7.0,
+          "spread": -7.3,
           "spreadLabel": "FINAL"
         },
         {
@@ -3664,7 +3664,7 @@
           "winProbability": 100.0,
           "projectedScore": 124.9,
           "opponentProjectedScore": 77.9,
-          "spread": 15.2,
+          "spread": 15.1,
           "spreadLabel": "FINAL"
         },
         {
@@ -3676,35 +3676,35 @@
           "actualScore": null,
           "opponentActualScore": null,
           "scoreDiff": null,
-          "winProbability": 72.6,
+          "winProbability": 72.5,
           "projectedScore": 126.3,
-          "opponentProjectedScore": 112.4,
-          "spread": 13.9,
-          "spreadLabel": "+13.9 pts"
+          "opponentProjectedScore": 112.6,
+          "spread": 13.7,
+          "spreadLabel": "+13.7 pts"
         }
       ],
       "fluctuationNarrative": {
         "headline": "8.7 expected wins \u00b7 11.0% title probability",
-        "trend": "Rising",
+        "trend": "Stable",
         "primaryDriver": "SIMULATION_UPDATE",
         "analysis": "The current simulation projects 8.7 wins, a 100.0% playoff chance and a 11.0% title chance, with 13 completed weeks locked.",
         "keyRisk": "Probabilities depend on roster-value and scoring-variance assumptions; they are estimates, not guarantees.",
         "historyNotes": [
           {
-            "date": "2026-12-08T03:26:08.197333+00:00",
-            "event": "Previous published simulation",
-            "expectedWins": 8.5,
-            "playoffOdds": 91.6,
-            "titleOdds": 10.1,
-            "rank": 5
-          },
-          {
             "date": "2026-12-08T06:09:08.223021+00:00",
-            "event": "Current simulation",
+            "event": "Previous published simulation",
             "expectedWins": 8.7,
             "playoffOdds": 100.0,
             "titleOdds": 11.0,
             "rank": 4
+          },
+          {
+            "date": "2026-12-08T15:13:49.979504+00:00",
+            "event": "Current simulation",
+            "expectedWins": 8.7,
+            "playoffOdds": 100.0,
+            "titleOdds": 11.0,
+            "rank": 5
           }
         ]
       }
@@ -3716,16 +3716,16 @@
       "expectedSeed": 12.0,
       "medianSeed": 12,
       "powerRank": 9,
-      "powerScore": 32.94,
+      "powerScore": 32.42,
       "powerRankDelta": -3,
       "powerDeltaLabel": "-3 vs Power Rank",
       "powerConnectionNarrative": "Title odds rank #12 versus Power Index #9. The forecast also includes completed results, schedule and simulated weekly scoring variance. The difference alone does not identify a causal driver.",
       "modelFactors": {
-        "compositePowerScore": 32.9,
-        "projectedMeanScore": 117.2,
+        "compositePowerScore": 32.4,
+        "projectedMeanScore": 117.1,
         "weeklyStdDev": 14.5,
-        "p10WeeklyFloor": 98.6,
-        "p90WeeklyCeiling": 135.8,
+        "p10WeeklyFloor": 98.5,
+        "p90WeeklyCeiling": 135.7,
         "volatilityScore": 46.3,
         "volatilityLabel": "Balanced",
         "topThreeShare": 51.7,
@@ -3735,19 +3735,19 @@
         "pillars": {
           "lineup": {
             "rank": 9,
-            "score": 14.9,
+            "score": 14.2,
             "weight": "55%",
             "label": "3-FLEX Starter Core"
           },
           "depth": {
             "rank": 6,
-            "score": 37.1,
+            "score": 37.2,
             "weight": "25%",
             "label": "Bench Replacement Cushion"
           },
           "balance": {
             "rank": 2,
-            "score": 93.1,
+            "score": 91.8,
             "weight": "10%",
             "label": "Positional Fit (3 FLEX)"
           },
@@ -3758,7 +3758,7 @@
             "label": "2025 Points Scored"
           }
         },
-        "volatilityImpactNarrative": "With a balanced profile (46.3/100), the model applies a weekly scoring standard deviation of \u00b114.5 pts. The top 3 starters account for 51.7% of starting redraft value and RBs represent 32.6%. In 10,000 simulations, this volatility models an expected weekly floor of 98.6 pts (10th percentile) and a shootout ceiling of 135.8 pts (90th percentile)."
+        "volatilityImpactNarrative": "With a balanced profile (46.3/100), the model applies a weekly scoring standard deviation of \u00b114.5 pts. The top 3 starters account for 51.7% of starting redraft value and RBs represent 32.6%. In 10,000 simulations, this volatility models an expected weekly floor of 98.5 pts (10th percentile) and a shootout ceiling of 135.7 pts (90th percentile)."
       },
       "actualWins": 0,
       "actualLosses": 13,
@@ -3784,7 +3784,7 @@
       "remainingWeeks": 1,
       "expectedWins": 0.4,
       "expectedLosses": 13.6,
-      "expectedPointsFor": 1186.4,
+      "expectedPointsFor": 1186.3,
       "playoffProbability": 0.0,
       "byeProbability": 0.0,
       "championshipProbability": 0.0,
@@ -3854,7 +3854,7 @@
           "winProbability": 0.0,
           "projectedScore": 115.7,
           "opponentProjectedScore": 152.3,
-          "spread": -7.4,
+          "spread": -7.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -3869,7 +3869,7 @@
           "winProbability": 0.0,
           "projectedScore": 78.8,
           "opponentProjectedScore": 87.8,
-          "spread": 5.5,
+          "spread": 5.4,
           "spreadLabel": "FINAL"
         },
         {
@@ -3884,7 +3884,7 @@
           "winProbability": 0.0,
           "projectedScore": 83.4,
           "opponentProjectedScore": 151.8,
-          "spread": -6.2,
+          "spread": -6.8,
           "spreadLabel": "FINAL"
         },
         {
@@ -3899,7 +3899,7 @@
           "winProbability": 0.0,
           "projectedScore": 108.9,
           "opponentProjectedScore": 129.4,
-          "spread": -1.7,
+          "spread": -1.8,
           "spreadLabel": "FINAL"
         },
         {
@@ -3914,7 +3914,7 @@
           "winProbability": 0.0,
           "projectedScore": 103.9,
           "opponentProjectedScore": 151.7,
-          "spread": -9.1,
+          "spread": -9.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -3929,7 +3929,7 @@
           "winProbability": 0.0,
           "projectedScore": 67.7,
           "opponentProjectedScore": 109.9,
-          "spread": -12.9,
+          "spread": -12.4,
           "spreadLabel": "FINAL"
         },
         {
@@ -3944,7 +3944,7 @@
           "winProbability": 0.0,
           "projectedScore": 60.1,
           "opponentProjectedScore": 119.6,
-          "spread": -16.1,
+          "spread": -16.5,
           "spreadLabel": "FINAL"
         },
         {
@@ -3959,7 +3959,7 @@
           "winProbability": 0.0,
           "projectedScore": 73.9,
           "opponentProjectedScore": 83.8,
-          "spread": 6.1,
+          "spread": 5.9,
           "spreadLabel": "FINAL"
         },
         {
@@ -3974,7 +3974,7 @@
           "winProbability": 0.0,
           "projectedScore": 58.6,
           "opponentProjectedScore": 121.6,
-          "spread": 4.8,
+          "spread": 4.5,
           "spreadLabel": "FINAL"
         },
         {
@@ -3989,7 +3989,7 @@
           "winProbability": 0.0,
           "projectedScore": 83.3,
           "opponentProjectedScore": 96.2,
-          "spread": -7.1,
+          "spread": -7.0,
           "spreadLabel": "FINAL"
         },
         {
@@ -4004,7 +4004,7 @@
           "winProbability": 0.0,
           "projectedScore": 79.4,
           "opponentProjectedScore": 106.2,
-          "spread": -3.9,
+          "spread": -4.2,
           "spreadLabel": "FINAL"
         },
         {
@@ -4019,7 +4019,7 @@
           "winProbability": 0.0,
           "projectedScore": 91.3,
           "opponentProjectedScore": 132.2,
-          "spread": -7.4,
+          "spread": -7.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -4034,7 +4034,7 @@
           "winProbability": 0.0,
           "projectedScore": 64.1,
           "opponentProjectedScore": 66.9,
-          "spread": 5.5,
+          "spread": 5.4,
           "spreadLabel": "FINAL"
         },
         {
@@ -4046,30 +4046,30 @@
           "actualScore": null,
           "opponentActualScore": null,
           "scoreDiff": null,
-          "winProbability": 38.9,
-          "projectedScore": 117.2,
-          "opponentProjectedScore": 123.4,
-          "spread": -6.2,
-          "spreadLabel": "-6.2 pts"
+          "winProbability": 37.7,
+          "projectedScore": 117.1,
+          "opponentProjectedScore": 123.9,
+          "spread": -6.8,
+          "spreadLabel": "-6.8 pts"
         }
       ],
       "fluctuationNarrative": {
         "headline": "0.4 expected wins \u00b7 0.0% title probability",
-        "trend": "Falling",
+        "trend": "Stable",
         "primaryDriver": "SIMULATION_UPDATE",
         "analysis": "The current simulation projects 0.4 wins, a 0.0% playoff chance and a 0.0% title chance, with 13 completed weeks locked.",
         "keyRisk": "Probabilities depend on roster-value and scoring-variance assumptions; they are estimates, not guarantees.",
         "historyNotes": [
           {
-            "date": "2026-12-08T03:26:08.197333+00:00",
+            "date": "2026-12-08T06:09:08.223021+00:00",
             "event": "Previous published simulation",
-            "expectedWins": 1.0,
+            "expectedWins": 0.4,
             "playoffOdds": 0.0,
             "titleOdds": 0.0,
             "rank": 12
           },
           {
-            "date": "2026-12-08T06:09:08.223021+00:00",
+            "date": "2026-12-08T15:13:49.979504+00:00",
             "event": "Current simulation",
             "expectedWins": 0.4,
             "playoffOdds": 0.0,
@@ -4086,16 +4086,16 @@
       "expectedSeed": 1.4,
       "medianSeed": 1,
       "powerRank": 1,
-      "powerScore": 90.21,
+      "powerScore": 91.41,
       "powerRankDelta": 0,
       "powerDeltaLabel": "Even with Power Rank",
       "powerConnectionNarrative": "Title odds rank #1 versus Power Index #1. The forecast also includes completed results, schedule and simulated weekly scoring variance. The difference alone does not identify a causal driver.",
       "modelFactors": {
-        "compositePowerScore": 90.2,
-        "projectedMeanScore": 133.3,
+        "compositePowerScore": 91.4,
+        "projectedMeanScore": 133.6,
         "weeklyStdDev": 13.5,
-        "p10WeeklyFloor": 116.0,
-        "p90WeeklyCeiling": 150.5,
+        "p10WeeklyFloor": 116.3,
+        "p90WeeklyCeiling": 150.9,
         "volatilityScore": 30.5,
         "volatilityLabel": "Stable",
         "topThreeShare": 50.7,
@@ -4111,13 +4111,13 @@
           },
           "depth": {
             "rank": 2,
-            "score": 76.2,
+            "score": 80.4,
             "weight": "25%",
             "label": "Bench Replacement Cushion"
           },
           "balance": {
             "rank": 4,
-            "score": 86.3,
+            "score": 87.8,
             "weight": "10%",
             "label": "Positional Fit (3 FLEX)"
           },
@@ -4128,7 +4128,7 @@
             "label": "2025 Points Scored"
           }
         },
-        "volatilityImpactNarrative": "With a stable profile (30.5/100), the model applies a weekly scoring standard deviation of \u00b113.5 pts. The top 3 starters account for 50.7% of starting redraft value and RBs represent 25.5%. In 10,000 simulations, this volatility models an expected weekly floor of 116.0 pts (10th percentile) and a shootout ceiling of 150.5 pts (90th percentile)."
+        "volatilityImpactNarrative": "With a stable profile (30.5/100), the model applies a weekly scoring standard deviation of \u00b113.5 pts. The top 3 starters account for 50.7% of starting redraft value and RBs represent 25.5%. In 10,000 simulations, this volatility models an expected weekly floor of 116.3 pts (10th percentile) and a shootout ceiling of 150.9 pts (90th percentile)."
       },
       "actualWins": 9,
       "actualLosses": 4,
@@ -4154,25 +4154,25 @@
       "remainingWeeks": 1,
       "expectedWins": 9.7,
       "expectedLosses": 4.3,
-      "expectedPointsFor": 2020.7,
+      "expectedPointsFor": 2021.0,
       "playoffProbability": 100.0,
-      "byeProbability": 81.3,
-      "championshipProbability": 38.9,
+      "byeProbability": 81.4,
+      "championshipProbability": 40.2,
       "lastPlaceProbability": 0.0,
       "bestCaseSeed": 1,
       "worstCaseSeed": 3,
       "seedDistribution": [
         {
           "seed": 1,
-          "probability": 74.1
+          "probability": 74.3
         },
         {
           "seed": 2,
-          "probability": 7.3
+          "probability": 7.1
         },
         {
           "seed": 3,
-          "probability": 18.7
+          "probability": 18.6
         },
         {
           "seed": 4,
@@ -4224,7 +4224,7 @@
           "winProbability": 100.0,
           "projectedScore": 177.2,
           "opponentProjectedScore": 169.3,
-          "spread": 7.0,
+          "spread": 7.3,
           "spreadLabel": "FINAL"
         },
         {
@@ -4239,7 +4239,7 @@
           "winProbability": 100.0,
           "projectedScore": 190.0,
           "opponentProjectedScore": 118.6,
-          "spread": 3.2,
+          "spread": 4.1,
           "spreadLabel": "FINAL"
         },
         {
@@ -4254,7 +4254,7 @@
           "winProbability": 0.0,
           "projectedScore": 128.6,
           "opponentProjectedScore": 142.8,
-          "spread": 12.2,
+          "spread": 12.3,
           "spreadLabel": "FINAL"
         },
         {
@@ -4269,7 +4269,7 @@
           "winProbability": 100.0,
           "projectedScore": 147.6,
           "opponentProjectedScore": 115.7,
-          "spread": 22.2,
+          "spread": 22.4,
           "spreadLabel": "FINAL"
         },
         {
@@ -4284,7 +4284,7 @@
           "winProbability": 100.0,
           "projectedScore": 154.2,
           "opponentProjectedScore": 114.9,
-          "spread": 20.9,
+          "spread": 21.0,
           "spreadLabel": "FINAL"
         },
         {
@@ -4299,7 +4299,7 @@
           "winProbability": 100.0,
           "projectedScore": 156.0,
           "opponentProjectedScore": 96.3,
-          "spread": 9.0,
+          "spread": 9.5,
           "spreadLabel": "FINAL"
         },
         {
@@ -4314,7 +4314,7 @@
           "winProbability": 100.0,
           "projectedScore": 119.6,
           "opponentProjectedScore": 60.1,
-          "spread": 16.1,
+          "spread": 16.5,
           "spreadLabel": "FINAL"
         },
         {
@@ -4329,7 +4329,7 @@
           "winProbability": 100.0,
           "projectedScore": 144.4,
           "opponentProjectedScore": 94.9,
-          "spread": 8.7,
+          "spread": 8.8,
           "spreadLabel": "FINAL"
         },
         {
@@ -4344,7 +4344,7 @@
           "winProbability": 100.0,
           "projectedScore": 132.9,
           "opponentProjectedScore": 114.0,
-          "spread": 21.6,
+          "spread": 21.9,
           "spreadLabel": "FINAL"
         },
         {
@@ -4359,7 +4359,7 @@
           "winProbability": 0.0,
           "projectedScore": 136.3,
           "opponentProjectedScore": 150.6,
-          "spread": 9.9,
+          "spread": 9.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -4374,7 +4374,7 @@
           "winProbability": 0.0,
           "projectedScore": 93.8,
           "opponentProjectedScore": 110.7,
-          "spread": 14.4,
+          "spread": 14.7,
           "spreadLabel": "FINAL"
         },
         {
@@ -4389,7 +4389,7 @@
           "winProbability": 0.0,
           "projectedScore": 146.4,
           "opponentProjectedScore": 163.1,
-          "spread": 7.0,
+          "spread": 7.3,
           "spreadLabel": "FINAL"
         },
         {
@@ -4404,7 +4404,7 @@
           "winProbability": 100.0,
           "projectedScore": 160.3,
           "opponentProjectedScore": 89.7,
-          "spread": 3.2,
+          "spread": 4.1,
           "spreadLabel": "FINAL"
         },
         {
@@ -4416,34 +4416,34 @@
           "actualScore": null,
           "opponentActualScore": null,
           "scoreDiff": null,
-          "winProbability": 74.1,
-          "projectedScore": 133.3,
-          "opponentProjectedScore": 121.1,
-          "spread": 12.2,
-          "spreadLabel": "+12.2 pts"
+          "winProbability": 74.3,
+          "projectedScore": 133.6,
+          "opponentProjectedScore": 121.3,
+          "spread": 12.3,
+          "spreadLabel": "+12.3 pts"
         }
       ],
       "fluctuationNarrative": {
-        "headline": "9.7 expected wins \u00b7 38.9% title probability",
-        "trend": "Rising",
+        "headline": "9.7 expected wins \u00b7 40.2% title probability",
+        "trend": "Stable",
         "primaryDriver": "SIMULATION_UPDATE",
-        "analysis": "The current simulation projects 9.7 wins, a 100.0% playoff chance and a 38.9% title chance, with 13 completed weeks locked.",
+        "analysis": "The current simulation projects 9.7 wins, a 100.0% playoff chance and a 40.2% title chance, with 13 completed weeks locked.",
         "keyRisk": "Probabilities depend on roster-value and scoring-variance assumptions; they are estimates, not guarantees.",
         "historyNotes": [
           {
-            "date": "2026-12-08T03:26:08.197333+00:00",
-            "event": "Previous published simulation",
-            "expectedWins": 9.3,
-            "playoffOdds": 98.6,
-            "titleOdds": 36.5,
-            "rank": 1
-          },
-          {
             "date": "2026-12-08T06:09:08.223021+00:00",
-            "event": "Current simulation",
+            "event": "Previous published simulation",
             "expectedWins": 9.7,
             "playoffOdds": 100.0,
             "titleOdds": 38.9,
+            "rank": 1
+          },
+          {
+            "date": "2026-12-08T15:13:49.979504+00:00",
+            "event": "Current simulation",
+            "expectedWins": 9.7,
+            "playoffOdds": 100.0,
+            "titleOdds": 40.2,
             "rank": 1
           }
         ]
